@@ -1,0 +1,833 @@
+{
+ "title": "Hologram Projection and Pepper's Ghost | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Hologram projection for events and trade shows, using Pepper's Ghost glass, holographic fans and projection to make images appear to float in the room."
+  ],
+  [
+   "og:title",
+   "Hologram Projection and Pepper's Ghost | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/holographic"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Hologram projection for events and trade shows, using Pepper's Ghost glass, holographic fans and projection to make images appear to float in the room."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Hologram Projection and Pepper's Ghost | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Hologram projection for events and trade shows, using Pepper's Ghost glass, holographic fans and projection to make images appear to float in the room."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/holographic",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/holographic#service\",\"name\":\"Hologram Projection and Pepper\\u0027s Ghost\",\"serviceType\":\"Hologram projection\",\"description\":\"Hologram projection for events and trade shows, using Pepper\\u0027s Ghost glass, holographic fans and projection to make images appear to float in the room.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/holographic\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/holographic#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/holographic\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is it a real hologram?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. It is an illusion that looks like one. The image is reflected or projected so it appears to float, which is why the room and the viewing angles matter so much.\"}},{\"@type\":\"Question\",\"name\":\"Can people walk around it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually not all the way. Pepper\\u0027s Ghost works from the front, where the angled glass faces the audience, so the build is planned around where people stand.\"}},{\"@type\":\"Question\",\"name\":\"Does it work in a bright room?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It works best with controlled light. A darker setting around the effect makes the floating image read more clearly.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/holographic#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Holographic \\u0026 Pepper\\u0027s Ghost Effects\",\"item\":\"https://lumenandforge.com/services/projection-mapping/holographic\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-holographic page_id-343",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf40h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/05/bitmain_trade_show_technology_custom_holofans4.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Hologram Projection with Pepper's Ghost and Holographic Fans",
+        "id": "lf40h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Hologram Projection with Pepper's Ghost and Holographic Fans",
+        "id": "lf40h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf40h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf40-s3\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf40-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf40-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf40b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A product that hangs in the air. A presenter who appears on stage out of nowhere. A logo turning slowly in empty space. Hologram-style effects stop people mid-stride because the eye can’t work out where the image lives."
+         },
+         {
+          "t": "p",
+          "h": "We build these illusions for brands at trade shows, on stages and in venues. If you want something to appear out of thin air, <a href=\"/contact-us\">tell us what it is</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/05/bitmain_trade_show_technology_antminer_projection_closeup__1_.webp",
+        "alt": "Close-up of an Antminer with projection mapping at BITMAIN's trade show booth",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf40-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What hologram projection really is",
+        "id": "lf40b48"
+       },
+       {
+        "t": "g",
+        "id": "lf40b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Let's be straight about the word. The effects people call holograms at events are illusions, not true holograms: they use glass or film, light and projection to make a flat image read as an object floating in space. Holograms of this kind simulate 3D objects in the air, often using mirrors, projection and lighting, and we use systems like Pepper's Ghost and advanced projection to simulate depth."
+         },
+         {
+          "t": "p",
+          "h": "Done well, the illusion holds. Holographic visuals appear to float in mid-air and can respond to attendee motion, which is what makes them so effective on a show floor or a stage."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf40-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How hologram projection creates the effect",
+        "id": "lf40b60"
+       },
+       {
+        "t": "g",
+        "id": "lf40b62",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Pepper's Ghost.</strong> The oldest trick is still one of the best. It works by reflecting an image off a sheet of plexiglass set at a 45 degree angle in front of the audience. At that angle, the background remains clearly visible while the glass also partially reflects the image, so the reflection seems to sit inside the scene. The source of the image is located off to the side, out of direct view, which is why the build has to hide it from every seat. The effect has been a staple of theaters and haunted houses since John Pepper popularized it in the 1800s."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Holographic fans.</strong> Fan displays put the image in open air rather than behind glass, and they can be built into custom display enclosures."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Projection on transparent and open surfaces.</strong> We can also project onto custom-built scrims, sheer surfaces set in front of a stage or set. Walk-through mist screens and fountain screens have their own pages on fog and mist screen projection and water screen projection."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf40-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on a hologram build",
+        "id": "lf40b72"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Choosing the method.</strong> Glass, fan or projection depends on the size of the image, how close guests stand and how much space the build can take up."
+         },
+         {
+          "h": "<strong>Structure and enclosures.</strong> We design and fabricate the frame, the angled surface or the display enclosure, and hide the source from the audience."
+         },
+         {
+          "h": "<strong>Light control.</strong> The illusion depends on a darker stage area and a bright source, so we plan light around it."
+         },
+         {
+          "h": "<strong>Content made to float.</strong> Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team builds content on a black background, so only the subject appears."
+         },
+         {
+          "h": "<strong>Interaction.</strong> Hologram displays can respond to motion. The sensor side is covered on <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf40-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Hologram work we have delivered",
+        "id": "lf40b84"
+       },
+       {
+        "t": "g",
+        "id": "lf40b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "BITMAIN is our one published hologram project."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/bitmain-wdms-crypto-conference\">BITMAIN at WDMS</a>.</strong> Our team integrated six holographic fans into custom-fabricated display enclosures, producing striking 3D visuals that appeared to float in space."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         },
+         {
+          "t": "p",
+          "h": "For stage illusions inside a production, see <a href=\"/services/projection-mapping/theater-stage\">theater and stage projection</a>. Products mapped directly, without the floating effect, are covered by <a href=\"/services/projection-mapping/object-mapping\">object projection mapping</a>, and full booth builds by <a href=\"/services/tradeshow-technologies\">trade show technologies</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf40q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Hologram projection FAQ",
+        "id": "lf40q96"
+       },
+       {
+        "t": "g",
+        "id": "lf40q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf40q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Is it a real hologram?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf40q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. It is an illusion that looks like one. The image is reflected or projected so it appears to float, which is why the room and the viewing angles matter so much.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can people walk around it?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf40q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Usually not all the way. Pepper's Ghost works from the front, where the angled glass faces the audience, so the build is planned around where people stand.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does it work in a bright room?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf40q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It works best with controlled light. A darker setting around the effect makes the floating image read more clearly.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf40q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf40q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf40-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf40b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Make something appear",
+        "id": "lf40b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us what should appear, where the audience will stand, the space you have and your dates. We will come back with the method, the structure and the content plan. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">talk to our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/holographic",
+ "path": "/services/projection-mapping/holographic",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/holographic"
+}

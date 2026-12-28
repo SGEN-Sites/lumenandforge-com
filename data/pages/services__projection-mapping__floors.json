@@ -1,0 +1,840 @@
+{
+ "title": "Floor Projection Mapping for Events | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Floor projection mapping for dance floors, aisles, exhibits and activations. Designed for the surface, the room’s light and the crowd walking on it."
+  ],
+  [
+   "og:title",
+   "Floor Projection Mapping for Events | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/floors"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Floor projection mapping for dance floors, aisles, exhibits and activations. Designed for the surface, the room’s light and the crowd walking on it."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Floor Projection Mapping for Events | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Floor projection mapping for dance floors, aisles, exhibits and activations. Designed for the surface, the room’s light and the crowd walking on it."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/floors",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/floors#service\",\"name\":\"Floor Projection Mapping for Events\",\"serviceType\":\"Floor projection mapping\",\"description\":\"Floor projection mapping for dance floors, aisles, exhibits and activations. Designed for the surface, the room’s light and the crowd walking on it.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/floors\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/floors#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/floors\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Does the floor need a special surface?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It needs the right one more than a special one. If you use floor projection, the surface should be non-reflective and clean, and we check it during the site survey.\"}},{\"@type\":\"Question\",\"name\":\"How long does setup take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Setup typically takes a few hours to a full day, depending on complexity, and we handle all cabling, rigging and testing.\"}},{\"@type\":\"Question\",\"name\":\"Does a projected floor have to be interactive?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. A floor can run a timed show set to your program, such as a walkway for the processional, or it can react to guests through sensors. You can also use both at different points in the evening.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/floors#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Floor Projection\",\"item\":\"https://lumenandforge.com/services/projection-mapping/floors\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-floors page_id-321",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf17h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/img_4392.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Floor Projection Mapping for Dance Floors, Aisles and Event Spaces",
+        "id": "lf17h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Floor Projection Mapping for Dance Floors, Aisles and Event Spaces",
+        "id": "lf17h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf17h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf17-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf17-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf17-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf17b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "The floor is the one surface every guest steps onto. Project light onto it and the room changes under their feet, from the first step through the door to the last song of the night."
+         },
+         {
+          "t": "p",
+          "h": "We map shows to dance floors, wedding aisles, exhibit floors and activation spaces for brands, venues and private hosts. If you have a floor you want to bring to life, <a href=\"/contact-us\">tell us about your venue and your date</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban_seed_gala_projection_mapping_floor.webp",
+        "alt": "Projection mapping on the floor at the Urban Seed Foundation gala",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf17-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What floor projection mapping does for an event",
+        "id": "lf17b48"
+       },
+       {
+        "t": "g",
+        "id": "lf17b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Floor projection mapping fits visuals to the shape of a space, turning a walkway, dance floor or exhibit floor into part of the show. Our immersive rooms and dome environments extend visuals across floors, walls and ceilings, with the floor bringing the experience directly under guests' feet."
+         },
+         {
+          "t": "p",
+          "h": "What sets a floor apart is that people stand inside the image. Guests, tables and a moving crowd all sit between the projector and the surface, so lens choice and mounting decide whether the picture holds. In immersive rooms, short or ultra-short throw lenses keep beams above or below people and hide hardware near surfaces. A floor full of dancers can also shake a blend out of line, so we design with high-contrast imagery, sturdy mounting systems and fast recalibration procedures."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf17-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on a projected floor",
+        "id": "lf17b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Survey and previsualization.</strong> We measure the surfaces we will map, the floor included, and create a 3D model of the space so you can see how the projections will look before we install any gear."
+         },
+         {
+          "h": "<strong>A clear floor plan.</strong> Floor projections require a clear area free of furniture or cables, so we plan the layout with you around tables, bars, stages and walkways."
+         },
+         {
+          "h": "<strong>Content made for the floor.</strong> Floor content has no single front, because guests cross it from every side. Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team builds custom content with that in mind."
+         },
+         {
+          "h": "<strong>Rigging, cabling and testing.</strong> We place and secure the projectors, run the cabling and test the image with the room set as it will be on the night."
+         },
+         {
+          "h": "<strong>An interactive layer when you want one.</strong> For a dance floor, pressure-sensitive pads can trigger light patterns. The sensor side is covered in full on our <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a> page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf17-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Dance floors, aisles and activation floors",
+        "id": "lf17b72"
+       },
+       {
+        "t": "g",
+        "id": "lf17b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Dance floors.</strong> A mapped floor works best during the reception, once guests are up and moving. When a dancer steps onto a mapped floor, visuals ripple outward from their feet. Keep the floor away from heavy ambient light from exits or bar tops, which will wash out the projection."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Wedding aisles and walkways.</strong> An aisle can light up as a walkway that changes colors as the couple walks down it together. It can just as easily become a rainbow pathway, a yellow brick road or whatever the theme of the day calls for."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Activations and pop-ups.</strong> At a pop-up, footsteps can trigger animated trails on the floor, and a glowing circle on the floor invites the first step. In one activation, a network of cameras counted the people in a zone, and the floor filled with virtual confetti when the crowd reached a certain size."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Trade show booths.</strong> A floor is also a way to work within a budget. For smaller budgets, a booth can scale back to a single interactive wall or a floor projection."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Lobbies, rooms and other floors.</strong> Lobby work has its own pages for <a href=\"/services/projection-mapping/hotels-resorts\">hotel and resort experiences</a> and <a href=\"/services/projection-mapping/corporate-lobbies\">corporate lobbies</a>. Full surround spaces are covered by <a href=\"/services/projection-mapping/immersive-rooms\">immersive projection rooms</a>, and gala rooms by <a href=\"/services/projection-mapping/ballrooms\">ballroom projection mapping</a>. Mall atriums sit under <a href=\"/services/projection-mapping/shopping-malls\">shopping mall experiences</a>, courts and rinks under <a href=\"/services/projection-mapping/court-ice-floor\">court and ice floor projection</a>, and kids' play floors under <a href=\"/services/projection-mapping/interactive-play\">interactive play</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf17-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Floors we have brought into the show",
+        "id": "lf17b84"
+       },
+       {
+        "t": "g",
+        "id": "lf17b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "These are the published projects where the floor was part of the canvas."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/immersive-exhibit-nat-geo\">National Geographic, Beneath the Blue</a>.</strong> For this underwater exhibit at Disney's D23 Conference, built with Inspira Marketing, we used sixteen 6K lumen projectors and two Domemaster servers. Each server ran eight projectors, calibrated so the floor and the walls were controlled separately."
+           },
+           {
+            "h": "<strong><a href=\"/projects/immersive-dining-experience-urban-seed\">Urban Seed Foundation</a>.</strong> Our immersive dining experience at the Palms Casino in Las Vegas included 360 projected walls, floors, entrances and even custom mapped topiaries."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf17q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Floor projection FAQ",
+        "id": "lf17q96"
+       },
+       {
+        "t": "g",
+        "id": "lf17q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf17q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does the floor need a special surface?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf17q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "It needs the right one more than a special one. If you use floor projection, the surface should be non-reflective and clean, and we check it during the site survey.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How long does setup take?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf17q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Setup typically takes a few hours to a full day, depending on complexity, and we handle all cabling, rigging and testing.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does a projected floor have to be interactive?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf17q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. A floor can run a timed show set to your program, such as a walkway for the processional, or it can react to guests through sensors. You can also use both at different points in the evening.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf17q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf17q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf17-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf17b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your floor show",
+        "id": "lf17b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us your floor plan, the floor surface, your dates and where guests will stand, sit or dance. We will reply with a plan covering content, projector placement and setup. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">book a call with our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/floors",
+ "path": "/services/projection-mapping/floors",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/floors"
+}

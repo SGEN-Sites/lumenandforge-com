@@ -1,0 +1,895 @@
+{
+ "title": "Technical Support Plans & Pricing | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Subscription tech support for Lumen and Forge projection domes and installs, from $200/month. Compare Basic to Enterprise tiers, response times and rates."
+  ],
+  [
+   "og:title",
+   "Technical Support Plans & Pricing | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/tech-support"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Subscription tech support for Lumen and Forge projection domes and installs, from $200/month. Compare Basic to Enterprise tiers, response times and rates."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Technical Support Plans & Pricing | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Subscription tech support for Lumen and Forge projection domes and installs, from $200/month. Compare Basic to Enterprise tiers, response times and rates."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/tech-support",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tech Support\",\"item\":\"https://lumenandforge.com/tech-support\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-tech-support page_id-19",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mojqfip080spt",
+    "k": [
+     {
+      "t": "g",
+      "id": "ibr9",
+      "k": [
+       {
+        "t": "ol",
+        "k": [
+         {
+          "h": "<a href=\"/\">Home</a>"
+         },
+         {
+          "h": "/Tech Support"
+         }
+        ],
+        "c": "sg-breadcrumb"
+       },
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Tech Support Plans",
+        "id": "if1g"
+       },
+       {
+        "t": "p",
+        "h": "Flexible monthly support plans tailored to your business needs."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "cards-slider",
+    "k": [
+     {
+      "t": "g",
+      "c": "info",
+      "k": [
+       {
+        "t": "p",
+        "h": "Basic",
+        "c": "title"
+       },
+       {
+        "t": "p",
+        "h": "$200/mo",
+        "c": "pricing"
+       },
+       {
+        "t": "p",
+        "h": "Best for minimal <br>support needs",
+        "c": "content"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Included Hours 1 hour / month"
+         },
+         {
+          "h": "Additional Hourly Rate $190/Hr"
+         },
+         {
+          "h": "Off-Hours Rate (1.25x Multiplier) $237.50/hr"
+         },
+         {
+          "h": "Premium Support Availability Mon-Fri: 9 AM – 6 PM;<br> Sat-Sun: 10 AM – 6 PM"
+         },
+         {
+          "h": "Response Time 48-hrs"
+         }
+        ],
+        "c": "feature-lists"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"https://buy.stripe.com/3cI3cw7Xt8Zj7iL9Z1co006\">GET STARTED</a>",
+        "c": "ctas"
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "info",
+      "k": [
+       {
+        "t": "p",
+        "h": "Essential",
+        "c": "title"
+       },
+       {
+        "t": "p",
+        "h": "$500/mo",
+        "c": "pricing"
+       },
+       {
+        "t": "p",
+        "h": "Best for ongoing <br>support",
+        "c": "content"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Included Hours 3 hours / month"
+         },
+         {
+          "h": "Additional Hourly Rate $170/Hr"
+         },
+         {
+          "h": "Off-Hours Rate (1.25x Multiplier) $212.50/hr"
+         },
+         {
+          "h": "Premium Support Availability Mon-Fri: 6 AM – 10 PM; <br>Sat-Sun: 10 AM – 6 PM"
+         },
+         {
+          "h": "Response Time 24-hrs"
+         }
+        ],
+        "c": "feature-lists"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"https://buy.stripe.com/dR63cfgR94Kqe3e3cg\">GET STARTED</a>",
+        "c": "ctas"
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "info",
+      "k": [
+       {
+        "t": "p",
+        "h": "Professional",
+        "c": "title"
+       },
+       {
+        "t": "p",
+        "h": "$1,300/mo",
+        "c": "pricing"
+       },
+       {
+        "t": "g",
+        "c": "content",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/05/image-102.png",
+          "alt": "Verified checkmark badge"
+         },
+         {
+          "t": "p",
+          "h": "Most Popular"
+         }
+        ]
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Included Hours 8 hours / month"
+         },
+         {
+          "h": "Additional Hourly Rate $160/Hr"
+         },
+         {
+          "h": "Off-Hours Rate (1.25x Multiplier) $200/hr"
+         },
+         {
+          "h": "Premium Support Availability Mon-Fri: 6 PM – 2 AM; <br> Sat-Sun: 10 AM – 6 PM"
+         },
+         {
+          "h": "Response Time 12-hrs"
+         }
+        ],
+        "c": "feature-lists"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"https://buy.stripe.com/eVacMPbwPa4Ke3e5kn\">GET STARTED</a>",
+        "c": "ctas"
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "info",
+      "k": [
+       {
+        "t": "p",
+        "h": "Premium",
+        "c": "title"
+       },
+       {
+        "t": "p",
+        "h": "$2,200/mo",
+        "c": "pricing"
+       },
+       {
+        "t": "p",
+        "h": "Best for busy <br>businesses",
+        "c": "content"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Included Hours 15 hours / month"
+         },
+         {
+          "h": "Additional Hourly Rate $145/Hr"
+         },
+         {
+          "h": "Off-Hours Rate (1.25x Multiplier) $181.25/hr"
+         },
+         {
+          "h": "Premium Support Availability Mon-Fri: 6 PM – 2 AM; <br>Sat-Sun: 10 AM – 6 PM"
+         },
+         {
+          "h": "Response Time Within 6-hrs + Priority"
+         }
+        ],
+        "c": "feature-lists"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"https://buy.stripe.com/cN27sv8kDel01gseUZ\">GET STARTED</a>",
+        "c": "ctas"
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "enterprise-card",
+      "k": [
+       {
+        "t": "g",
+        "c": "info",
+        "k": [
+         {
+          "t": "p",
+          "h": "Enterprise",
+          "c": "title",
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "pricing-section",
+          "k": [
+           {
+            "t": "p",
+            "h": "Custom",
+            "c": "pricing",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "CONTACT US",
+            "c": "contact-us",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Ideal for larger companies",
+          "c": "content",
+          "x": 1
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "Included Hours Custom"
+           },
+           {
+            "h": "Additional Hourly Rate Negotiated"
+           },
+           {
+            "h": "Off-Hours Rate (1.25x Multiplier) Negotiated"
+           },
+           {
+            "h": "Premium Support Availability 24/7 Support"
+           },
+           {
+            "h": "Response Time Dedicated SLA"
+           }
+          ],
+          "x": 1,
+          "c": "feature-lists"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/contact-us\">GET STARTED</a>",
+          "c": "ctas",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_moqtprhyciwvi",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mosfcucca5c60",
+      "k": [
+       {
+        "t": "g",
+        "c": "support-grid",
+        "k": [
+         {
+          "t": "g",
+          "c": "-left",
+          "k": [
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Additional Details and Rules"
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "<strong>Non-Rolling Hours:</strong> Unused hours do not carry over."
+             },
+             {
+              "h": "<strong>Off-Hours Support:</strong> Billed at 1.25x the discounted rate, including weekends."
+             },
+             {
+              "h": "<strong>On-Call Support:</strong> Requires 72-hour scheduling in advance."
+             },
+             {
+              "h": "<strong>Overage Hours:</strong> Once included hours are used, additional hours are billed at the tier's discounted rate."
+             },
+             {
+              "h": "<strong>Enterprise Plan:</strong> Tailored to client needs, including dedicated engineers, custom SLAs, 24/7 support, and negotiated pricing."
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "-right",
+          "k": [
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Lumen &amp; Forge Subscription-Based Support Model"
+           },
+           {
+            "t": "p",
+            "h": "Standard Rate: $220/hr<br> Business Hours: Monday – Friday, 9 AM – 6 PM<br> Off-Hours: Any time outside business hours, including weekends, billed at 1.25x the discounted rate"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Response Time Guarantees:"
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "<strong>Standard Support:</strong> 48 – 72 hour response during business hours"
+             },
+             {
+              "h": "<strong>Premier Support:</strong> 12-24 hour response during business hours"
+             },
+             {
+              "h": "<strong>On Call Support:</strong> Must be scheduled 72 hours in advance"
+             },
+             {
+              "h": "<strong>Enterprise:</strong> Fully customizable, including 24/7 support"
+             }
+            ]
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Subscription Tiers &amp; Pricing Model"
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "<strong>No Rollover</strong> — Unused hours expire at the end of each month"
+             },
+             {
+              "h": "<strong>No Pre-Purchase of Extra Hours</strong> — Additional work is billed at the discounted hourly rate"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "support-disclaimer-inner",
+        "k": [
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Technical Support Disclaimer – Response Time vs. Hour Utilization"
+         },
+         {
+          "t": "p",
+          "h": "Technical support subscriptions guarantee response times in accordance with the selected support tier, not the utilization of the included support hours."
+         },
+         {
+          "t": "p",
+          "h": "Monthly subscription fees secure technical support availability and guaranteed response times, with access to a specified number of support hours per billing period. These hours represent the maximum included support time, not a guaranteed amount of work to be performed."
+         },
+         {
+          "t": "p",
+          "h": "Unused support hours do not roll over, accumulate, qualify for refunds, or result in credits toward future services."
+         },
+         {
+          "t": "p",
+          "h": "Subscription fees remain payable in full regardless of the number of support hours utilized during the billing period."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/tech-support",
+ "path": "/tech-support",
+ "status": 200,
+ "final": "https://lumenandforge.com/tech-support"
+}

@@ -1,0 +1,3905 @@
+{
+ "title": "Immersive 360° Content and Animation | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Lumen and Forge creates custom animated content for domes, projection mapping and interactive installations, from storyboards to photorealistic renders."
+  ],
+  [
+   "og:title",
+   "Immersive 360° Content and Animation | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/animation-visual-storytelling"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Lumen and Forge creates custom animated content for domes, projection mapping and interactive installations, from storyboards to photorealistic renders."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive 360° Content and Animation | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Lumen and Forge creates custom animated content for domes, projection mapping and interactive installations, from storyboards to photorealistic renders."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/animation-visual-storytelling",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/animation-visual-storytelling#service\",\"name\":\"Animation \\u0026 Visual Storytelling\",\"serviceType\":\"Animation and visual storytelling\",\"description\":\"Our in-house animation team creates custom 3D content built specifically for immersive formats, content designed not just to fill a screen, but to transform a space.\",\"url\":\"https://lumenandforge.com/services/animation-visual-storytelling\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"United States\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/animation-visual-storytelling#faq\",\"url\":\"https://lumenandforge.com/services/animation-visual-storytelling\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is immersive storytelling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Immersive storytelling is narrative design built for 360-degree space rather than a flat screen. It accounts for where the audience stands, what pulls their attention, and how that attention moves over time. At Lumen \\u0026 Forge, it\\u0027s the foundation of everything we build, from projection dome shows to large-scale brand activations.\"}},{\"@type\":\"Question\",\"name\":\"What are the different types of projection mapping?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Projection mapping breaks down by surface and scale: object mapping (products, sculptures, set pieces), architectural mapping (building facades, interior walls), and arena or stage mapping for large live events. There\\u0027s also motion-tracked mapping, where content responds to movement in real time. Each type requires different content pipelines, projector specs, and spatial calibration, so the approach is always built around the specific surface and environment.\"}},{\"@type\":\"Question\",\"name\":\"What makes a good interactive animation?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Good interactive animation is invisible; the audience doesn\\u0027t think about the system, they just respond to it. That means the motion has to be readable (clear silhouettes, strong contrast, cause-and-effect feedback) and technically sound so state transitions like idle, trigger, and response blend without hitching. The craft is in making something feel reactive and alive without overcomplicating the logic underneath it.\"}},{\"@type\":\"Question\",\"name\":\"What is AR content?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Augmented reality content layers digital visuals (3D models, animations, data, or effects) onto a real-world environment through a screen or headset. Unlike VR, the physical space stays visible; AR adds to it rather than replacing it. It\\u0027s used across brand activations, trade shows, training, and experiential installations where you want to enhance a physical environment without pulling people fully out of it.\"}},{\"@type\":\"Question\",\"name\":\"What is a projection dome?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A projection dome is a spherical or hemispherical structure purpose-built to wrap an audience in 360-degree projected content. Lumen \\u0026 Forge offers geodesic and inflatable domes ranging from 10-foot portable setups to 200-foot large-scale venues. They\\u0027re used for immersive shows, brand experiences, concerts, education, and any context where the goal is group immersion rather than a passive viewing experience.\"}},{\"@type\":\"Question\",\"name\":\"How is VR content created?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"VR content starts with 3D modeling and environment design built specifically for real-time rendering, where performance budgets and spatial scale matter far more than in linear animation. From there, it moves through lighting, interaction design, and engine integration (typically in Unreal or Unity) with constant attention to how the space feels at human scale inside a headset. Audio is equally critical; spatial sound is one of the primary tools for directing focus when you can\\u0027t control where someone looks.\"}},{\"@type\":\"Question\",\"name\":\"What is MoCap used for?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Motion capture translates real human performance, body mechanics, weight, timing, and subtle acting choices, directly onto a digital character rig, giving animators a foundation that would take far longer to build from scratch. It\\u0027s used across cinematic cutscenes, game animation, simulation training, and live virtual production where authentic movement is the priority. The raw data always needs cleanup and refinement, but when it\\u0027s done right, the character moves like it\\u0027s thinking rather than being pushed through poses.\"}},{\"@type\":\"Question\",\"name\":\"What is the process of previsualization?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Previz is a low-fidelity 3D plan of your production, covering camera paths, staging, timing, and spatial layout, built before final assets exist so the entire team can align on what\\u0027s actually happening and where. For live events and projection work, it\\u0027s how we test sightlines, scale content to a real venue, and pressure-test cue timing before anything is on-site. The goal is to surface problems when they\\u0027re cheap to fix, not during load-in.\"}}]},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/services/animation-visual-storytelling#video-1052467998\",\"name\":\"Full Service 3D Animation Studio\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1977456600-ac1248af61171e05ff1961d19eeb4158f4705b112367e20a940702cfa0093bf2-d_1280?region=us\",\"uploadDate\":\"2025-01-31\",\"duration\":\"PT20S\",\"embedUrl\":\"https://player.vimeo.com/video/1052467998\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/services/animation-visual-storytelling#video-1052468012\",\"name\":\"Interactive Content\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1977456616-e200972d9be3097a1e20a36e1820983552c03dec818003f4eeb8a284aa4f1283-d_1280?region=us\",\"uploadDate\":\"2025-01-31\",\"duration\":\"PT13S\",\"embedUrl\":\"https://player.vimeo.com/video/1052468012\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/services/animation-visual-storytelling#video-1052468023\",\"name\":\"Dome Master Content\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1977456620-639fc4cdaa7b7e74b4d6c39359d0dace0d6e42113134da2cd7964be1d04f4a6f-d_1280?region=us\",\"uploadDate\":\"2025-01-31\",\"duration\":\"PT17S\",\"embedUrl\":\"https://player.vimeo.com/video/1052468023\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Animation \\u0026 Visual Storytelling\",\"item\":\"https://lumenandforge.com/services/animation-visual-storytelling\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-animation-visual-storytelling page_id-14",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mogr844w7mxiy",
+    "vb": "/sites/sgen_lumenandforge_com/uploads/2026/09/animation-storytelling-1080.mp4",
+    "k": [
+     {
+      "t": "video",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/09/animation-storytelling-1080.mp4",
+      "all": [
+       "/sites/sgen_lumenandforge_com/uploads/2026/09/animation-storytelling-1080.mp4"
+      ],
+      "bg": true,
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "g",
+      "id": "comp_mogr844w0be83",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mpnqezrfit5js",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/services\">Services</a>"
+           },
+           {
+            "h": "/Animation &amp; Visual Storytelling"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Animation &amp; Visual Storytelling",
+          "id": "i8xe"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "ify7",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#comp_mojdr4gjbjtxm\">Capabilities</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#irfgj\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#ibkbi\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogrp6mr16una",
+    "k": [
+     {
+      "t": "g",
+      "id": "i8wtv",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mogs1vb1e16af",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Our Studio",
+          "id": "ijf2e"
+         },
+         {
+          "t": "p",
+          "h": "Experts in large format, immersive &amp; 360 Animated Content and Storytelling",
+          "c": "sgb-component sgb-component-heading"
+         },
+         {
+          "t": "p",
+          "h": "At Lumen &amp; Forge, we live and breathe immersive animation—drawing on our decades of combined experience to craft truly engaging stories that leap off the screen and into real-world spaces. While mobile-friendly content has its place, we believe immersive experiences are meant to envelop audiences, bringing entire environments to life using bespoke technology solutions. Our philosophy is simple: cutting-edge tools alone don’t create memorable experiences; it’s the heart of the story that truly resonates. By focusing on content as the driving force and the ability to leverage advanced interactive elements, we ensure that each project stands out, no matter the final medium."
+         },
+         {
+          "t": "p",
+          "h": "CONTACT US AND LET US BRING YOUR VISION TO LIFE. NO PROJECT IS TOO BIG.",
+          "c": "sgb-component sgb-component-heading"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"#sgp_2\">Book a Call</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "g",
+        "id": "comp_mogs31662lex7",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Immersive Storytelling That Engages",
+          "id": "i3g92"
+         },
+         {
+          "t": "g",
+          "id": "i601f",
+          "k": [
+           {
+            "t": "p",
+            "h": "Immersive storytelling demands a distinct approach compared to traditional animation, inviting audiences to become active participants in the narrative. From character-driven tales to visually striking, ambient environments, we excel at weaving engaging narratives that mesmerize viewers, often integrating interactive technology with the help of Unreal Engine, Notch, TouchDesigner &amp; more."
+           },
+           {
+            "t": "p",
+            "h": "This enables viewers to influence the storyline and deepen their connection with the experience. Our collaborative process begins by identifying the visual aesthetic, tone, and format through storyboards and moodboards. After concepts are honed, we leverage our vast toolkit &amp; rockstar creatives to deliver world-class animations once only achievable by the biggest studios and budgets."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogsidt403yr2",
+    "k": [
+     {
+      "t": "g",
+      "id": "io877",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Take A Closer Look",
+        "id": "ibqph",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "comp_mogsnszqdhh3p",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-940.png",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mogss9mxj639w",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "A Deeper Look Into Animation &amp; Visual Story Telling",
+            "id": "i9kic",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#\">Watch the Film</a>",
+            "c": "sgb-component sgb-component-cta",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/animation-png-1.png",
+          "alt": "Iridescent 3D render crystal geometric shapes",
+          "w": 1142,
+          "h": 712,
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "takeACloserLook",
+        "c": "take-a-closer-look",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/animation-png-1.png",
+          "alt": "Event and Project Design",
+          "w": 1142,
+          "h": 712,
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "contentStyles",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "A Deeper Look Into Animation &amp; Visual Story Telling",
+            "id": "takeACloserLookContent",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#\">Watch the Film</a>",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "comp_mojdr4gjbjtxm",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Visual Story Telling Capabilities",
+          "id": "i0y5t"
+         },
+         {
+          "t": "p",
+          "h": "Lumen and Forge’s immersive domes can take audiences anywhere in the universe. Available in both geodesic and inflatable options, our dome venues are equipped with state-of-the-art projection systems and rock solid infrastructure. Each projection dome is tailored for unique occasions, ensuring a versatile platform for any event’s demands."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "carouselTrackz12",
+    "c": "airbnb-carousel-trackz",
+    "k": [
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/1052467998?mute=1&loop=1&background=1&autoplay=1&playsinline=1&muted=1",
+          "title": "Full-Service 3D Animation Studio",
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Full-Service 3D Animation Studio",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Full-Service 3D Animation Studio"
+         },
+         {
+          "t": "p",
+          "h": "We have the power to create any content in our Full-Service 3D Animation studio. Our talented 3D animators build entire worlds that can incorporate a variety of themes or concepts. We offer motion capture, photorealistic rendering, environmental building, stylized scenes and characters, and other 3D animation services using the most modern render engines and technology."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana_projection_mapping_content_custom.webp",
+          "alt": "Projection Mapping Visuals",
+          "w": 1080,
+          "h": 720,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Projection Mapping Visuals",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Projection Mapping Visuals"
+         },
+         {
+          "t": "p",
+          "h": "Projection mapping turns any surface or object into a live canvas. Content created for projection mapping uses a number of techniques to produce images that are specifically created for the 2D or 3D surface. Complex methods such as photogrammetry can be used to create an accurate 3D rendering of the projection surface before content production begins. Custom content is strategically mapped to the projection surface, such as a skyscraper or mannequin, creating an illusionary wonder."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/1052468012?mute=1&loop=1&background=1&autoplay=1&playsinline=1&muted=1",
+          "title": "Interactive Animations",
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Interactive Animations",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Interactive Animations"
+         },
+         {
+          "t": "p",
+          "h": "Add an interactive element to your custom content, allowing your audience to become a part of the story. Interactive content is the process of creating pre-built animations that can be triggered or activated by sensors to create unique experiences. We utilize software like Unreal Engine to design to make “micro-video games” where your audience can manipulate the visuals through their movement or touch, the ultimate form of engaging content!"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian_ar_content_snap.webp",
+          "alt": "AR Content",
+          "w": 1080,
+          "h": 608,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "AR Content",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "AR Content"
+         },
+         {
+          "t": "p",
+          "h": "Augmented reality (AR) is a technology that has risen in popularity- and for excellent reasons. AR takes real-world objects and enhances them through computer-generated perceptual information through stimuli such as sound or visuals. AR content is similar to VR, but audiences utilize phones or other smart devices to view content instead of using goggles. The experience is both immersive and interactive in a unique and innovative way."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "g",
+          "c": "card-mediaz",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/1dfa91e80c3cad2c0d09492135a4030350ec28f5.png",
+            "alt": "Dome Master Content",
+            "w": 328,
+            "h": 189
+           },
+           {
+            "t": "iframe",
+            "src": " https://player.vimeo.com/video/1052468023?mute=1&loop=1&background=1&autoplay=1&playsinline=1&muted=1",
+            "title": "Dome Master Content"
+           }
+          ]
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Dome Master Content",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Dome Master Content"
+         },
+         {
+          "t": "p",
+          "h": "Dome venues transport audiences into a seamless, immersive experience. Our leading-edge projection technology uses content created in an ultra-high, 360-degree resolution that allows content to be projected onto a dome structure of any size. We can create custom animations, 3D animations, and visuals- even capture live-action content."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/niels_vr_goggles_virtual_reality_content.webp",
+          "alt": "VR Content",
+          "w": 1080,
+          "h": 720,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "VR Content",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "VR Content"
+         },
+         {
+          "t": "p",
+          "h": "Virtual reality (VR) is an innovative tool that uses goggles to immerse audience members in your story fully. VR is created in a stereoscopic view -- which differentiates the two eyes to create a 3D effect. Our team can capture custom content or leverage pre-built content taken with an omnidirectional camera and edited to produce a fully immersive experience."
+         },
+         {
+          "t": "p",
+          "h": "These technical diagrams consist of cad drawings like building layouts , cabling diagrams, technical schematics , material lists, winch deck layouts and technical drawings in general. For added accuracy, we can take our conceptual 3D renders and turn them into to technical drawings that can be used at the approval phase. We use software such as Rhino, AutoCAD and Solidworks to create schematic drawings that enable you to meticulously plan the logistics of your project."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/living-3.png",
+          "alt": "Pre-visualization",
+          "w": 2048,
+          "h": 1153,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Pre-visualization",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Pre-visualization"
+         },
+         {
+          "t": "p",
+          "h": "Previsualization services, commonly referred to as 3D previz, architectural visualization walkthroughs, or virtual production previs, is a 3D plan of shots or fly through of your staging, timing, and camera movement before final production. It helps teams answer “what happens, where, and for how long” early, when changes are cheap. Previz often includes temporary models, simple lighting, and proxy animation to communicate intent without waiting on final assets. In live events and immersive shows, venue visualization and projection mapping previs test sightlines, scale, and pacing within the actual venue layout. It’s a coordination tool: directors, designers, and technical teams align on requirements like camera paths, render needs, and cue timing. A strong 3D production planning workflow reduces surprises and prevents expensive rework later."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/screenshot-2026-03-26-at-15042-pm.png",
+          "alt": "Immersive Story Boarding",
+          "w": 1156,
+          "h": 649,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Immersive Story Boarding",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Immersive Story Boarding"
+         },
+         {
+          "t": "p",
+          "h": "Immersive storyboarding, also referred to as VR storyboarding, 360 video storyboarding, or immersive experience design planning, maps a narrative tailored to your immersive space instead of a traditional flat frame, so you plan what the audience sees in every direction. It defines where the viewer stands, what pulls their attention, and how that attention shifts over time. You’ll typically block out “beats” as spatial moments entrances, reveals, and transitions rather than traditional cuts alone. Good immersive boards also document interaction points, a critical part of interactive storytelling design, noting what happens if a user looks away, walks forward, or triggers an event. They often include timing, audio cues, and lighting notes because sound and contrast are major drivers of focus in immersive media. The goal is to make the experience readable and emotionally paced even when the audience has agency."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/screenshot-2026-03-26-at-15324-pm.png",
+          "alt": "Character Animation",
+          "w": 1159,
+          "h": 508,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Character Animation",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Character Animation"
+         },
+         {
+          "t": "p",
+          "h": "Character animation services, often referred to as 3D character animation, game character animation, or CG character animation, is the craft of making a character feel alive through motion, timing, and performance. It covers body mechanics (weight, balance, momentum) and acting choices (intent, emotion, and reaction). Animators work with poses and arcs to ensure movements are clear and appealing from multiple angles. A strong workflow includes blocking key poses, refining timing, then adding polish like overlap, follow-through, and subtle facial motion. In games and interactive applications, animation for video games must support responsiveness, blending states like idle, walk, run, jump, and hit reactions seamlessly through animation blending systems and game engine animation pipelines. Ultimately, great character animation makes viewers believe the character is thinking, not just moving."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/environment-design.png",
+          "alt": "Environmental Design",
+          "w": 2048,
+          "h": 1051,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Environmental Design",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Environmental Design"
+         },
+         {
+          "t": "p",
+          "h": "Environmental design for games, also known as 3D environment design, virtual environment design, or game environment art, creates the spaces where stories and gameplay happen, shaping mood, navigation, and worldbuilding. It blends architecture, landscape, props, materials, and lighting to communicate time, place, and culture quickly. Designers consider composition and focal points to guide the eye and help users orient themselves, especially in VR environment design and immersive space design. Practical constraints matter too: performance budgets, modular building kits, collision boundaries, and readability at different distances. Strong environments support storytelling through details such as wear, signage, clutter, and color language without needing exposition, which is key in interactive environment design and game level design services. The best spaces feel coherent, functional, and purposeful, even when stylized."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/mocap.png",
+          "alt": "Motion Capture (MoCap)",
+          "w": 2048,
+          "h": 1152,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Motion Capture (MoCap)",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Motion Capture (MoCap)"
+         },
+         {
+          "t": "p",
+          "h": "Motion capture services, commonly referred to as MoCap animation, 3D motion capture, or performance capture technology, records real human movement and translates it to a digital character rig. It’s widely used to capture natural timing and nuanced performance, especially for complex actions or realistic acting in video game development, film production, and VR experiences. A typical pipeline includes planning the shoot, capturing data (body, face, hands), cleaning and solving the motion, then retargeting it to the character. MoCap rarely drops straight into a final scene; it usually needs edits for foot slippage, contact points, and stylization. In interactive projects, captured motion must also be organized into reusable clips that blend well between states. When done well, motion capture gives authenticity while still leaving room for animator driven refinement, making it a core tool in AAA game animation, simulation training visuals, and cinematic production pipelines."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/video-game-simulation-visuals.png",
+          "alt": "Video Game & Simulation Visuals",
+          "w": 2048,
+          "h": 1152,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Video Game &amp; Simulation Visuals",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Video Game &amp; Simulation Visuals"
+         },
+         {
+          "t": "p",
+          "h": "Video game visuals, also known as game art production, real time 3D graphics, and simulation graphics design, focus on clarity, performance, and real-time rendering constraints. Artists build assets characters, props, environments optimized for polygon count, texture memory, and shader complexity. Visual design also supports gameplay readability through strong silhouettes, contrast, UI hierarchy, and effects that communicate cause and effect, which are essential in game UI design and interactive visual design. Simulations often add requirements like physically plausible lighting, accurate scale, and consistent material behavior for training or engineering contexts. Real time workflows emphasize LOD systems, baked versus dynamic lighting decisions, and efficient VFX, all critical for Unreal Engine development, Unity game development, and high performance game rendering. The objective is a visual style that looks great while staying stable at target frame rates and hardware limits."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogw3hup43ilt",
+    "k": [
+     {
+      "t": "g",
+      "id": "i9lll",
+      "k": [
+       {
+        "t": "h",
+        "l": 4,
+        "h": "Featured Projects",
+        "id": "i56gg"
+       },
+       {
+        "t": "p",
+        "h": "Lumen and Forge’s immersive domes can take audiences anywhere in the universe. Available in both geodesic and inflatable options, our dome venues are equipped with state-of-the-art projection systems and rock solid infrastructure. Each projection dome is tailored for unique occasions, ensuring a versatile platform for any event’s demands."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "comp_moar10ge5awyg",
+    "k": [
+     {
+      "t": "g",
+      "id": "Anim_pk3Track",
+      "c": "Anim_pk3-track",
+      "k": [
+       {
+        "t": "link",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "aria": "Don Julio Stratosphere – Super Bowl 2024 - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/don_julio_1942_stratosphere_projection_mapping__1_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Don Julio Stratosphere – Super Bowl 2024"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "aria": "Texas Tech 100th Anniversary - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_centennial_100_projection_mapping.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Texas Tech 100th Anniversary"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "aria": "The X Pot - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The X Pot"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "The Venetian Holiday Show - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Venetian Holiday Show"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "US Marines Luxury Home - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "US Marines Luxury Home"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+        "aria": "McLaren x Mastercard – Stratosphere - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/f1_mastercard_mclaren_stratosphere_las_vegas_sign.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "McLaren x Mastercard – Stratosphere"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/tropicana-world-record",
+        "aria": "Tropicana World Record - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana-projection-mapping-02-2022-1-1-1-3.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Tropicana World Record"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Samuel Adams Air & Après - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Samuel Adams Air &amp; Après"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+        "aria": "Worldmark Wyndham Mural - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_astronaut-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Worldmark Wyndham Mural"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "aria": "League of Legends 360° Nightclub - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "League of Legends 360° Nightclub"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "Nat Geo \"Beneath the Blue\" - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nat Geo \"Beneath the Blue\""
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Wild Child Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "aria": "Dreambox360 5D Entertainment - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Dreambox360 5D Entertainment"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott x Air Jordan – ComplexCon - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Travis Scott x Air Jordan – ComplexCon"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep 4D Immersive Theater - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Jeep 4D Immersive Theater"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "aria": "The Dome, Miami - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Dome, Miami"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "Bitmain WDMS Crypto Conference - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Bitmain WDMS Crypto Conference"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "aria": "Don Julio Stratosphere – Super Bowl 2024 - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/don_julio_1942_stratosphere_projection_mapping__1_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Don Julio Stratosphere – Super Bowl 2024"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "aria": "Texas Tech 100th Anniversary - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_centennial_100_projection_mapping.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Texas Tech 100th Anniversary"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "aria": "The X Pot - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The X Pot"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "The Venetian Holiday Show - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Venetian Holiday Show"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "US Marines Luxury Home - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "US Marines Luxury Home"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+        "aria": "McLaren x Mastercard – Stratosphere - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/f1_mastercard_mclaren_stratosphere_las_vegas_sign.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "McLaren x Mastercard – Stratosphere"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/tropicana-world-record",
+        "aria": "Tropicana World Record - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana-projection-mapping-02-2022-1-1-1-3.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Tropicana World Record"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Samuel Adams Air & Après - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Samuel Adams Air &amp; Après"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+        "aria": "Worldmark Wyndham Mural - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_astronaut-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Worldmark Wyndham Mural"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "aria": "League of Legends 360° Nightclub - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "League of Legends 360° Nightclub"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "Nat Geo \"Beneath the Blue\" - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nat Geo \"Beneath the Blue\""
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Wild Child Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "aria": "Dreambox360 5D Entertainment - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Dreambox360 5D Entertainment"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott x Air Jordan – ComplexCon - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Travis Scott x Air Jordan – ComplexCon"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep 4D Immersive Theater - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Jeep 4D Immersive Theater"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "aria": "The Dome, Miami - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Dome, Miami"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "Bitmain WDMS Crypto Conference - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Bitmain WDMS Crypto Conference"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "aria": "Don Julio Stratosphere – Super Bowl 2024 - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/don_julio_1942_stratosphere_projection_mapping__1_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Don Julio Stratosphere – Super Bowl 2024"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "aria": "Texas Tech 100th Anniversary - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_centennial_100_projection_mapping.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Texas Tech 100th Anniversary"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "aria": "The X Pot - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The X Pot"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "The Venetian Holiday Show - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Venetian Holiday Show"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "US Marines Luxury Home - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "US Marines Luxury Home"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+        "aria": "McLaren x Mastercard – Stratosphere - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/f1_mastercard_mclaren_stratosphere_las_vegas_sign.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "McLaren x Mastercard – Stratosphere"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/tropicana-world-record",
+        "aria": "Tropicana World Record - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana-projection-mapping-02-2022-1-1-1-3.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Tropicana World Record"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Samuel Adams Air & Après - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Samuel Adams Air &amp; Après"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+        "aria": "Worldmark Wyndham Mural - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_astronaut-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Worldmark Wyndham Mural"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "aria": "League of Legends 360° Nightclub - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "League of Legends 360° Nightclub"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "Nat Geo \"Beneath the Blue\" - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nat Geo \"Beneath the Blue\""
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Wild Child Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "aria": "Dreambox360 5D Entertainment - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Dreambox360 5D Entertainment"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott x Air Jordan – ComplexCon - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Travis Scott x Air Jordan – ComplexCon"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep 4D Immersive Theater - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Jeep 4D Immersive Theater"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "aria": "The Dome, Miami - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Dome, Miami"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "Bitmain WDMS Crypto Conference - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "Anim_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "Anim_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "Anim_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Bitmain WDMS Crypto Conference"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "anim2_carouselTrack",
+      "c": "anim2_carousel-track",
+      "k": [
+       {
+        "t": "link",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/don_julio_1942_stratosphere_projection_mapping__1_.webp",
+          "alt": "Don Julio Stratosphere – Super Bowl 2024"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Don Julio Stratosphere – Super Bowl 2024",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_centennial_100_projection_mapping.webp",
+          "alt": "Texas Tech 100th Anniversary"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Texas Tech 100th Anniversary",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "alt": "The X Pot"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The X Pot",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "alt": "The Venetian Holiday Show"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Venetian Holiday Show",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "alt": "US Marines Luxury Home"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "US Marines Luxury Home",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/f1_mastercard_mclaren_stratosphere_las_vegas_sign.webp",
+          "alt": "McLaren x Mastercard – Stratosphere"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "McLaren x Mastercard – Stratosphere",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/tropicana-world-record",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana-projection-mapping-02-2022-1-1-1-3.webp",
+          "alt": "Tropicana World Record"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Tropicana World Record",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "alt": "Samuel Adams Air & Après"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Samuel Adams Air &amp; Après",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_astronaut-1.webp",
+          "alt": "Worldmark Wyndham Mural"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Worldmark Wyndham Mural",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "alt": "League of Legends 360° Nightclub"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "League of Legends 360° Nightclub",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "alt": "Nat Geo \"Beneath the Blue\""
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Nat Geo \"Beneath the Blue\"",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "alt": "Wild Child Interactive Museum"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Wild Child Interactive Museum",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "alt": "Dreambox360 5D Entertainment"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Dreambox360 5D Entertainment",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "alt": "Travis Scott x Air Jordan – ComplexCon"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Travis Scott x Air Jordan – ComplexCon",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "alt": "Jeep 4D Immersive Theater"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Jeep 4D Immersive Theater",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "alt": "The Dome, Miami"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Dome, Miami",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "alt": "Bitmain WDMS Crypto Conference"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Bitmain WDMS Crypto Conference",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/don_julio_1942_stratosphere_projection_mapping__1_.webp",
+          "alt": "Don Julio Stratosphere – Super Bowl 2024"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Don Julio Stratosphere – Super Bowl 2024",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_centennial_100_projection_mapping.webp",
+          "alt": "Texas Tech 100th Anniversary"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Texas Tech 100th Anniversary",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "alt": "The X Pot"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The X Pot",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "alt": "The Venetian Holiday Show"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Venetian Holiday Show",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "alt": "US Marines Luxury Home"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "US Marines Luxury Home",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/f1_mastercard_mclaren_stratosphere_las_vegas_sign.webp",
+          "alt": "McLaren x Mastercard – Stratosphere"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "McLaren x Mastercard – Stratosphere",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/tropicana-world-record",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana-projection-mapping-02-2022-1-1-1-3.webp",
+          "alt": "Tropicana World Record"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Tropicana World Record",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "alt": "Samuel Adams Air & Après"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Samuel Adams Air &amp; Après",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_astronaut-1.webp",
+          "alt": "Worldmark Wyndham Mural"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Worldmark Wyndham Mural",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "alt": "League of Legends 360° Nightclub"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "League of Legends 360° Nightclub",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "alt": "Nat Geo \"Beneath the Blue\""
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Nat Geo \"Beneath the Blue\"",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "alt": "Wild Child Interactive Museum"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Wild Child Interactive Museum",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "alt": "Dreambox360 5D Entertainment"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Dreambox360 5D Entertainment",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "alt": "Travis Scott x Air Jordan – ComplexCon"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Travis Scott x Air Jordan – ComplexCon",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "alt": "Jeep 4D Immersive Theater"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Jeep 4D Immersive Theater",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "alt": "The Dome, Miami"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Dome, Miami",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "alt": "Bitmain WDMS Crypto Conference"
+         },
+         {
+          "t": "g",
+          "c": "anim2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Bitmain WDMS Crypto Conference",
+            "c": "anim2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "anim2_btn"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "<a href=\"/projects\">See All Projects</a>",
+    "c": "sgb-component sgb-component-cta"
+   },
+   {
+    "t": "sec",
+    "id": "comp_mojfo6uzbbbxw",
+    "k": [
+     {
+      "t": "g",
+      "id": "ibkbi",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Animation &amp; Visual Storytelling FAQ",
+        "id": "i2b3i"
+       },
+       {
+        "t": "g",
+        "id": "itgoi",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-i9j6f",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is immersive storytelling?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-0",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Immersive storytelling is narrative design built for 360-degree space rather than a flat screen. It accounts for where the audience stands, what pulls their attention, and how that attention moves over time. At Lumen &amp; Forge, it's the foundation of everything we build, from projection dome shows to large-scale brand activations.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What are the different types of projection mapping?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Projection mapping breaks down by surface and scale: object mapping (products, sculptures, set pieces), architectural mapping (building facades, interior walls), and arena or stage mapping for large live events. There's also motion-tracked mapping, where content responds to movement in real time. Each type requires different content pipelines, projector specs, and spatial calibration, so the approach is always built around the specific surface and environment.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What makes a good interactive animation?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Good interactive animation is invisible; the audience doesn't think about the system, they just respond to it. That means the motion has to be readable (clear silhouettes, strong contrast, cause-and-effect feedback) and technically sound so state transitions like idle, trigger, and response blend without hitching. The craft is in making something feel reactive and alive without overcomplicating the logic underneath it.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is AR content?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Augmented reality content layers digital visuals (3D models, animations, data, or effects) onto a real-world environment through a screen or headset. Unlike VR, the physical space stays visible; AR adds to it rather than replacing it. It's used across brand activations, trade shows, training, and experiential installations where you want to enhance a physical environment without pulling people fully out of it.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is a projection dome?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-4",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A projection dome is a spherical or hemispherical structure purpose-built to wrap an audience in 360-degree projected content. Lumen &amp; Forge offers geodesic and inflatable domes ranging from 10-foot portable setups to 200-foot large-scale venues. They're used for immersive shows, brand experiences, concerts, education, and any context where the goal is group immersion rather than a passive viewing experience.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How is VR content created?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-5",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "VR content starts with 3D modeling and environment design built specifically for real-time rendering, where performance budgets and spatial scale matter far more than in linear animation. From there, it moves through lighting, interaction design, and engine integration (typically in Unreal or Unity) with constant attention to how the space feels at human scale inside a headset. Audio is equally critical; spatial sound is one of the primary tools for directing focus when you can't control where someone looks.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is MoCap used for?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-6",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Motion capture translates real human performance, body mechanics, weight, timing, and subtle acting choices, directly onto a digital character rig, giving animators a foundation that would take far longer to build from scratch. It's used across cinematic cutscenes, game animation, simulation training, and live virtual production where authentic movement is the priority. The raw data always needs cleanup and refinement, but when it's done right, the character moves like it's thinking rather than being pushed through poses.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is the process of previsualization?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-i9j6f-7",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Previz is a low-fidelity 3D plan of your production, covering camera paths, staging, timing, and spatial layout, built before final assets exist so the entire team can align on what's actually happening and where. For live events and projection work, it's how we test sightlines, scale content to a real venue, and pressure-test cue timing before anything is on-site. The goal is to surface problems when they're cheap to fix, not during load-in.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "inbv6",
+          "k": [
+           {
+            "t": "p",
+            "h": "Do you have more questions?",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Didn't find what you were looking for? Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/animation-visual-storytelling",
+ "path": "/services/animation-visual-storytelling",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/animation-visual-storytelling"
+}

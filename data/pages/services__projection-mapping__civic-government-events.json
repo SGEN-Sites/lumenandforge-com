@@ -1,0 +1,835 @@
+{
+ "title": "Civic Event Projection Mapping for Cities | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Civic event projection mapping from Lumen and Forge tells a city's story on its own buildings for anniversaries, inaugurations and commemorations."
+  ],
+  [
+   "og:title",
+   "Civic Event Projection Mapping for Cities | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/civic-government-events"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Civic event projection mapping from Lumen and Forge tells a city's story on its own buildings for anniversaries, inaugurations and commemorations."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Civic Event Projection Mapping for Cities | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Civic event projection mapping from Lumen and Forge tells a city's story on its own buildings for anniversaries, inaugurations and commemorations."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/civic-government-events",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/civic-government-events#service\",\"name\":\"Civic Event Projection Mapping for Cities\",\"serviceType\":\"Civic event projection mapping\",\"description\":\"Civic event projection mapping from Lumen and Forge tells a city\\u0027s story on its own buildings for anniversaries, inaugurations and commemorations.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/civic-government-events\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/civic-government-events#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/civic-government-events\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How long does a civic show take to plan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Allow time for approvals as well as production. A typical custom projection mapping project takes 4 to 6 weeks from concept to execution. For larger builds, such as a full building facade, allow 8 to 12 weeks.\"}},{\"@type\":\"Question\",\"name\":\"Can the show use our archive photos and film?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Archive material can be an important part of a civic show, as it was for the Texas Tech centennial. Check who holds the rights to each photo, film or piece of music. Copyrighted content needs the appropriate permissions or licenses before it can be used.\"}},{\"@type\":\"Question\",\"name\":\"Can residents take part, not just watch?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They can. For interactive exhibits, we integrate sensors or touch points that trigger different content sequences, letting visitors influence what they see. This can work well for a smaller indoor display alongside the main show outside.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/civic-government-events#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Civic \\u0026 Government Events\",\"item\":\"https://lumenandforge.com/services/projection-mapping/civic-government-events\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-civic-government-events page_id-383",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf82h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_school_building_projection_mapping_red_raiders_colors.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Civic Event Projection Mapping for Anniversaries and Commemorations",
+        "id": "lf82h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Civic Event Projection Mapping for Anniversaries and Commemorations",
+        "id": "lf82h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf82h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf82-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf82-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf82-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf82b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A city hall, courthouse or historic administration building has watched a community grow for decades. On an anniversary or inauguration night, that same building can tell the story back to the people gathered in front of it. Archive photos, founding dates and familiar faces can move across the stonework, connecting the event to the place and its history."
+         },
+         {
+          "t": "p",
+          "h": "We design and build projection shows for public occasions, from the research and script to the projectors and technical setup. If you are planning a civic milestone, <a href=\"/contact-us\">tell us about the occasion and the building</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_police_officers.webp",
+        "alt": "Police officers at the Chabad of Summerlin Chanukah projection celebration",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf82-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What civic event projection mapping adds to a public occasion",
+        "id": "lf82b48"
+       },
+       {
+        "t": "g",
+        "id": "lf82b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection mapping aligns content with architectural features such as windows, columns and ledges, turning a building into a canvas for storytelling or public art. For a civic event, the building is more than a backdrop. It is part of the story. A clock tower, a row of arched windows or a carved entrance can each hold a chapter of the city's history."
+         },
+         {
+          "t": "p",
+          "h": "Large-scale projection mapping can cover stadiums, high-rises and civic buildings using blended images from multiple projectors. The result turns architecture into a stage for a shared public experience, whether the occasion is a city anniversary, a commemorative event or a public celebration."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf82-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a civic show",
+        "id": "lf82b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Research and scripting.</strong> Our team develops a visual script that sequences the projection content, from animation and archival footage to generative graphics, around the story you want to tell."
+         },
+         {
+          "h": "<strong>Working from your archive.</strong> We create custom content using your concepts or historical references. Your city's photos, documents and dates can help shape the story on the building."
+         },
+         {
+          "h": "<strong>Storyboards for sign-off.</strong> Our collaborative process begins by identifying the visual aesthetic, tone and format through storyboards and moodboards. This gives stakeholders a concrete direction to review before production moves ahead."
+         },
+         {
+          "h": "<strong>Mapping the building.</strong> We capture the architectural features of the facade before building the content, so the animation can align with the building's details."
+         },
+         {
+          "h": "<strong>Rigging and running.</strong> We mount the projectors, use custom truss where needed, blend the images into one picture and run the show for the agreed event schedule."
+         },
+         {
+          "h": "<strong>Permits and permissions.</strong> We can assist with the permissions and permits a public site may require. Copyrighted music, photos and footage also need the appropriate permissions or licenses."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf82-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Anniversaries, inaugurations and commemorations",
+        "id": "lf82b72"
+       },
+       {
+        "t": "g",
+        "id": "lf82b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>City anniversaries</strong> are a natural fit for storytelling in chapters: the founding of the city, how it has grown, the people who shaped it and what comes next. A short show that repeats through the evening gives families and visitors more than one chance to see it."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Inaugurations and openings</strong> of a new civic building or a renewed public square can use projection to introduce the place. Architect's renderings, construction footage and other visuals can lead into the finished building and the next chapter for the community."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Commemorations</strong> call for a quieter approach. A tribute might use a flag or emblem in motion on a facade, with a separate film inside for the formal part of the evening."
+         },
+         {
+          "t": "p",
+          "h": "Monuments and statues as projection surfaces have their own landmark page. Company and university milestones are covered on our anniversaries page, and remembrance events on our memorials page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf82-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Commemorative projects we have delivered",
+        "id": "lf82b84"
+       },
+       {
+        "t": "g",
+        "id": "lf82b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not published a project for a city government. These are our closest published projects: a public university's centennial on its historic building, and a commemorative event for the US Marines."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/texas-tech-100th-anniversary-celebration\">Texas Tech 100th anniversary</a>: We transformed the Texas Tech Administration Building into a canvas for the university's 100th anniversary celebration in February 2023. Seven 4K Barco projectors mounted on custom truss structures ran a five-minute show combining the university's archival media with original motion graphics and animation. The building came alive each night to tell the university's story."
+           },
+           {
+            "h": "<a href=\"/projects/us-marines-luxury-home-projection-mapping-event\">US Marines Annual Birthday Ball</a>: For four years, we projection mapped the Marines' Annual Birthday Ball at a private residence in Las Vegas, with custom military-themed visuals across the front of the home. The setup used three outdoor projectors: two pointed at the house and another projecting visuals onto the surrounding trees. A projector inside the dining room played a tribute video during dinner."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf82q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about civic projection",
+        "id": "lf82q96"
+       },
+       {
+        "t": "g",
+        "id": "lf82q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf82q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How long does a civic show take to plan?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf82q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Allow time for approvals as well as production. A typical custom projection mapping project takes 4 to 6 weeks from concept to execution. For larger builds, such as a full building facade, allow 8 to 12 weeks.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the show use our archive photos and film?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf82q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Archive material can be an important part of a civic show, as it was for the Texas Tech centennial. Check who holds the rights to each photo, film or piece of music. Copyrighted content needs the appropriate permissions or licenses before it can be used.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can residents take part, not just watch?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf82q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "They can. For interactive exhibits, we integrate sensors or touch points that trigger different content sequences, letting visitors influence what they see. This can work well for a smaller indoor display alongside the main show outside.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf82q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf82q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf82-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf82b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your civic event",
+        "id": "lf82b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the occasion, the date, the building and the story you want residents to take home. We will come back with how we would script it, map the facade and run it on the night. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/civic-government-events",
+ "path": "/services/projection-mapping/civic-government-events",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/civic-government-events"
+}

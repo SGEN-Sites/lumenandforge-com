@@ -1,0 +1,835 @@
+{
+ "title": "Film Premiere Projection Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Film premiere projection mapping for red carpets, theater exteriors, after-parties and streaming launches, built from your title's own world."
+  ],
+  [
+   "og:title",
+   "Film Premiere Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/film-premieres"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Film premiere projection mapping for red carpets, theater exteriors, after-parties and streaming launches, built from your title's own world."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Film Premiere Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Film premiere projection mapping for red carpets, theater exteriors, after-parties and streaming launches, built from your title's own world."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/film-premieres",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/film-premieres#service\",\"name\":\"Film Premiere Projection Mapping\",\"serviceType\":\"Film premiere projection mapping\",\"description\":\"Film premiere projection mapping for red carpets, theater exteriors, after-parties and streaming launches, built from your title\\u0027s own world.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/film-premieres\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/film-premieres#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/film-premieres\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can you work on a title before it is released?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Featured projects are shown anonymized when NDAs apply, and content is built from the assets your team approves for the campaign.\"}},{\"@type\":\"Question\",\"name\":\"Can you use footage we already have?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Trailer footage, key art and production stills can be edited to fit the surfaces of the venue, the same way existing video was reworked to fit a 360 space for the League of Legends party.\"}},{\"@type\":\"Question\",\"name\":\"Will outdoor projection hold up on the carpet?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the brightness of the street, the carpet lighting and the distance from projector to surface, and we plan those together. Our guide on choosing the right projector explains how brightness and throw are matched to a site.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/film-premieres#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Film Premieres \\u0026 Streaming Launches\",\"item\":\"https://lumenandforge.com/services/projection-mapping/film-premieres\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-film-premieres page_id-373",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf72h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/meta-lumenandforge-latin-grammys-13.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Film Premiere Projection Mapping for Red Carpets and Launches",
+        "id": "lf72h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Film Premiere Projection Mapping for Red Carpets and Launches",
+        "id": "lf72h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf72h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf72-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf72-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf72-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf72b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A trailer lives on a phone screen. A premiere is the one night a film or series becomes a place people can walk into, photograph and talk about the next morning. The arrival, the carpet and the party afterward all compete with every other release that week."
+         },
+         {
+          "t": "p",
+          "h": "We design projection for studios, streaming platforms, distributors and the agencies that run their launches. That covers the theater exterior, the red carpet, the after-party and the fan event that stands in for a premiere when a title goes straight to streaming. If you have a release date and a venue, <a href=\"/contact-us\">tell us about your premiere</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_installation_convention_center.webp",
+        "alt": "Cactus Jack geodesic dome going up outside the convention center for CactusCon, Las Vegas",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf72-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Where film premiere projection mapping earns its place",
+        "id": "lf72b48"
+       },
+       {
+        "t": "g",
+        "id": "lf72b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Film premiere projection mapping turns the venue into part of the title's world, so guests arrive inside the story instead of in front of a poster. Content created for projection mapping uses a number of techniques to produce images that are specifically created for the 2D or 3D surface. In practice, the key art, the color palette and the motifs of the film are rebuilt to fit the columns, marquee and walls of the actual venue."
+         },
+         {
+          "t": "p",
+          "h": "The other thing that defines a premiere is the camera. Every photographer on the carpet and every guest with a phone is producing content, so the projection has to read well in a photo, not just in person. We create rapid 3D prototypes of staging, projection, lighting, and audience sightlines so you can validate creative direction early and align stakeholders on what actually gets delivered."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf72-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we produce for a premiere night",
+        "id": "lf72b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Venue and arrival takeovers.</strong> The theater facade, entrance and lobby carry the title's look from the moment cars pull up. Larger facade work is covered on <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>."
+         },
+         {
+          "h": "<strong>Content from the title's world.</strong> Our 3D animators build entire worlds that can incorporate a variety of themes or concepts, and our process begins by identifying the visual aesthetic, tone, and format through storyboards and moodboards."
+         },
+         {
+          "h": "<strong>Photo moments guests share.</strong> Real-time camera composites, body tracking, and live VFX let guests appear inside the content, and walk away with a photo to prove it."
+         },
+         {
+          "h": "<strong>Instant delivery.</strong> Our interactive setups can include auto photo capture, with a souvenir photo emailed to the guest."
+         },
+         {
+          "h": "<strong>After-party environments.</strong> Full surround projection turns a ballroom or club into the film's setting, with content mixed live by our VJs."
+         },
+         {
+          "h": "<strong>Fan activation domes.</strong> Our geodesic domes are well suited from 10' up to 120' and can be installed anywhere from a few hours to a couple days, depending on the size."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf72-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Red carpets, after-parties and streaming launches",
+        "id": "lf72b72"
+       },
+       {
+        "t": "g",
+        "id": "lf72b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>The red carpet and theater.</strong> This is the night's main photo, so the projection is planned around where press stand and where talent stops. Facade content can hold a still frame for the carpet, then run a full sequence once guests are seated."
+         },
+         {
+          "t": "p",
+          "h": "<strong>The after-party.</strong> Here the projection becomes the room. For a League of Legends All Stars afterparty, we edited and repurposed existing videos into VJ friendly clips that fit the aspect ratio of the 360 space, and our VJs live-mixed the content to accompany the music and activities of the night."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Streaming launches.</strong> A streaming release has no single theater, so the launch moves to fan events, expos and city pop-ups. Short-run branded spaces are on <a href=\"/services/projection-mapping/pop-up-events\">pop-up projection mapping</a>, and building-scale campaigns on <a href=\"/services/projection-mapping/advertising\">projection mapping advertising</a>."
+         },
+         {
+          "t": "p",
+          "h": "For entertainment studios in Los Angeles, film premieres, television events, album release experiences, and studio lot activations all benefit from the visual scale and creative ambition that projection mapping delivers. In Atlanta, film, television, and streaming studios use it for premieres, wrap parties, franchise activations, and studio campus events. Game adaptations often pair with <a href=\"/services/projection-mapping/esports-gaming\">esports projection mapping</a>, and character appearances with <a href=\"/services/projection-mapping/holographic\">hologram projection</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf72-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Projects that show how we work under a spotlight",
+        "id": "lf72b84"
+       },
+       {
+        "t": "g",
+        "id": "lf72b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/dodgers-world-series-hollywood-sign-projection\">The Dodgers World Series tribute on the Hollywood Sign</a>. Using two Panasonic projectors, we turned the Hollywood Sign's \"D\" into a brilliant blue tribute visible across Los Angeles. The work called for long-throw projection, precise color calibration to achieve the signature Dodger blue and remote monitoring systems for the overnight display. Mapping on famous landmarks has its own page on <a href=\"/services/projection-mapping/landmarks-monuments\">landmark projection mapping</a>."
+           },
+           {
+            "h": "<a href=\"/projects/travis-scott-air-jordan-complex-con\">Travis Scott x Air Jordan at ComplexCon 2024</a>. Three geodesic domes transformed the Las Vegas Convention Center entrance, and the centerpiece 60-foot dome served as the gateway to the experience. Visitors were guided through the projection-mapped main dome before reaching the exclusive merchandise areas, the same fan journey a franchise launch needs."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf72q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions studios ask before a premiere",
+        "id": "lf72q96"
+       },
+       {
+        "t": "g",
+        "id": "lf72q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf72q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can you work on a title before it is released?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf72q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Featured projects are shown anonymized when NDAs apply, and content is built from the assets your team approves for the campaign.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can you use footage we already have?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf72q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Trailer footage, key art and production stills can be edited to fit the surfaces of the venue, the same way existing video was reworked to fit a 360 space for the League of Legends party.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will outdoor projection hold up on the carpet?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf72q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the brightness of the street, the carpet lighting and the distance from projector to surface, and we plan those together. Our guide on <a href=\"/how-to-choose-the-right-projector-for-your-immersive-installation\">choosing the right projector</a> explains how brightness and throw are matched to a site.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf72q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf72q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf72-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf72b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your premiere with us",
+        "id": "lf72b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the venue, the date, the expected guest count and any embargo or approval steps your studio needs. We will come back with how the arrival, the carpet and the party should look, and what each one needs. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/film-premieres",
+ "path": "/services/projection-mapping/film-premieres",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/film-premieres"
+}

@@ -1,0 +1,849 @@
+{
+ "title": "Outdoor Projection Mapping After Dark | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Outdoor projection mapping planned around darkness, weather and power, with high-lumen projectors, weatherized mounts and long throws set before load-in."
+  ],
+  [
+   "og:title",
+   "Outdoor Projection Mapping After Dark | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/outdoor"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Outdoor projection mapping planned around darkness, weather and power, with high-lumen projectors, weatherized mounts and long throws set before load-in."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Outdoor Projection Mapping After Dark | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Outdoor projection mapping planned around darkness, weather and power, with high-lumen projectors, weatherized mounts and long throws set before load-in."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/outdoor",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/outdoor#service\",\"name\":\"Outdoor Projection Mapping After Dark\",\"serviceType\":\"Outdoor projection mapping\",\"description\":\"Outdoor projection mapping planned around darkness, weather and power, with high-lumen projectors, weatherized mounts and long throws set before load-in.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/outdoor\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/outdoor#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/outdoor\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What time does an outdoor show start?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"After dark. For outdoor events, dusk or nighttime setups work best, and the show can start as soon as the sky is dark enough for the projection to read.\"}},{\"@type\":\"Question\",\"name\":\"What happens if the weather turns?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gear is protected in weatherproof housings and enclosures, as on the Nike show, where custom climate-controlled enclosures kept the projectors running through cold and wind.\"}},{\"@type\":\"Question\",\"name\":\"Do we need permission to project?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually, yes. Outdoor projection can fall under local rules for outdoor advertising, and the owner of the surface has to agree. Check both early so the dates hold.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/outdoor#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Outdoor Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/outdoor\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-outdoor page_id-326",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf22h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/09/a53c6a1b_c1e2_4ea3_a1da_9d4f7be23bdd.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Outdoor Projection Mapping Built for Brightness, Weather and Distance",
+        "id": "lf22h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Outdoor Projection Mapping Built for Brightness, Weather and Distance",
+        "id": "lf22h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf22h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf22-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf22-s5\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf22b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Outdoors, there’s no ceiling to rig from, no dimmer switch and no guarantee about the weather. But there’s also no limit on the size of the canvas or the crowd that can see it."
+         },
+         {
+          "t": "p",
+          "h": "We take projection outside for brands, cities, universities, venues and private events, lighting up buildings, landmarks, walls and gardens. If your show belongs under the night sky, <a href=\"/contact-us\">tell us where and when</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/building_projection_nike_beyond_salt_lake_city_nba.webp",
+        "alt": "Nike Air Jordan projection on the Radisson Hotel in Salt Lake City at dusk",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What outdoor projection mapping has to overcome",
+        "id": "lf22b48"
+       },
+       {
+        "t": "g",
+        "id": "lf22b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Outdoor projection mapping puts light onto surfaces that were never built to be screens, in conditions nobody can switch off. Three things decide whether it works: how dark it is, how bright the projectors are, and how well the gear survives the night."
+         },
+         {
+          "t": "p",
+          "h": "Darkness comes first. Even a 50,000-lumen projector will struggle outdoors during the day. High-brightness projectors and weatherproofing can handle dusk-to-dark events, though direct sunlight will wash out projections, so outdoor shows are scheduled from dusk onward. If a site needs visuals in daylight, a facade could integrate LED panels into windows for dynamic brightness during daylight, with projection taking over after sunset."
+         },
+         {
+          "t": "p",
+          "h": "Brightness comes second. Outdoors and on buildings, it is common to use multiple 20,000 to 50,000 lumen projectors and often stacked for brightness to achieve vivid results across huge surfaces. The surface matters too: dark paint, uncoated concrete or bright ambient light all increase the lumens required for a clear image."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we bring to an outdoor show",
+        "id": "lf22b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>The right projector class.</strong> Large venues and outdoor projects often require native 4K or high-end WUXGA laser projectors in the 20,000 to 50,000 lumen class, long-throw lenses, weatherized mounts and camera-based auto-calibration."
+         },
+         {
+          "h": "<strong>Weather protection.</strong> Projectors need ventilation, precise mounting and protection from dust and weather, so every outdoor rig is planned with housings, cooling and secure mounts."
+         },
+         {
+          "h": "<strong>Long throws from high places.</strong> Architectural mapping often needs long throws from rooftops, balconies or towers, and high-lumen projectors with sturdy mounts and weather protection."
+         },
+         {
+          "h": "<strong>Power, rigging and network.</strong> We plan sightlines, available rigging, power and network paths as early as possible, because outdoor sites rarely have them where a show needs them."
+         },
+         {
+          "h": "<strong>Stacked and blended projectors.</strong> Multiple projectors working together deliver bold visuals that cut through ambient light. Our guide to <a href=\"/blending-multiple-projectors-creating-seamless-large-scale-visuals\">blending multiple projectors</a> explains how the overlaps are hidden."
+         },
+         {
+          "h": "<strong>Content built for distance.</strong> Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team designs content that reads from across a street or a park, not just from the front row."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Approvals and permission to project",
+        "id": "lf22b72"
+       },
+       {
+        "t": "p",
+        "h": "Outdoor shows usually involve land, buildings or streets that someone else controls. Many cities and municipalities have specific regulations governing outdoor advertising, including projection mapping, and projecting in public spaces without proper permits can result in fines or disruptions. Plan for the property owner's permission and the city's rules early, alongside the technical plan. Our guide to <a href=\"/guerrilla-projection-mapping-and-the-law-what-advertisers-should-know\">projection mapping and the law</a> covers what advertisers should know."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Outdoor surfaces and formats",
+        "id": "lf22b84"
+       },
+       {
+        "t": "p",
+        "h": "Each outdoor surface has its own page. Facades on towers, hotels and venues are covered by <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>, civic icons by <a href=\"/services/projection-mapping/landmarks-monuments\">landmark projection mapping</a>, and spans over water by <a href=\"/services/projection-mapping/bridges\">bridge projection mapping</a>. Natural canvases have <a href=\"/services/projection-mapping/trees-landscapes\">tree and landscape projection</a> and <a href=\"/services/projection-mapping/mountains-cliffs\">mountain and cliff projection</a>. For formats, see <a href=\"/services/projection-mapping/large-scale\">large scale projection mapping</a>, <a href=\"/services/projection-mapping/temporary\">temporary and event projection</a>, water screen projection, <a href=\"/services/projection-mapping/tents\">tent projection mapping</a>, <a href=\"/services/projection-mapping/advertising\">projection advertising campaigns</a> and <a href=\"/services/projection-mapping/light-festivals\">light festivals</a>. When the conditions are under your control, <a href=\"/services/projection-mapping/indoor\">indoor projection mapping</a> is the other route."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22-s5",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22b94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Outdoor shows we have delivered",
+        "id": "lf22b96"
+       },
+       {
+        "t": "g",
+        "id": "lf22b98",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/nike-building-projection\">Nike Air Jordan, 2023 NBA All-Star Game</a>, Salt Lake City.</strong> With Elite Media Inc., we put a 40,000 sq ft display on the Radisson Hotel. In preparation for Salt Lake City's cold and windy weather, we custom-manufactured four weather enclosures equipped with climate control technology. The projectors were mounted on 40ft of scaffolding."
+           },
+           {
+            "h": "<strong><a href=\"/projects/dodgers-world-series-hollywood-sign-projection\">Hollywood Sign for the Dodgers</a>, Los Angeles.</strong> Using two Panasonic projectors, we turned the sign's \"D\" into a blue tribute, planning for a long throw to the elevated position and the environmental factors affecting brightness and clarity."
+           },
+           {
+            "h": "<strong><a href=\"/projects/texas-tech-100th-anniversary-celebration\">Texas Tech centennial</a>.</strong> For the university's 100th anniversary in February 2023, seven 4K Barco projectors mounted on custom truss structures ran a 5-minute show on the Administration Building."
+           },
+           {
+            "h": "<strong><a href=\"/projects/picnic-in-the-alley-outdoor-projection-space\">Picnic in the Alley</a>, Las Vegas.</strong> For a Dress for Success fundraiser, we installed 13 projectors powered by four media servers to cover thousands of square feet of walls and foliage."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22q100",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22q106",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Outdoor projection FAQ",
+        "id": "lf22q108"
+       },
+       {
+        "t": "g",
+        "id": "lf22q112",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf22q116",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What time does an outdoor show start?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf22q116-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "After dark. For outdoor events, dusk or nighttime setups work best, and the show can start as soon as the sky is dark enough for the projection to read.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What happens if the weather turns?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf22q116-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Gear is protected in weatherproof housings and enclosures, as on the Nike show, where custom climate-controlled enclosures kept the projectors running through cold and wind.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need permission to project?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf22q116-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Usually, yes. Outdoor projection can fall under local rules for outdoor advertising, and the owner of the surface has to agree. Check both early so the dates hold.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf22q118",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf22q122"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf22-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf22b134",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Take your show outside",
+        "id": "lf22b136"
+       },
+       {
+        "t": "p",
+        "h": "Send us the location, photos of the surface, where the audience will stand and your dates. We will come back with a projector plan, a power and rigging list, and the questions to settle with the site. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">talk to our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/outdoor",
+ "path": "/services/projection-mapping/outdoor",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/outdoor"
+}

@@ -1,0 +1,855 @@
+{
+ "title": "Projection Mapping Content Creation | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Projection mapping content creation from storyboard to final render, animated on a 3D model of your surface and sized for every blend, dome and viewer."
+  ],
+  [
+   "og:title",
+   "Projection Mapping Content Creation | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/content-creation"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Projection mapping content creation from storyboard to final render, animated on a 3D model of your surface and sized for every blend, dome and viewer."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Projection Mapping Content Creation | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Projection mapping content creation from storyboard to final render, animated on a 3D model of your surface and sized for every blend, dome and viewer."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/content-creation",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/content-creation#service\",\"name\":\"Projection Mapping Content Creation\",\"serviceType\":\"Projection mapping content creation\",\"description\":\"Projection mapping content creation from storyboard to final render, animated on a 3D model of your surface and sized for every blend, dome and viewer.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/content-creation\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/content-creation#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/content-creation\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How long does content take to make?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For a concert, a typical production needs 4 to 6 weeks of content creation, depending on how complex the visuals are and how many songs the show covers. Other shows are scoped on the brief.\"}},{\"@type\":\"Question\",\"name\":\"Can we use our own footage or brand assets?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We can integrate assets your own creative team or resident VJ already produces, and build the mapped content around them.\"}},{\"@type\":\"Question\",\"name\":\"Can the content be reused next year?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Once a surface is captured, the model becomes a reusable asset for seasonal shows or touring versions, so a new show can start from the same mesh.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/content-creation#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Projection Content Creation\",\"item\":\"https://lumenandforge.com/services/projection-mapping/content-creation\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-content-creation page_id-346",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf45h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_custom_content_by_lumenandforge.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Projection Mapping Content Creation, Built for Your Surface",
+        "id": "lf45h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Projection Mapping Content Creation, Built for Your Surface",
+        "id": "lf45h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf45h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf45-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf45-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf45-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf45b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A normal video is made for a rectangle. Projection content is made for one particular building, dome, car or stage, and it only looks right on that shape. Get the content wrong and the best projectors in the world will still show a picture that slides off the edges."
+         },
+         {
+          "t": "p",
+          "h": "We write, design and animate the content for our projection shows in-house, from the first storyboard to the final render. If you have a surface and a story to tell on it, <a href=\"/contact-us\">send us the brief</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_white_seating.webp",
+        "alt": "White seating under projected visuals inside the Miami projection dome",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf45-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What projection mapping content creation involves",
+        "id": "lf45b48"
+       },
+       {
+        "t": "g",
+        "id": "lf45b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection mapping content creation means producing animation for one specific surface rather than for a screen. Content has to be custom made for the object in mind, and photogrammetry can give us an accurate 3D rendering of the surface before production starts."
+         },
+         {
+          "t": "p",
+          "h": "The defining technical step is animating on that model. The scan becomes a mesh with UVs, so our artists can paint content straight onto the geometry and build every animation on the same mesh. That way the frames we render already match the real building, product or set when they reach the projectors."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf45-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What our content team delivers",
+        "id": "lf45b60"
+       },
+       {
+        "t": "g",
+        "id": "lf45b62",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong>Storyboards and moodboards.</strong> Every project starts by setting the visual style, tone and format. For immersive spaces we plan the story in every direction, including where the viewer stands and how their attention moves."
+           },
+           {
+            "h": "<strong>3D modeling and environments.</strong> Our full-service 3D animation studio covers environment building, photorealistic rendering, and stylized scenes and characters."
+           },
+           {
+            "h": "<strong>Motion capture.</strong> When a show needs real performance, our MOCAP studio turns live actors into digital characters."
+           },
+           {
+            "h": "<strong>Content sized for the projectors.</strong> We design around blend zones, aspect ratios and resolution scaling, so nothing important falls into a seam. More projectors mean more pixels, so render times and playback are planned from the start."
+           },
+           {
+            "h": "<strong>Previsualization.</strong> Before anything goes on-site, previz lets us test sightlines, scale the content to the real venue and rehearse cue timing."
+           },
+           {
+            "h": "<strong>Interactive and live-ready files.</strong> We build in Unreal Engine, Notch and TouchDesigner when content needs to react, and we can bring in assets your own creative team or resident VJ already makes."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "For the wider studio, including VR, character animation and game visuals, see <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf45-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Facades, domes and objects each need their own pipeline",
+        "id": "lf45b72"
+       },
+       {
+        "t": "g",
+        "id": "lf45b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "Each type of projection mapping needs a different content pipeline, projector spec and calibration, so we plan the workflow around the surface first."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Facades and buildings.</strong> Content follows windows, ledges and the building's own perspective. Depth illusions that make a wall open or crumble are covered on <a href=\"/services/projection-mapping/3d-projection-mapping\">3D projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Domes.</strong> A dome needs content rendered at ultra-high 360-degree resolution, which we can produce as animation, 3D work or captured live action."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Objects and sets.</strong> Products, sculptures and set pieces often sit close to the audience, and when people stand near a surface the image needs higher pixel density to stay crisp."
+         },
+         {
+          "t": "p",
+          "h": "Content generated live from cameras or data feeds is covered on <a href=\"/services/projection-mapping/real-time\">real-time projection mapping</a>, and shows cut to a soundtrack on <a href=\"/services/projection-mapping/music-synced\">music synced projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf45-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Content we have produced",
+        "id": "lf45b84"
+       },
+       {
+        "t": "g",
+        "id": "lf45b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/dreambox360-5d-immersive-entertainment\">Dreambox360</a>, Las Vegas. We created immersive 3D content using professional actors and motion capture, and our in-house animation team built experiences including \"The Arctic Ghost Ship,\" \"The Weekend Trip\" and \"Birthday Box.\""
+           },
+           {
+            "h": "<a href=\"/projects/worlds-largest-projection-dome-miami\">The Dome in Miami</a>. The 225 x 175 foot dome was pill shaped, so our content had to be custom rendered to stretch across the liner. Our creative team produced over an hour of custom 4K Domemaster content."
+           },
+           {
+            "h": "<a href=\"/projects/tropicana-world-record\">Tropicana world record</a>, Las Vegas. Our in-house creative designers built the gaming imagery and live-fed it so the game could be played in real time, while our FORGE ANVIL server adapted the feed to the building's forced perspective."
+           },
+           {
+            "h": "<a href=\"/projects/the-venetian-holiday-show\">The Venetian Holiday Spectacular</a>, Las Vegas. Our creative team designed festive characters, animations and patterns, including the 12 Days of Christmas, for the St. Marks Clock Tower."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf45q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Content questions clients ask",
+        "id": "lf45q96"
+       },
+       {
+        "t": "g",
+        "id": "lf45q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf45q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How long does content take to make?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf45q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "For a concert, a typical production needs 4 to 6 weeks of content creation, depending on how complex the visuals are and how many songs the show covers. Other shows are scoped on the brief.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we use our own footage or brand assets?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf45q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. We can integrate assets your own creative team or resident VJ already produces, and build the mapped content around them.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the content be reused next year?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf45q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Once a surface is captured, the model becomes a reusable asset for seasonal shows or touring versions, so a new show can start from the same mesh.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf45q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf45q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf45-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf45b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Start your content brief",
+        "id": "lf45b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the surface, the date, the story you want to tell and any brand assets you have. We will come back with a storyboard approach and a production plan. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/content-creation",
+ "path": "/services/projection-mapping/content-creation",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/content-creation"
+}

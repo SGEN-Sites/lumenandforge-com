@@ -1,0 +1,724 @@
+{
+ "title": "Jeep 4D Theater Dome at Winter X Games | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "A 30 ft dome with 18 motion seats, 4K 360° projection, scent and wind FX simulated off-roading in a Jeep Wrangler Rubicon for nearly 5,000 X Games guests."
+  ],
+  [
+   "og:title",
+   "Jeep 4D Theater Dome at Winter X Games | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/4d-immersive-theater-jeep"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "A 30 ft dome with 18 motion seats, 4K 360° projection, scent and wind FX simulated off-roading in a Jeep Wrangler Rubicon for nearly 5,000 X Games guests."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Jeep 4D Theater Dome at Winter X Games | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "A 30 ft dome with 18 motion seats, 4K 360° projection, scent and wind FX simulated off-roading in a Jeep Wrangler Rubicon for nearly 5,000 X Games guests."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/4d-immersive-theater-jeep",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/4d-immersive-theater-jeep#project\",\"name\":\"Jeep Dome - 4D Immersive Theater\",\"description\":\"A 30 ft dome with 18 motion seats, 4K 360° projection, scent and wind FX simulated off-roading in a Jeep Wrangler Rubicon for nearly 5,000 X Games guests.\",\"url\":\"https://lumenandforge.com/projects/4d-immersive-theater-jeep\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/4d-immersive-theater-jeep\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/jeep-dome-at-x-games-next-to-monster_energy_1080x720_2.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/dome-projection#service\",\"name\":\"Dome Projection Services\"}],\"video\":{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/projects/4d-immersive-theater-jeep#video-855462420\",\"name\":\"L\\u0026F | Jeep | X Games 4D Immersive Dome | BTS\",\"description\":\"2019 X Games 4D dome Experience. 30ft immersive projection with 360 content. The state-of-the-art dome we created for Jeep during the 2019 X Games used 4D projection mapping to create a totally unique and engaging experience. The 30ft immersive projection dome had 360-degree custom content to take guests on an off-roading Jeep experience.\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1716771212-28d6f29893d6ce1641c34e5b974a294da7b5a3e64f618789d8d244634dd96449-d_1280?region=us\",\"uploadDate\":\"2023-08-17\",\"duration\":\"PT2M30S\",\"embedUrl\":\"https://player.vimeo.com/video/855462420\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Jeep Dome - 4D Immersive Theater\",\"item\":\"https://lumenandforge.com/projects/4d-immersive-theater-jeep\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-4d-immersive-theater-jeep page_id-139",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "https://player.vimeo.com/video/1045146285?autoplay=1&muted=1&loop=1&background=1",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/1045146285?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/jeep-desktop.png",
+      "alt": "Jeep Desktop",
+      "w": 458,
+      "h": 288
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/samuel-adams-air-and-apres\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mo84xq9tmds13",
+      "k": [
+       {
+        "t": "g",
+        "id": "iwjen5",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/projects\">Projects</a>"
+           },
+           {
+            "h": "/Jeep Dome - 4D Immersive Theater"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Jeep Dome - 4D Immersive Theater",
+          "id": "ijh9o7"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Projection Mapping: When Art Meets Tech and Sport"
+         },
+         {
+          "t": "p",
+          "h": "For two consecutive years, the Jeep Dome at the Winter X-Games provided a sensational 4D experience. Lumen and Forge built an augmented reality dome that simulated riding off-road in a Jeep Wrangler Rubicon. In collaboration with <a href=\"https://inspiramarketing.com/\">Inspira Marketing</a> and the <a href=\"https://www.theastronautsguild.com/\">The Astronaut’s Guild</a>, we built a custom 4D immersive theater from the ground up."
+         },
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/855462420?autoplay=0&playsinline=1&muted=1",
+          "title": "Embedded vimeo video",
+          "c": "lf-vimeo-embed__inner"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "How We Brought Jeep's Vision To Life",
+          "id": "igebs"
+         },
+         {
+          "t": "g",
+          "id": "im3ob",
+          "k": [
+           {
+            "t": "p",
+            "h": "Our team at Lumen &amp; Forge brought the thrill of riding in a Jeep Wrangler Rubicon to life for two consecutive X-Games. We constructed a 30′ geodesic dome to house our state-of-the-art projection technology. Inside, we placed 18 motion-activated heated leather seats to simulate the Jeep. We complemented the pristine 360° visuals with scents, sounds and sensations for a fully immersive 4D theater."
+           },
+           {
+            "t": "p",
+            "h": "We created a custom solution that would seamlessly integrate all of the 4D immersive theater FX systems. Moreover, we made sure to design our interior in such a way that our projection rig was hidden from the guests’ view. Visitors could then experience the technology without seeing it, making the simulation all the more entrancing."
+           },
+           {
+            "t": "p",
+            "h": "To achieve this, we designed the dome so the projection system was invisible to guests. This allowed visitors to fully immerse in the simulation. Our custom projection rig consisted of ten 5K lumen HD laser projectors, blended and warped into a seamless 4K UHD 360° screen. A 5.1 Adam audio sound system ensured guests heard every detail. Scent boxes and fans completed the realistic 4D experience."
+           },
+           {
+            "t": "p",
+            "h": "We worked extensively with Jeep to create ultra-realistic 3D visual content of their vehicles off-roading. Our proprietary Lumen &amp; Forge Dome Master system flawlessly tied the whole experience together. Over two years, nearly 5000 X-Games attendees were awestruck by this innovative 4D theater."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mpz283yetidr4",
+        "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/jeep-dome-at-x-games-next-to-monster_energy_1080x720_2.webp",
+          "aria": "Open image via popup 1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/jeep-dome-at-x-games-next-to-monster_energy_1080x720_2.webp",
+            "alt": "Jeep Dome At X Games Next To Monster Energy",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/group_jeep_dome_watching_content_1080x720_2.webp",
+          "aria": "Open image via popup 2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/group_jeep_dome_watching_content_1080x720_2.webp",
+            "alt": "Group Jeep Dome Watching Content",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/jeep_dome_outdoor_next_to_monster_energy_tent_1080x720_2.webp",
+          "aria": "Open image via popup 3",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/jeep_dome_outdoor_next_to_monster_energy_tent_1080x720_2.webp",
+            "alt": "Jeep Dome Outdoor Next To Monster Energy Tent",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/group_jeep_dome_hands_up_excitement_1080x720_1.webp",
+          "aria": "Open image via popup 4",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/group_jeep_dome_hands_up_excitement_1080x720_1.webp",
+            "alt": "Group Jeep Dome Hands Up Excitement",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/guest_jeep_dome_outdoor_winter_gear_1080x720_2.webp",
+          "aria": "Open image via popup 5",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/guest_jeep_dome_outdoor_winter_gear_1080x720_2.webp",
+            "alt": "Guest Jeep Dome Outdoor Winter Gear",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/guest_jeep_dome_watching_immersive_forest_1080x720_2.webp",
+          "aria": "Open image via popup 6",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/guest_jeep_dome_watching_immersive_forest_1080x720_2.webp",
+            "alt": "Guest Jeep Dome Watching Immersive Forest",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/jeep_dome_interior_projection_mapping_multicolor_1080x720_2.webp",
+          "aria": "Open image via popup 7",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/jeep_dome_interior_projection_mapping_multicolor_1080x720_2.webp",
+            "alt": "Jeep Dome Interior Projection Mapping Multicolor",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation_jeep_dome2_1080x720_1.webp",
+          "aria": "Open image via popup 8",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation_jeep_dome2_1080x720_1.webp",
+            "alt": "Simulation Jeep Dome",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/outside_jeep_dome_1080x720_1.webp",
+          "aria": "Open image via popup 9",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/outside_jeep_dome_1080x720_1.webp",
+            "alt": "Outside Jeep Dome",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/4d-immersive-theater-jeep",
+ "path": "/projects/4d-immersive-theater-jeep",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/4d-immersive-theater-jeep"
+}

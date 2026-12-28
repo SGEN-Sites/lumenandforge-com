@@ -1,0 +1,589 @@
+{
+ "title": "Contact Lumen and Forge | Immersive Studio in Las Vegas",
+ "meta": [
+  [
+   "description",
+   "Ready to bring your vision to life? Contact Lumen and Forge for projection mapping, dome projection and immersive event inquiries. Based in Las Vegas, NV."
+  ],
+  [
+   "og:title",
+   "Contact Lumen and Forge | Immersive Studio in Las Vegas"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/contact-us"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Ready to bring your vision to life? Contact Lumen and Forge for projection mapping, dome projection and immersive event inquiries. Based in Las Vegas, NV."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Contact Lumen and Forge | Immersive Studio in Las Vegas"
+  ],
+  [
+   "twitter:description",
+   "Ready to bring your vision to life? Contact Lumen and Forge for projection mapping, dome projection and immersive event inquiries. Based in Las Vegas, NV."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/contact-us",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"telephone\":\"+1 855-345-8636\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"4625 Polaris Ave #112\",\"addressLocality\":\"Las Vegas\",\"addressRegion\":\"NV\",\"postalCode\":\"89103\",\"addressCountry\":\"US\"},\"sameAs\":[\"https://www.instagram.com/lumenandforge/\",\"https://www.facebook.com/LumenandForge/\",\"https://vimeo.com/lumenandforge\",\"https://www.youtube.com/channel/UChEbvQ7HwO3VO4blXpWL6pw\",\"https://www.linkedin.com/company/lumen-and-forge\"]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact\",\"item\":\"https://lumenandforge.com/contact-us\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-contact-us page_id-4",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mo8b8921wv09a",
+    "k": [
+     {
+      "t": "g",
+      "id": "if62r",
+      "k": [
+       {
+        "t": "ol",
+        "k": [
+         {
+          "h": "<a href=\"/\">Home</a>"
+         },
+         {
+          "h": "/Contact"
+         }
+        ],
+        "c": "sg-breadcrumb"
+       },
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Contact Us",
+        "id": "i29yq"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mssm232yejpr6",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mssm233308g86",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mssm2334svb72",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mssm2335075ps",
+          "k": [
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Location"
+             }
+            ]
+           },
+           {
+            "t": "p",
+            "h": "4625 Polaris Ave Suite #112",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Las Vegas, NV 89103",
+            "c": "sgb-component sgb-component-heading"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mssm23369mzfi",
+          "k": [
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Hours"
+             }
+            ]
+           },
+           {
+            "t": "p",
+            "h": "Mon-Fri: 9:00 AM - 5:00 PM",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Sat-Sun: Closed",
+            "c": "sgb-component sgb-component-heading"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mssm2337yiv6k",
+          "k": [
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Phone"
+             }
+            ]
+           },
+           {
+            "t": "p",
+            "h": "+1 855-345-8636",
+            "c": "sgb-component sgb-component-heading"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mssm2339h0dtg",
+          "k": [
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Send Message</a>",
+            "c": "sgb-component sgb-component-cta"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"tel:+1 855-345-8636\">Call Us</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "iframe",
+        "src": "https://maps.google.com/maps?output=embed&q=Lumen%20and%20Forge&z=11",
+        "title": "Embedded Google Map showing location Lumen and Forge",
+        "c": "ratio ratio-16x9"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mobduz9tv5685",
+    "k": [
+     {
+      "t": "g",
+      "id": "i67hj",
+      "k": [
+       {
+        "t": "sec",
+        "id": "comp_moar856fc1n8j",
+        "k": [
+         {
+          "t": "g",
+          "c": "-md-6",
+          "k": [
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Get In Touch",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "c": "ctaItems",
+            "k": [
+             {
+              "t": "link",
+              "href": "mailto:marketing@lumenandforge.com",
+              "aria": "Send Us A Message",
+              "k": [
+               {
+                "t": "p",
+                "h": "Click Here ToSend Us A Message",
+                "c": "text",
+                "x": 1
+               }
+              ],
+              "x": 1
+             },
+             {
+              "t": "link",
+              "href": "tel:+1 855-345-8636",
+              "aria": "Call us",
+              "k": [
+               {
+                "t": "p",
+                "h": "Click Here ToCall us",
+                "c": "text",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ],
+            "x": 1
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Our Location <br> Come visit us at 4625 Polaris Ave #112, Las Vegas, NV 89103"
+             },
+             {
+              "h": "Contact Number <br> +1 855-345-8636"
+             },
+             {
+              "h": "Hours of Operation <br> Monday - Friday 10 AM–5 PM <br> Saturday - Sunday Closed"
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "iframe",
+        "src": "https://maps.google.com/maps?output=embed&q=4625%20Polaris%20Ave%20Suite%20%23112&z=11",
+        "title": "Embedded Google Map showing location 4625 Polaris Ave Suite #112",
+        "x": 1,
+        "c": "ratio ratio-16x9"
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  ]
+ },
+ "pre": null,
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/contact-us",
+ "path": "/contact-us",
+ "status": 200,
+ "final": "https://lumenandforge.com/contact-us"
+}

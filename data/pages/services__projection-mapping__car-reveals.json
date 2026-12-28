@@ -1,0 +1,871 @@
+{
+ "title": "Car Reveal Projection Mapping for Launches | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Car reveal projection mapping from Lumen and Forge stages the unveiling itself, timed to the second for press reveals, auto shows and dealer launches."
+  ],
+  [
+   "og:title",
+   "Car Reveal Projection Mapping for Launches | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/car-reveals"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Car reveal projection mapping from Lumen and Forge stages the unveiling itself, timed to the second for press reveals, auto shows and dealer launches."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Car Reveal Projection Mapping for Launches | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Car reveal projection mapping from Lumen and Forge stages the unveiling itself, timed to the second for press reveals, auto shows and dealer launches."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/car-reveals",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/car-reveals#service\",\"name\":\"Car Reveal Projection Mapping for Launches\",\"serviceType\":\"Car reveal projection mapping\",\"description\":\"Car reveal projection mapping from Lumen and Forge stages the unveiling itself, timed to the second for press reveals, auto shows and dealer launches.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/car-reveals\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/car-reveals#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/car-reveals\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead should we book?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We recommend booking at least 8 to 12 weeks out for a typical launch, as custom content creation and technical planning take time. For a dome or a multi-surface build, start planning at least 12 weeks before the event.\"}},{\"@type\":\"Question\",\"name\":\"How much room does the stage need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For a product on a pedestal, allow a minimum of 15 feet between the product and the nearest audience, so the projectors can throw a clean image without distortion. You also need a dark or dimmable space and enough throw distance, and we survey the venue to assess ambient light, ceiling height and power needs.\"}},{\"@type\":\"Question\",\"name\":\"Can we test the reveal before show day?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Previz lets you see the show before it\\u0027s built, and for complex interactive setups we often build a prototype in our Las Vegas studio before shipping to your venue.\"}},{\"@type\":\"Question\",\"name\":\"What does a car reveal cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We don\\u0027t publish fixed prices. We give you a tailored quote once we understand your vision and venue.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/car-reveals#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Car Reveals \\u0026 Auto Launches\",\"item\":\"https://lumenandforge.com/services/projection-mapping/car-reveals\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-car-reveals page_id-372",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf71h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/f1_mastercard_mclaren_stratosphere_family_photo_street.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Car Reveal Projection Mapping for Vehicle Launches",
+        "id": "lf71h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Car Reveal Projection Mapping for Vehicle Launches",
+        "id": "lf71h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf71h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf71-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf71-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf71-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf71b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A new model gets one first look. The room goes dark, the music builds, and for a few seconds every phone and camera in the hall points the same way. If that moment lands, it carries the launch. If it stalls, no spec sheet wins it back."
+         },
+         {
+          "t": "p",
+          "h": "We stage that moment for automakers, dealer groups and the agencies producing their launches, from press nights to auto show stands. If you have a vehicle and a date, <a href=\"/contact-us\">tell us about your reveal</a> and we will show you how we would build it."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_8.webp",
+        "alt": "Grid projected across the floor of the hall at the Toyota National Dealer Meeting",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf71-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How car reveal projection mapping builds the moment",
+        "id": "lf71b48"
+       },
+       {
+        "t": "g",
+        "id": "lf71b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Car reveal projection mapping is less about the car's paint than about the seconds around it. You have one chance to turn a reveal into an experience that people remember, share, and talk about long after the lights come up. Projection lets the whole room take part: the stage, the walls behind the vehicle, and the set it rolls out of."
+         },
+         {
+          "t": "p",
+          "h": "The defining technical point is timing. We set up projectors, media servers and mapping software, calibrate brightness, resolution and edge-blending, then rehearse until the result is a controlled, repeatable experience that can be timed to a specific moment, like the unveiling of a new product. The media server runs the show, sequencing content to match the event timeline, often triggered by a stage manager or automated cues."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf71-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a vehicle unveiling",
+        "id": "lf71b60"
+       },
+       {
+        "t": "g",
+        "id": "lf71b62",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong>Previsualization.</strong> We create rapid 3D prototypes of staging, projection, lighting and audience sightlines, so scale issues, timing problems and technical conflicts surface before load-in."
+           },
+           {
+            "h": "<strong>The reveal sequence.</strong> Our team storyboards the full arc, from the moment the room goes dark to the final reveal, then builds custom content around your brand, model and messaging."
+           },
+           {
+            "h": "<strong>Projection and media servers.</strong> We specify, install and align the projectors and servers, and calibrate brightness, edge-blending and color across every surface."
+           },
+           {
+            "h": "<strong>Show control and sound.</strong> We handle audio-visual synchronization, so the sound and visuals hit together during a drumroll or a dramatic reveal."
+           },
+           {
+            "h": "<strong>Event design around the car.</strong> We integrate event design to complement the projection, which might include lighting, sound, or interactive elements that respond to the audience."
+           },
+           {
+            "h": "<strong>Technical rehearsal.</strong> Our crew tests sightlines and adjusts for ambient light on site before the doors open."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "Mapping content onto the bodywork itself is its own brief, covered on our <a href=\"/services/projection-mapping/vehicles\">car projection mapping</a> page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf71-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Press reveals, auto show stands and dealer launches",
+        "id": "lf71b72"
+       },
+       {
+        "t": "g",
+        "id": "lf71b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "The setting changes the plan more than the vehicle does."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Press and invite-only reveals</strong> give us the most control. Indoor launches offer more control over lighting and weather, making them ideal for precision mapping, and the reveal can be built around one cue that everyone sees at once."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Auto show stands</strong> compete with every other brand in the hall. At the Detroit Auto Show, automakers and their suppliers need reveal moments that hold a hall full of press and dealers, and a reveal timed to the show has to read clearly to press, dealers and engineers at once. Because the show is fully programmable, it can be re-run identically or updated with new content between sessions across a multi-day show."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Dealer launches and conventions</strong> bring a new lineup to the people who will sell it. Here the projection can wrap the room rather than only the stage, so the vehicle story runs across every wall."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Outdoor reveals</strong> take more planning. Outdoor launches require higher-brightness projectors and weather-resistant equipment, and dawn or dusk events work best."
+         },
+         {
+          "t": "p",
+          "h": "For a one-night setup that is not built around a vehicle, see <a href=\"/services/projection-mapping/temporary\">event projection mapping</a>. For a permanent dealership space, see <a href=\"/services/projection-mapping/immersive-showrooms\">immersive showrooms</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf71-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Automotive launches we have delivered",
+        "id": "lf71b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere\">McLaren x Mastercard on the Stratosphere</a>: During the 2024 Las Vegas Grand Prix weekend, we turned the tower into a canvas announcing Mastercard's partnership with McLaren Racing, with a reveal sequence where an animated race car traced the tower's height. We deployed 28 high-powered Panasonic projectors on the south face of the 1,149-foot landmark for a four-night run of a custom 30-second animation."
+         },
+         {
+          "h": "<a href=\"/projects/toyota-convention-projection-mapping\">Toyota National Dealer Meeting</a>: At Mandalay Bay, we gave Toyota's dealers a showcase of new vehicle features across a curved front wall and the surrounding walls, with precise edge-blending and color calibration across all surfaces."
+         },
+         {
+          "h": "<a href=\"/projects/4d-immersive-theater-jeep\">Jeep Dome at the Winter X Games</a>: For two consecutive years, our 30-foot geodesic dome simulated riding off-road in a Jeep Wrangler Rubicon, and nearly 5000 attendees took the ride."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf71q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions to answer before the reveal",
+        "id": "lf71q96"
+       },
+       {
+        "t": "g",
+        "id": "lf71q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf71q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead should we book?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf71q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "We recommend booking at least 8 to 12 weeks out for a typical launch, as custom content creation and technical planning take time. For a dome or a multi-surface build, start planning at least 12 weeks before the event.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How much room does the stage need?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf71q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "For a product on a pedestal, allow a minimum of 15 feet between the product and the nearest audience, so the projectors can throw a clean image without distortion. You also need a dark or dimmable space and enough throw distance, and we survey the venue to assess ambient light, ceiling height and power needs.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we test the reveal before show day?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf71q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Previz lets you see the show before it's built, and for complex interactive setups we often build a prototype in our Las Vegas studio before shipping to your venue.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What does a car reveal cost?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf71q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "We don't publish fixed prices. We give you a tailored quote once we understand your vision and venue.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf71q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf71q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf71-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf71b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your vehicle reveal with us",
+        "id": "lf71b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the model, the venue, the date and who will be in the room: press, dealers, the public or all three. We will come back with how we would stage the reveal, what the room needs and a timeline to show day. Browse our full range of <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start planning."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/car-reveals",
+ "path": "/services/projection-mapping/car-reveals",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/car-reveals"
+}

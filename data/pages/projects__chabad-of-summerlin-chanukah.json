@@ -1,0 +1,720 @@
+{
+ "title": "Chabad of Summerlin Chanukah Projection | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "See how a Las Vegas synagogue became a digital canvas for Chanukah with 3D projection mapping and custom animated menorah content for the community."
+  ],
+  [
+   "og:title",
+   "Chabad of Summerlin Chanukah Projection | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/chabad-of-summerlin-chanukah"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "See how a Las Vegas synagogue became a digital canvas for Chanukah with 3D projection mapping and custom animated menorah content for the community."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Chabad of Summerlin Chanukah Projection | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "See how a Las Vegas synagogue became a digital canvas for Chanukah with 3D projection mapping and custom animated menorah content for the community."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/chabad-of-summerlin-chanukah",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/chabad-of-summerlin-chanukah#project\",\"name\":\"Chabad of Summerlin - Projection Mapping On A Building\",\"description\":\"See how a Las Vegas synagogue became a digital canvas for Chanukah with 3D projection mapping and custom animated menorah content for the community.\",\"url\":\"https://lumenandforge.com/projects/chabad-of-summerlin-chanukah\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/chabad-of-summerlin-chanukah\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_happy_chanukah_celebration_projection_mapping_menorah.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping#service\",\"name\":\"Projection Mapping Services\"}],\"video\":{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/projects/chabad-of-summerlin-chanukah#video-527621841\",\"name\":\"Building Projection Mapping | Chanukah Celebration at the Chabad of Summerlin | Lumen \\u0026 Forge\",\"description\":\"A socially distanced Chanukah celebration at the Chabad of Summerlin this past December, 2020. We have a shorter video featuring more of our visuals but Rabbi Yisroel Schanowitz gave such a lovely speech, we felt compelled to share a slightly longer version of the night. For more information about us, visit www.lumenandforge.com\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1098060297-988565db79c91f2df80e79bb7058604fcda0745908e12ba228fb1b94ca9c9ecf-d_1280?region=us\",\"uploadDate\":\"2021-03-22\",\"duration\":\"PT1M34S\",\"embedUrl\":\"https://player.vimeo.com/video/527621841\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Chabad of Summerlin - Projection Mapping On A Building\",\"item\":\"https://lumenandforge.com/projects/chabad-of-summerlin-chanukah\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-chabad-of-summerlin-chanukah page_id-149",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "https://player.vimeo.com/video/1048706283?autoplay=1&muted=1&loop=1&background=1",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/1048706283?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/chabad-desktop.png",
+      "alt": "Chabad Desktop",
+      "w": 458,
+      "h": 288
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/projection-mapped-mural-worldmark-wyndham\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/las-vegas-new-years-eve-at-area-15\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mo84xq9tmds13",
+      "k": [
+       {
+        "t": "g",
+        "id": "iwjen5",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/projects\">Projects</a>"
+           },
+           {
+            "h": "/Chabad of Summerlin - Projection Mapping On A Building"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Chabad of Summerlin - Projection Mapping On A Building",
+          "id": "ijh9o7"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Illuminating Tradition - A Celebration In Light"
+         },
+         {
+          "t": "p",
+          "h": "Lumen &amp; Forge hosted a spectacular celebration at the Chabad of Summerlin in Las Vegas, where we projection mapped visuals across the beautiful Synagogue for Chanukah. Along with our seamlessly mapped video projection, captivating imagery and custom made digital art added a fantastical element to the joyous, outdoor event."
+         },
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/527621841?autoplay=0&playsinline=1&muted=1",
+          "title": "Embedded vimeo video",
+          "c": "lf-vimeo-embed__inner"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "An Immersive Chanukah Celebration",
+          "id": "igebs"
+         },
+         {
+          "t": "g",
+          "id": "im3ob",
+          "k": [
+           {
+            "t": "p",
+            "h": "When the Lumen and Forge team arrived at the <a href=\"https://www.chabadofsummerlin.com/\">Chabad of Summerlin</a> in Las Vegas, we were excited to create an immersive Chanukah experience for all attendees. With hardworking technicians who are experts with state-of-the art technology, our video mapping show brought not only the building but also the guests into life!"
+           },
+           {
+            "t": "p",
+            "h": "Projection mapping is an exciting technique that can be applied to any building. For this project, our technicians set up two 4K projectors at opposite sides of the Synagogue in order to create a seamless display accross its entire surface. Then, we applied our video mapping technology to project custom created content and convert the structure into a mesmerizing display."
+           },
+           {
+            "t": "p",
+            "h": "With 3D projection mapping on a building, we are able to transform the structure into a digital canvas. In order to achieve the perfect video mapped image on the building, we edge-blended the two projectors to reduce shadow on the building. We then used MadMapper in order to program the shape of the building, so that our visuals perfectly followed every curve and corner of the edifice."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mpz283yetidr4",
+        "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_happy_chanukah_celebration_projection_mapping_menorah.webp",
+          "aria": "Open image via popup 1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_happy_chanukah_celebration_projection_mapping_menorah.webp",
+            "alt": "Synagogue Chabad Happy Chanukah Celebration Projection Mapping Menorah",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+          "aria": "Open image via popup 2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+            "alt": "Synagogue Chabad Of Summerlin Chanukah Celebration Projection Mapping Blue Sparkles",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_kids_rabbi.webp",
+          "aria": "Open image via popup 3",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_kids_rabbi.webp",
+            "alt": "Synagogue Chabad Of Summerlin Chanukah Celebration Kids Rabbi",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_police_officers.webp",
+          "aria": "Open image via popup 4",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_police_officers.webp",
+            "alt": "Synagogue Chabad Chanukah Celebration Projection Police Officers",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/chabad_of_summerlin_synagogue_chanukah_celebration_projection_mapping_drone_presents.webp",
+          "aria": "Open image via popup 5",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/chabad_of_summerlin_synagogue_chanukah_celebration_projection_mapping_drone_presents.webp",
+            "alt": "Chabad Of Summerlin Synagogue Chanukah Celebration Projection Mapping Drone Presents",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping.webp",
+          "aria": "Open image via popup 6",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping.webp",
+            "alt": "Synagogue Chabad Of Summerlin Chanukah Celebration Projection Mapping",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_mapping_multicolor_drone.webp",
+          "aria": "Open image via popup 7",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_mapping_multicolor_drone.webp",
+            "alt": "Synagogue Chabad Chanukah Celebration Projection Mapping Multicolor Drone",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_mapping_police_officers_2.webp",
+          "aria": "Open image via popup 8",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_mapping_police_officers_2.webp",
+            "alt": "Synagogue Chabad Chanukah Celebration Projection Mapping Police Officers 2",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_mapping_tech_village_mapping_patterns.webp",
+          "aria": "Open image via popup 9",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_chanukah_celebration_projection_mapping_tech_village_mapping_patterns.webp",
+            "alt": "Synagogue Chabad Chanukah Celebration Projection Mapping Tech Village Mapping Patterns",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/chabad-of-summerlin-chanukah",
+ "path": "/projects/chabad-of-summerlin-chanukah",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/chabad-of-summerlin-chanukah"
+}

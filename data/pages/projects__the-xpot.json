@@ -1,0 +1,720 @@
+{
+ "title": "Immersive Restaurant Projection Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "How Lumen and Forge built a permanent 360° projection-mapped dining experience for The X Pot at The Palazzo, from fabrication to content and tech support."
+  ],
+  [
+   "og:title",
+   "Immersive Restaurant Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/the-xpot"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "How Lumen and Forge built a permanent 360° projection-mapped dining experience for The X Pot at The Palazzo, from fabrication to content and tech support."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Restaurant Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "How Lumen and Forge built a permanent 360° projection-mapped dining experience for The X Pot at The Palazzo, from fabrication to content and tech support."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/the-xpot",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/the-xpot#project\",\"name\":\"The X POT - An Unforgettable Immersive Dining Experience\",\"description\":\"How Lumen and Forge built a permanent 360° projection-mapped dining experience for The X Pot at The Palazzo, from fabrication to content and tech support.\",\"url\":\"https://lumenandforge.com/projects/the-xpot\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/the-xpot\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_6.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping#service\",\"name\":\"Projection Mapping Services\"}],\"video\":{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/projects/the-xpot#video-765814289\",\"name\":\"The X POT | 5D Immersive Dining Room by Lumen and Forge\",\"description\":\"A culmination of dining, custom fabrication, and immersive tech makes The X Pot a sought-out experience on the Las Vegas Strip. Using the power of projection mapping, our team worked with The X Pot to design and build the ultimate immersive dining experience, including a 5D spectrum dining room. Creating this experience required immense customization and turnkey solutions. Our team was involved in every aspect of constructing The X Pot experience, from fabrication, electrical, and installation to tech support.\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1539924235-9b5aaddc1619b6db380c9e26d97d5bd936d8d51e33f74ea72faca1f0a57c2cce-d_1280?region=us\",\"uploadDate\":\"2022-10-31\",\"duration\":\"PT42S\",\"embedUrl\":\"https://player.vimeo.com/video/765814289\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"The X POT - An Unforgettable Immersive Dining Experience\",\"item\":\"https://lumenandforge.com/projects/the-xpot\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-the-xpot page_id-147",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "https://player.vimeo.com/video/1048698311?autoplay=1&muted=1&loop=1&background=1",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/1048698311?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/thexpot-desktop.png",
+      "alt": "Thexpot Desktop",
+      "w": 458,
+      "h": 288
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/interactive-museum-wild-child\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/360-projection-dome-capital-one-venture\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mo84xq9tmds13",
+      "k": [
+       {
+        "t": "g",
+        "id": "iwjen5",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/projects\">Projects</a>"
+           },
+           {
+            "h": "/The X POT - An Unforgettable Immersive Dining Experience"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "The X POT - An Unforgettable Immersive Dining Experience",
+          "id": "ijh9o7"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Projection Mapping a Multisensory Culinary Journey"
+         },
+         {
+          "t": "p",
+          "h": "Lumen and Forge designed, built, installed, and produced content for Las Vegas and Chicago’s immersive <a href=\"/spectrum-dining-at-the-xpot-las-vegas\">spectrum restaurant</a>, The Xpot. Both locations incorporate HD 360-degree projections, thematic soundscapes, and interactive light shows, encompassing all of the senses for a <a href=\"/how-to-create-a-unique-dining-experience-with-immersive-technology\">one-of-a-kind dining experience</a>."
+         },
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/765814289?autoplay=0&playsinline=1&muted=1",
+          "title": "Embedded vimeo video",
+          "c": "lf-vimeo-embed__inner"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Where Dining Meets Digital Innovation",
+          "id": "igebs"
+         },
+         {
+          "t": "g",
+          "id": "im3ob",
+          "k": [
+           {
+            "t": "p",
+            "h": "Creating an immersive restaurant required immense customization and turnkey solutions. Our team was involved in every aspect of constructing The X Pot experience, from fabrication, electrical, and installation to tech support. The X Pot 5D Room transports guests’ dining into the future. Surfaces within the dining room are projection-mapped, making an all-encompassing sensory experience. The entire project used ten Optoma 660 projectors and a custom-built projection server for the VIP room."
+           },
+           {
+            "t": "p",
+            "h": "Our team designed and fabricated multiple apparatuses for the dining room, including a tabletop with a custom fabricated projection surface. The tabletop used a 14 gauge aluminum with a gray powder coat, making it a consistent and lightweight surface that is easily removable for cleaning."
+           },
+           {
+            "t": "p",
+            "h": "A culmination of dining, custom fabrication, and immersive tech make The X Pot a sought-out experience on the Las Vegas Strip. Our team continues to provide on-going tech support and regularly updated audiovisual content."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mpz283yetidr4",
+        "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_6.webp",
+          "aria": "Open image via popup 1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_6.webp",
+            "alt": "Xpot Immersive Dining Project 6",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_1.webp",
+          "aria": "Open image via popup 2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_1.webp",
+            "alt": "Xpot Immersive Dining Project 1",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_9.webp",
+          "aria": "Open image via popup 3",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_9.webp",
+            "alt": "Xpot Immersive Dining Project 9",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_8.webp",
+          "aria": "Open image via popup 4",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_8.webp",
+            "alt": "Xpot Immersive Dining Project 8",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_7__2_.webp",
+          "aria": "Open image via popup 5",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_7__2_.webp",
+            "alt": "Xpot Immersive Dining Project 7 2",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_projecting_set_up.webp",
+          "aria": "Open image via popup 6",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_projecting_set_up.webp",
+            "alt": "Xpot Immersive Dining Projecting Set Up",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_3.webp",
+          "aria": "Open image via popup 7",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_3.webp",
+            "alt": "Xpot Immersive Dining Project 3",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_5.webp",
+          "aria": "Open image via popup 8",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_5.webp",
+            "alt": "Xpot Immersive Dining Project 5",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_4.webp",
+          "aria": "Open image via popup 9",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_4.webp",
+            "alt": "Xpot Immersive Dining Project 4",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/the-xpot",
+ "path": "/projects/the-xpot",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/the-xpot"
+}

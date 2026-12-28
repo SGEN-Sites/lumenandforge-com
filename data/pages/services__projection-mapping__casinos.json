@@ -1,0 +1,865 @@
+{
+ "title": "Immersive Casino Experience Production | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "An immersive casino experience from the marquee to the VIP lounge, with facade shows, interiors and private rooms by the team behind the Tropicana record."
+  ],
+  [
+   "og:title",
+   "Immersive Casino Experience Production | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/casinos"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "An immersive casino experience from the marquee to the VIP lounge, with facade shows, interiors and private rooms by the team behind the Tropicana record."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Casino Experience Production | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "An immersive casino experience from the marquee to the VIP lounge, with facade shows, interiors and private rooms by the team behind the Tropicana record."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/casinos",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/casinos#service\",\"name\":\"Immersive Casino Experience Production\",\"serviceType\":\"Immersive casino experience\",\"description\":\"An immersive casino experience from the marquee to the VIP lounge, with facade shows, interiors and private rooms by the team behind the Tropicana record.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/casinos\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/casinos#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/casinos\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can a show run every night without our team operating it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. At The Venetian the content was processed in advance, so the 17-minute show ran at a press of a button.\"}},{\"@type\":\"Question\",\"name\":\"Can projection hold up against Strip-level light?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with enough output and the right surface. On The STRAT for Don Julio, every one of the 63 projectors put out 30,000 lumens.\"}},{\"@type\":\"Question\",\"name\":\"Do you build private VIP rooms?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We build fully projection-mapped rooms, and at The X Pot we built a custom projection server for the VIP room.\"}},{\"@type\":\"Question\",\"name\":\"Will a permanent install stay aligned?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Auto-calibration technology continuously corrects for drift from vibration, thermal changes or structural movement, so permanent installs stay aligned.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/casinos#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Immersive Casino Experiences\",\"item\":\"https://lumenandforge.com/services/projection-mapping/casinos\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-casinos page_id-363",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf62h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana_projection_mapping_02_2022_4.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "An Immersive Casino Experience From the Marquee to the VIP Lounge",
+        "id": "lf62h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "An Immersive Casino Experience From the Marquee to the VIP Lounge",
+        "id": "lf62h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf62h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf62-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf62-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf62-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf62b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A casino resort never goes dark. Every sign, screen and fixture is competing for a guest's eye, and the property that wins is the one people stop to watch and then talk about on the way home."
+         },
+         {
+          "t": "p",
+          "h": "We create projection shows and immersive spaces for casino resorts and the brands that partner with them, from tower-sized facade takeovers to private rooms. If you are planning something for a property, <a href=\"/contact-us\">tell us about the space, the dates and the audience</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/don_julio_stratosphere_las_vegas_2018_test_pattern_diageo.webp",
+        "alt": "Lumen & Forge test pattern projected on the Stratosphere tower ahead of the Don Julio show",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf62-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What an immersive casino experience has to compete with",
+        "id": "lf62b48"
+       },
+       {
+        "t": "g",
+        "id": "lf62b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "An immersive casino experience has to hold attention in the brightest setting there is. Casino facades stay bright, so plan for high-output projection and controlled lighting on your surface."
+         },
+         {
+          "t": "p",
+          "h": "It also has to suit the way guests move. Casino gaming and resort guests move through the property at all hours, and they respond to moments that feel like part of the night rather than an advertisement dropped into it. That means content that rewards a passing glance as much as a long look, and shows that can run on a schedule every night."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf62-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a casino property",
+        "id": "lf62b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Content built for the property.</strong> Our team designs and animates every scene to the exact shape of the building or room, including timed reveals and brand moments."
+         },
+         {
+          "h": "<strong>Scanning and mapping.</strong> We use specialized software and photogrammetry to capture the architecture, so content lands on the building as it really is."
+         },
+         {
+          "h": "<strong>High-output projector design.</strong> We specify, position and blend the projectors the surface needs to read against the lights around it."
+         },
+         {
+          "h": "<strong>Weather enclosures and rigging.</strong> Outdoor builds get custom weatherproof enclosures and scaffolding rigs to keep the equipment safe from the elements."
+         },
+         {
+          "h": "<strong>Show control and servers.</strong> Shows can be processed in advance and run at a press of a button, and our custom servers can drive live, real-time content."
+         },
+         {
+          "h": "<strong>Site coordination.</strong> For street-facing builds we coordinate with local authorities on secured areas, fencing and clear projection paths."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf62-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Marquees, towers, interiors and VIP rooms",
+        "id": "lf62b72"
+       },
+       {
+        "t": "g",
+        "id": "lf62b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Marquees and towers.</strong> The outside of the building is the property's biggest billboard. A facade show can announce a partnership, a big sporting weekend or a holiday, and our Don Julio display on The STRAT could be seen from the outskirts of Las Vegas. The full process for exteriors is on <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>, and paid brand campaigns on <a href=\"/services/projection-mapping/advertising\">projection mapping advertising</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Public spaces and attractions.</strong> Inside, projection can turn a walkway, atrium or feature wall into an attraction with content that sits alongside the floor's own lights and screens. For the surfaces themselves, see <a href=\"/services/projection-mapping/floors\">floor projection mapping</a> and <a href=\"/services/projection-mapping/ceilings\">ceiling projection mapping</a>, and for pieces guests can play with, <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>VIP rooms, restaurants and private events.</strong> Smaller rooms suit a fully mapped environment for high-value guests, a gala dinner or a launch. Restaurants have their own page on <a href=\"/services/projection-mapping/immersive-dining\">immersive dining experiences</a>, and hotel towers, pools and lobbies on <a href=\"/services/projection-mapping/hotels-resorts\">immersive hotel experiences</a>. A new venue or reopening is covered on <a href=\"/services/projection-mapping/grand-openings\">grand opening projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf62-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Casino resort projects we have delivered",
+        "id": "lf62b84"
+       },
+       {
+        "t": "g",
+        "id": "lf62b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/tropicana-world-record\">Tropicana world record</a>, Las Vegas. In 2022 we turned the Tropicana's facade into the world's largest video game screen, recorded as 47,397 square feet and beating the previous record by over 8,000 square feet. Athletes and celebrities on hand played it live as a multiplayer game, using thirty-eight Barco projectors and our custom FORGE ANVIL server."
+           },
+           {
+            "h": "<a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Don Julio on The STRAT</a>, Las Vegas. During Super Bowl week in February 2024, we projected on two sides of the 1,149-foot Stratosphere tower with 63 projectors of 30,000 lumens each, for 4 nights from 7 pm to 2 am."
+           },
+           {
+            "h": "<a href=\"/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere\">McLaren x Mastercard on The STRAT</a>, Las Vegas. For the 2024 Las Vegas Grand Prix, 28 Panasonic projectors carried a custom 30-second animation up the tower's south face across four nights."
+           },
+           {
+            "h": "<a href=\"/projects/immersive-dining-experience-urban-seed\">Urban Seed Foundation gala</a>, Palms Casino, Las Vegas. Our immersive dinner wrapped the room in 360 projected walls, floors and entrances, plus custom mapped topiaries."
+           },
+           {
+            "h": "<a href=\"/projects/the-venetian-holiday-show\">The Venetian holiday show</a>, Las Vegas. Inside The Venetian Resort, our holiday show on the St. Marks Clock Tower was timed to live music, and the 17-minute show ran at a press of a button."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf62q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Casino experience FAQ",
+        "id": "lf62q96"
+       },
+       {
+        "t": "g",
+        "id": "lf62q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf62q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can a show run every night without our team operating it?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf62q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. At The Venetian the content was processed in advance, so the 17-minute show ran at a press of a button.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can projection hold up against Strip-level light?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf62q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes, with enough output and the right surface. On The STRAT for Don Julio, every one of the 63 projectors put out 30,000 lumens.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do you build private VIP rooms?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf62q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "We build fully projection-mapped rooms, and at The X Pot we built a custom projection server for the VIP room.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will a permanent install stay aligned?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf62q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Auto-calibration technology continuously corrects for drift from vibration, thermal changes or structural movement, so permanent installs stay aligned.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf62q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf62q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf62-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf62b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your casino experience",
+        "id": "lf62b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the property, the surface or room, your dates and what the moment should do: draw people in, launch a partner or reward your best guests. We will come back with a concept, a projector plan and a schedule. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">talk to our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/casinos",
+ "path": "/services/projection-mapping/casinos",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/casinos"
+}

@@ -1,0 +1,832 @@
+{
+ "title": "Immersive Real Estate Sales Center Design | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "An immersive real estate sales center lets buyers walk through a property before it exists, with room-scale projection, renders and touch tables."
+  ],
+  [
+   "og:title",
+   "Immersive Real Estate Sales Center Design | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/real-estate"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "An immersive real estate sales center lets buyers walk through a property before it exists, with room-scale projection, renders and touch tables."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Real Estate Sales Center Design | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "An immersive real estate sales center lets buyers walk through a property before it exists, with room-scale projection, renders and touch tables."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/real-estate",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/real-estate#service\",\"name\":\"Immersive Real Estate Sales Center Design\",\"serviceType\":\"Immersive real estate sales center\",\"description\":\"An immersive real estate sales center lets buyers walk through a property before it exists, with room-scale projection, renders and touch tables.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/real-estate\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/real-estate#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/real-estate\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do we need a permanent gallery to use projection?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. For a launch event or an off-site preview, a dome can serve as a temporary sales space. Our geodesic domes are well suited from 10\\u0027 up to 120\\u0027 and can be installed anywhere from a few hours to a couple days, depending on the size.\"}},{\"@type\":\"Question\",\"name\":\"Can buyers who cannot visit see the same content?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. 3D virtual tours let home buyers tour properties remotely, getting a better feel for layouts and spaces without visiting in person first, so the renders and animation built for the gallery can also serve buyers who never step inside it.\"}},{\"@type\":\"Question\",\"name\":\"Will projection hold up in a bright sales gallery?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the windows, the surfaces and where buyers stand, and we plan those with you before choosing projectors. For glass-heavy rooms, our guide to LED versus projection explains when each one fits.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/real-estate#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Immersive Real Estate Sales Centers\",\"item\":\"https://lumenandforge.com/services/projection-mapping/real-estate\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-real-estate page_id-371",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf70h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/fm-defense-edited-13-of-23.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Immersive Real Estate Sales Center Design for Pre-Construction",
+        "id": "lf70h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Immersive Real Estate Sales Center Design for Pre-Construction",
+        "id": "lf70h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf70h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf70-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf70-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf70-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf70b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Selling a home that is still a construction site asks buyers to trust a brochure. They are signing for a view they have never stood in, a kitchen they have never touched and a lobby that is still rebar. The sales center is where that gap either closes or stays open."
+         },
+         {
+          "t": "p",
+          "h": "We build projection environments for developers, brokers and marketing teams selling pre-construction towers, condominiums and planned communities. If you have a sales gallery or a model unit to fill, <a href=\"/contact-us\">talk to us about your sales center</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_skyline_visuals.webp",
+        "alt": "City skyline visuals projected inside the Miami projection dome",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf70-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How an immersive real estate sales center sells the unbuilt",
+        "id": "lf70b48"
+       },
+       {
+        "t": "g",
+        "id": "lf70b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "An immersive real estate sales center replaces the static render on an easel with a space buyers can stand inside. Developers and brokers use object mapping and room-scale projection to present a property before it exists, walking buyers through scale, light and finish inside a sales gallery or a model space. Developers and communities use room-scale environments and object mapping to present amenities and lifestyle in a sales gallery, without asking buyers to imagine the finished space."
+         },
+         {
+          "t": "p",
+          "h": "What makes it work is accuracy. Our process often starts with photogrammetry or detailed measurement to create an accurate model of the surface, which content designers then use to build visuals that align perfectly once projected. In a model unit, that means a projected finish sits on the real wall, counter or floor it is meant to cover, with no drift at the edges."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf70-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we deliver for a sales gallery",
+        "id": "lf70b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Room-scale projection.</strong> Walls, floors and ceilings carry the view, the amenity deck or the neighborhood at night, so the room itself tells the story."
+         },
+         {
+          "h": "<strong>3D models and layouts.</strong> We use CAD, 3D modeling and rendering tools to turn concepts into build-ready layouts, so the gallery is planned to the inch before anything is installed."
+         },
+         {
+          "h": "<strong>Photorealistic renders and animation.</strong> Our 3D animation studio offers photorealistic rendering and environmental building, the content that fills the walls and screens with a residence that does not exist yet."
+         },
+         {
+          "h": "<strong>Previsualization.</strong> Previz lets you see your show before it's built, so the sales and marketing teams agree on every zone of the gallery."
+         },
+         {
+          "h": "<strong>Touch tables for buyers.</strong> Interactive touch tables and configurators hold attention for two to five minutes instead of five seconds, long enough to compare floor plans, views and finish packages."
+         },
+         {
+          "h": "<strong>360 presentations.</strong> Our 360 work covers virtual property tours with immersive environments, interior design previz and development project presentations."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf70-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Sales galleries, model units and launch events",
+        "id": "lf70b72"
+       },
+       {
+        "t": "g",
+        "id": "lf70b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Pre-construction sales galleries.</strong> Here the building is entirely in the future, so the gallery carries the whole vision: arrival, amenities, views and the neighborhood. Room-scale projection gives a salesperson a stage to walk buyers through it in order."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Model units.</strong> A model unit already has real walls and real floors. Projection adds what the furniture cannot, such as the view from a higher floor or a change of finish on the same surfaces, so one unit can show several options."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Tower launches and groundbreakings.</strong> Projection can render a finished building onto the unfinished structure standing in front of the audience. Developers use it to preview a project before it exists, animate a sales gallery or mark a groundbreaking with something more lasting than a ribbon. Facade shows are covered on <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "Projection on physical scale models for design pitches has its own page on <a href=\"/services/projection-mapping/architectural-visualization\">architectural projection visualization</a>. Fixed systems built to run every day are on <a href=\"/services/projection-mapping/permanent-installations\">permanent projection mapping installations</a>, and full surround rooms on <a href=\"/services/projection-mapping/immersive-rooms\">immersive projection rooms</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf70-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Work that sells a place before the visit",
+        "id": "lf70b84"
+       },
+       {
+        "t": "g",
+        "id": "lf70b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/360-degree-journey-dominican-republic-times-square\">A 360° journey to the Dominican Republic in Times Square</a>. We built a 30ft steel geodesic dome and filled it with the country's landscapes using 8 Optoma projectors, each delivering 9,800 lumens. The activation spanned several days and was designed to ignite a desire to visit in person, the same job a sales gallery does for an address."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "Real estate and architectural showcases are among the industries we serve. <a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf70q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions developers ask before a sales center build",
+        "id": "lf70q96"
+       },
+       {
+        "t": "g",
+        "id": "lf70q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf70q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need a permanent gallery to use projection?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf70q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. For a launch event or an off-site preview, a dome can serve as a temporary sales space. Our geodesic domes are well suited from 10' up to 120' and can be installed anywhere from a few hours to a couple days, depending on the size.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can buyers who cannot visit see the same content?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf70q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. 3D virtual tours let home buyers tour properties remotely, getting a better feel for layouts and spaces without visiting in person first, so the renders and animation built for the gallery can also serve buyers who never step inside it.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will projection hold up in a bright sales gallery?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf70q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the windows, the surfaces and where buyers stand, and we plan those with you before choosing projectors. For glass-heavy rooms, our guide to <a href=\"/led-vs-projection-benefits-drawbacks-and-best-use-cases\">LED versus projection</a> explains when each one fits.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf70q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf70q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf70-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf70b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Start planning your sales center",
+        "id": "lf70b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the floor plan of your sales gallery or model unit, the renders or CAD files you already have, your opening date and how many buyers you expect each week. We will come back with where projection belongs and what each zone should show. See everything we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/real-estate",
+ "path": "/services/projection-mapping/real-estate",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/real-estate"
+}

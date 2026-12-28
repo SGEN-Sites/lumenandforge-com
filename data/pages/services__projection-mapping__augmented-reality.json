@@ -1,0 +1,807 @@
+{
+ "title": "Augmented Reality Projection Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Augmented reality projection mapping adds a phone-screen layer to a mapped surface, so guests unlock 3D models, games and offers right where they stand."
+  ],
+  [
+   "og:title",
+   "Augmented Reality Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/augmented-reality"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Augmented reality projection mapping adds a phone-screen layer to a mapped surface, so guests unlock 3D models, games and offers right where they stand."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Augmented Reality Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Augmented reality projection mapping adds a phone-screen layer to a mapped surface, so guests unlock 3D models, games and offers right where they stand."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/augmented-reality",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/augmented-reality#service\",\"name\":\"Augmented Reality Projection Mapping\",\"serviceType\":\"Augmented reality projection mapping\",\"description\":\"Augmented reality projection mapping adds a phone-screen layer to a mapped surface, so guests unlock 3D models, games and offers right where they stand.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/augmented-reality\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/augmented-reality#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/augmented-reality\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can AR collect leads?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. A badge or QR scan can launch a personalized journey, and the same trigger can capture data for your team.\"}},{\"@type\":\"Question\",\"name\":\"What does AR add that projection alone does not?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Projection speaks to the whole room at once. AR gives each guest a private layer on their own screen, which is where product details, personal scores and rewards live.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/augmented-reality#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"AR-Enhanced Projection\",\"item\":\"https://lumenandforge.com/services/projection-mapping/augmented-reality\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-augmented-reality page_id-344",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf41h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/group_jeep_dome_watching_content_1080x720_2.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Augmented Reality Projection Mapping for Phones and Live Spaces",
+        "id": "lf41h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Augmented Reality Projection Mapping for Phones and Live Spaces",
+        "id": "lf41h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf41h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf41-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf41-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf41-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf41b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "The wall is already moving. Then a guest lifts a phone, and something else appears on the screen: a product that turns in the air, a character that steps out of the scene, a code that unlocks a reward. The room stays real, and the phone shows a second layer only that the guest can see."
+         },
+         {
+          "t": "p",
+          "h": "We create projection-mapped spaces and AR content for brand activations, trade show booths, retail and hospitality. If you want your audience to hold part of the show in their hands, <a href=\"/contact-us\">tell us about the space and the audience</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/jeep_dome_outdoor_next_to_monster_energy_tent_1080x720_2.webp",
+        "alt": "Jeep's outdoor projection dome beside a Monster Energy tent in the snow",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf41-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What augmented reality projection mapping adds",
+        "id": "lf41b48"
+       },
+       {
+        "t": "g",
+        "id": "lf41b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Augmented reality projection mapping pairs two layers. Projection puts moving images on the physical surface for everyone at once. AR content layers digital visuals, such as 3D models, animations, data or effects, onto that real-world environment through a screen, so what a guest sees blends the physical space with generated imagery."
+         },
+         {
+          "t": "p",
+          "h": "The defining point is the device in the guest's hand. AR content is similar to VR, but audiences use phones or other smart devices instead of goggles, and the physical space stays visible. A guest points a device with a camera at the surface, and the extra layer appears there in real time."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf41-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we build for an AR layer",
+        "id": "lf41b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>AR content to match the projection.</strong> Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team produces 3D models, animations and effects that belong to the same world as the mapped surface."
+         },
+         {
+          "h": "<strong>Triggers that start each moment.</strong> Guests can scan a badge or QR code to launch a personalized journey, and RFID can unlock AR demos, games, rewards or data capture."
+         },
+         {
+          "h": "<strong>A takeaway for every guest.</strong> A universal QR and randomly generated ID pulls up each guest's configuration, score or image after the experience."
+         },
+         {
+          "h": "<strong>Product views on demand.</strong> AR can show different designs on a product like a shoe or car, or let people change colors, materials or features."
+         },
+         {
+          "h": "<strong>Games for the crowd.</strong> AR scavenger hunts, digital spin wheels or interactive trivia give a booth something to play."
+         },
+         {
+          "h": "<strong>Modular activations.</strong> Our AR activations are modular and built for engagement and lead capture."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf41-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Booths, storefronts and hospitality spaces",
+        "id": "lf41b72"
+       },
+       {
+        "t": "g",
+        "id": "lf41b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Trade show booths.</strong> Unlike VR, AR keeps people grounded in the space, which gives booth staff a natural way to connect with attendees over a shared moment."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Storefronts and retail.</strong> One of our retail guides points to the pairing of AR with projection mapping as a promising avenue, with customers using smartphones or AR glasses to interact with projected elements. In a well-known retail example, Zara left its windows bare and prompted passers-by to download its AR app and point their phones at the glass."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Restaurants and hospitality.</strong> At the table, AR can give diners a closer look at a dish or its ingredients before they order."
+         },
+         {
+          "t": "p",
+          "h": "Body-tracked projection that reacts without a phone is covered on <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a>, and floating figures on <a href=\"/services/projection-mapping/holographic\">holographic projection</a>. Shareable photo moments are on <a href=\"/services/projection-mapping/selfie-experiences\">immersive selfie experiences</a>, motion seats and effects on <a href=\"/services/projection-mapping/4d-5d-theaters\">4D immersive theaters</a>, family games on <a href=\"/services/projection-mapping/interactive-play\">interactive projection play</a>, and product spaces on <a href=\"/services/projection-mapping/immersive-showrooms\">immersive showrooms</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf41-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "AR and immersive projects",
+        "id": "lf41b84"
+       },
+       {
+        "t": "g",
+        "id": "lf41b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/4d-immersive-theater-jeep\">Jeep Dome at the Winter X Games</a>. For two consecutive years, we built what the project page calls an augmented reality dome, simulating an off-road ride in a Jeep Wrangler Rubicon."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf41q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "AR projection questions buyers ask",
+        "id": "lf41q96"
+       },
+       {
+        "t": "g",
+        "id": "lf41q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf41q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can AR collect leads?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf41q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. A badge or QR scan can launch a personalized journey, and the same trigger can capture data for your team.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What does AR add that projection alone does not?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf41q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Projection speaks to the whole room at once. AR gives each guest a private layer on their own screen, which is where product details, personal scores and rewards live.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf41q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf41q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf41-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf41b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan an AR projection experience",
+        "id": "lf41b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the space, the audience, and what you want each guest to walk away with. We will come back with how the projection and the AR layer work together. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/augmented-reality",
+ "path": "/services/projection-mapping/augmented-reality",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/augmented-reality"
+}

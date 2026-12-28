@@ -1,0 +1,862 @@
+{
+ "title": "Immersive Dining Experience Projection | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "An immersive dining experience for restaurants, bars and gala dinners, with projection-mapped rooms and tables designed, built and supported by our team."
+  ],
+  [
+   "og:title",
+   "Immersive Dining Experience Projection | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/immersive-dining"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "An immersive dining experience for restaurants, bars and gala dinners, with projection-mapped rooms and tables designed, built and supported by our team."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Dining Experience Projection | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "An immersive dining experience for restaurants, bars and gala dinners, with projection-mapped rooms and tables designed, built and supported by our team."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/immersive-dining",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/immersive-dining#service\",\"name\":\"Immersive Dining Experience Projection\",\"serviceType\":\"Immersive dining experience\",\"description\":\"An immersive dining experience for restaurants, bars and gala dinners, with projection-mapped rooms and tables designed, built and supported by our team.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/immersive-dining\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/immersive-dining#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/immersive-dining\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Will the projections distract from the food?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They should not. The scenes are built around the menu and the pace of service, so each course arrives with its own moment rather than competing with it. Our guide to spectrum dining at The X Pot walks through all five senses.\"}},{\"@type\":\"Question\",\"name\":\"Can the theme change after we open?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. At The X Pot our team continues to provide on-going tech support and regularly updated audiovisual content.\"}},{\"@type\":\"Question\",\"name\":\"Can we add projection to an existing restaurant?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often, yes. The X Pot had a dedicated room designed for the technology, and it still needed modifications, which is why we start with a site audit.\"}},{\"@type\":\"Question\",\"name\":\"Do you take reservations for The X Pot?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. We built the experience, but we do not handle restaurant reservations; please contact The X Pot directly.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/immersive-dining#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Immersive Dining Experiences\",\"item\":\"https://lumenandforge.com/services/projection-mapping/immersive-dining\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-immersive-dining page_id-361",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf60h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_3.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Immersive Dining Experiences for Restaurants, Bars and Dinners",
+        "id": "lf60h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Immersive Dining Experiences for Restaurants, Bars and Dinners",
+        "id": "lf60h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf60h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf60-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf60-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf60-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf60b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Today's diners aren't just looking for great food. They want a room worth remembering, a moment worth sharing and a reason to book again."
+         },
+         {
+          "t": "p",
+          "h": "We design, build and run projection-mapped dining spaces for restaurants, bars and event hosts, from a permanent 5D dining room to a single gala dinner. If you are planning a concept or a dinner event, <a href=\"/contact-us\">tell us about the room and the menu</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban_seed_gala_group_of_people.webp",
+        "alt": "Guests and chefs at the Urban Seed Foundation's immersive dinner",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf60-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How we build an immersive dining experience",
+        "id": "lf60b48"
+       },
+       {
+        "t": "g",
+        "id": "lf60b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "An immersive dining experience changes the room around the meal with projection, sound and light, scene by scene, while guests eat. Our rule is simple: we recommend making the food the star of the show and building the experience around what is on the menu."
+         },
+         {
+          "t": "p",
+          "h": "What sets dining apart from other projection work is that every canvas also has to serve dinner. Tables take plates and spills, the room runs service after service, and the system has to be ready again the next night."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf60-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a restaurant or dinner",
+        "id": "lf60b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>A site audit.</strong> The first step is to audit the restaurant and identify the available projection locations, then plan any changes the room needs."
+         },
+         {
+          "h": "<strong>Custom fabrication.</strong> We design and fabricate the fixtures the room needs, including tabletops built as projection surfaces."
+         },
+         {
+          "h": "<strong>Electrical, installation and tech support.</strong> For a restaurant build, our team covers fabrication, electrical and installation through to tech support."
+         },
+         {
+          "h": "<strong>Content and soundscapes.</strong> We produce the content and score it with custom music and sound effects, so picture and sound move together through the meal."
+         },
+         {
+          "h": "<strong>The outside of the building.</strong> Building projection mapping on the exterior creates a vivid display that draws guests in, and it can promote themed nights and food specials or bring your signage to life."
+         },
+         {
+          "h": "<strong>Updates after opening.</strong> Fresh content gives repeat guests something new, and themes can be adjusted seasonally without major renovations."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf60-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Restaurants, bars and dinner events",
+        "id": "lf60b72"
+       },
+       {
+        "t": "g",
+        "id": "lf60b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Permanent restaurants.</strong> A dining room that runs every night needs equipment, servers and content designed for daily service and simple upkeep. Every surface can carry the show, from the walls to the table in front of each guest. For the tables themselves, see <a href=\"/services/projection-mapping/tables\">table projection mapping</a>, and for a showpiece dessert, <a href=\"/services/projection-mapping/cakes\">cake projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Bars and lounges.</strong> A bar is about mood more than a seated story, so the visuals set the atmosphere around drinks, music and people coming and going. Bottle and bar-top activations for brands are covered by <a href=\"/services/projection-mapping/beverage-spirits\">beverage and spirits activations</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Gala dinners and one-night events.</strong> A charity dinner or private party can be transformed for one evening, from the entrance to the centerpieces. Large banquet rooms have their own page on <a href=\"/services/projection-mapping/ballrooms\">ballroom projection mapping</a>, walk-in spaces on <a href=\"/services/projection-mapping/immersive-rooms\">immersive projection rooms</a>, whole venues on <a href=\"/services/projection-mapping/immersive-event-venues\">immersive event venues</a>, and hotel restaurants and resorts on <a href=\"/services/projection-mapping/hotels-resorts\">immersive hotel experiences</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf60-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Dining projects we have delivered",
+        "id": "lf60b84"
+       },
+       {
+        "t": "g",
+        "id": "lf60b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/the-xpot\">The X Pot</a>, Las Vegas and Chicago. Lumen and Forge designed, built, installed and produced content for this immersive spectrum restaurant, with HD 360-degree projections, thematic soundscapes and interactive light shows. The project used ten Optoma 660 projectors and a custom-built projection server for the VIP room, and the tabletop is 14 gauge aluminum with a gray powder coat, easily removable for cleaning."
+           },
+           {
+            "h": "<a href=\"/projects/immersive-dining-experience-urban-seed\">Urban Seed Foundation gala</a>, Palms Casino, Las Vegas. For this charity dinner we created an immersive dining experience with 360 projected walls, floors, entrances and even custom mapped topiaries."
+           },
+           {
+            "h": "<a href=\"/projects/big-sur-360-projection-event\">Big Sur dome party</a>, California. For a private birthday we built three 30ft geodesic domes on the cliffs, and the two with the most foot traffic held a bar and a dance floor, each lit by 4 15K lumen HD projectors."
+           },
+           {
+            "h": "<a href=\"/projects/picnic-in-the-alley-outdoor-projection-space\">Picnic In The Alley</a>, Las Vegas. For this Dress for Success fundraiser, a boutique epicurean event, we installed 13 projectors powered by four media servers to cover thousands of square feet of walls and foliage."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf60q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Immersive dining FAQ",
+        "id": "lf60q96"
+       },
+       {
+        "t": "g",
+        "id": "lf60q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf60q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will the projections distract from the food?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf60q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "They should not. The scenes are built around the menu and the pace of service, so each course arrives with its own moment rather than competing with it. Our <a href=\"/spectrum-dining-at-the-xpot-las-vegas\">guide to spectrum dining at The X Pot</a> walks through all five senses.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the theme change after we open?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf60q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. At The X Pot our team continues to provide on-going tech support and regularly updated audiovisual content.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we add projection to an existing restaurant?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf60q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Often, yes. The X Pot had a dedicated room designed for the technology, and it still needed modifications, which is why we start with a site audit.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do you take reservations for The X Pot?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf60q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. We built the experience, but we do not handle restaurant reservations; please contact The X Pot directly.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf60q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf60q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf60-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf60b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your immersive dining space",
+        "id": "lf60b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the venue, photos or a floor plan of the room, your opening or event date, the number of guests and the theme or menu you have in mind. We will come back with a concept and a plan for the build. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">talk to our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/immersive-dining",
+ "path": "/services/projection-mapping/immersive-dining",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/immersive-dining"
+}

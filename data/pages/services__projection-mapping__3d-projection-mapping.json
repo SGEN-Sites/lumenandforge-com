@@ -1,0 +1,866 @@
+{
+ "title": "3D Projection Mapping for Depth Illusions | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "3D projection mapping that makes walls open, products float and towers change shape, with content built on a model of your surface and your viewers."
+  ],
+  [
+   "og:title",
+   "3D Projection Mapping for Depth Illusions | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/3d-projection-mapping"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "3D projection mapping that makes walls open, products float and towers change shape, with content built on a model of your surface and your viewers."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "3D Projection Mapping for Depth Illusions | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "3D projection mapping that makes walls open, products float and towers change shape, with content built on a model of your surface and your viewers."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/3d-projection-mapping",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/3d-projection-mapping#service\",\"name\":\"3D Projection Mapping for Depth Illusions\",\"serviceType\":\"3d projection mapping\",\"description\":\"3D projection mapping that makes walls open, products float and towers change shape, with content built on a model of your surface and your viewers.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/3d-projection-mapping\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/3d-projection-mapping#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/3d-projection-mapping\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Will the illusion work for the whole crowd?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It works best for people in the primary viewing area, so we plan the show around where most of your audience will be. During the site survey we check sightlines from several spots, because an effect that lands from one place can look distorted from another.\"}},{\"@type\":\"Question\",\"name\":\"Can a depth illusion run in daylight?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Outdoor facades perform best after dark, when ambient light is low. Daytime projection is possible, but it demands far brighter equipment and controlled sightlines.\"}},{\"@type\":\"Question\",\"name\":\"Do we need a special surface?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. We can map an existing wall, building or stage, or fabricate a structure from scratch when the venue has nothing suitable.\"}},{\"@type\":\"Question\",\"name\":\"Can the illusion react to music or movement?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Because the content is digital, we can build in interactive triggers, audience-movement reactions and music synchronization.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/3d-projection-mapping#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"3D Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/3d-projection-mapping\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-3d-projection-mapping page_id-323",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf19h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/img_0513.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "3D Projection Mapping That Makes Real Surfaces Move",
+        "id": "lf19h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "3D Projection Mapping That Makes Real Surfaces Move",
+        "id": "lf19h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf19h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf19-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf19-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf19-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf19b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A window swings open on a solid wall. A car seems to drive across the front of a hotel. Stone crumbles into light and rebuilds itself a second later. None of it is really moving, and that is the point."
+         },
+         {
+          "t": "p",
+          "h": "We create depth illusions for brand launches, holiday shows and private events, on existing buildings and on structures we build for the show. If you have a surface and an audience in mind, <a href=\"/contact-us\">tell us about your project</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian_projection_closeup_santa.webp",
+        "alt": "Holiday projection on the clock tower at St. Mark’s Square, The Venetian",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf19-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How 3D projection mapping creates depth on a real surface",
+        "id": "lf19b48"
+       },
+       {
+        "t": "g",
+        "id": "lf19b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "3D projection mapping turns any surface or object into a live canvas, and the content is made for that one object alone. Because every frame is calibrated to the contours and geometry of the surface, the light can suggest movement, depth and transformation that a flat screen cannot."
+         },
+         {
+          "t": "p",
+          "h": "The defining detail is the audience's position. An illusion is drawn for a point of view, and a projection that looks perfect from one angle may distort from another. That is why we fix the primary viewing area early, design the content to hold from there, and test the sightlines from several angles before show night."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf19-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on a depth illusion show",
+        "id": "lf19b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>A model of the surface.</strong> We photograph and laser-scan the target, whether it is a facade, a dome or a stage set, so our artists work on a precise 3D model. Our guide on <a href=\"/why-3d-scans-matter-in-projection-mapping\">why 3D scans matter in projection mapping</a> explains the capture methods."
+         },
+         {
+          "h": "<strong>Content drawn for one object.</strong> Custom content is mapped to the surface to create the optical illusion. Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team builds it in-house."
+         },
+         {
+          "h": "<strong>A viewing plan.</strong> We identify where the audience will stand. For a building facade that means a clear zone at least 50 to 100 feet away; for a storefront, the ideal viewing zone is about 10 to 50 feet."
+         },
+         {
+          "h": "<strong>Virtual alignment.</strong> We build a 3D model of the room and line up the projectors virtually before any hardware goes in."
+         },
+         {
+          "h": "<strong>Clear beam paths.</strong> The projectors need an open line to every mapped surface, so chandeliers, columns and large centerpieces stay out of the beam."
+         },
+         {
+          "h": "<strong>A surface, if you need one.</strong> We can work with an existing surface or fabricate a new one from scratch."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf19-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Walls, objects and built structures each need a different trick",
+        "id": "lf19b72"
+       },
+       {
+        "t": "g",
+        "id": "lf19b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Walls and facades.</strong> Here the content plays against the architecture: windows become portals, columns turn into spinning sculptures and flat walls gain depth. Shows that trace columns, arches and carved detail are covered on <a href=\"/services/projection-mapping/3d-architectural-mapping\">3D architectural mapping</a>, and whole-building takeovers on <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Products and objects.</strong> On a smaller canvas the illusion is about the product itself, so it can appear to float or a pair of sneakers can seem to leap off a stage. Shoes, bottles and packaging have their own page on <a href=\"/services/projection-mapping/object-mapping\">object projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Stage sets and fabricated pieces.</strong> When there is no surface to borrow, we design one around the illusion and map pillars, walls, stages or custom set pieces. Viewing distance shapes the build: if people will be inches from a wall, the image needs higher pixel density and careful lens choices, while viewers 30 feet away let each projector cover more area."
+         },
+         {
+          "t": "p",
+          "h": "Design pitches on scale models are covered by <a href=\"/services/projection-mapping/architectural-visualization\">architectural projection visualization</a>. For multi-projector shows at city scale, see <a href=\"/services/projection-mapping/large-scale\">large scale projection mapping</a>. Illusions driven by live feeds are on <a href=\"/services/projection-mapping/real-time\">real-time projection mapping</a>, and floating figures on <a href=\"/services/projection-mapping/holographic\">holographic projection</a>. Storyboards and 3D modeling sit with <a href=\"/services/projection-mapping/content-creation\">projection content creation</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf19-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "3D projection we have delivered",
+        "id": "lf19b84"
+       },
+       {
+        "t": "g",
+        "id": "lf19b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/the-venetian-holiday-show\">The Venetian Holiday Spectacular</a>, Las Vegas. Inside The Venetian Resort, we mapped the St. Marks Clock Tower with custom holiday content timed to live music. A 32k lumen 4K Christie Boxer projector and our custom media server animated the tower through a 17-minute show."
+           },
+           {
+            "h": "<a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Don Julio on the Stratosphere</a>, Las Vegas. In February 2024, during the Super Bowl, we transformed the Stratosphere tower into a Don Julio tequila bottle. We used 63 high-powered projectors of 30,000 lumens each, and the show ran for 4 nights."
+           },
+           {
+            "h": "<a href=\"/projects/las-vegas-new-years-eve-at-area-15\">Playa Playground at AREA15</a>, Las Vegas. For a New Year's Eve fundraiser, our team engineered and built a 50-foot pyramid of steel struts and fiberglass panels. Four Barco UDX W32 projectors, each delivering 32K lumens and 4K resolution, covered every side."
+           },
+           {
+            "h": "<a href=\"/projects/us-marines-luxury-home-projection-mapping-event\">US Marines annual ball</a>. Each year our 3D projection turned a luxury home into a tribute to the Corps. Two projectors faced the house and a third lit the surrounding trees, and we spent hours blending the image for clean 3D visuals."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf19q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions buyers ask before booking",
+        "id": "lf19q96"
+       },
+       {
+        "t": "g",
+        "id": "lf19q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf19q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will the illusion work for the whole crowd?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf19q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "It works best for people in the primary viewing area, so we plan the show around where most of your audience will be. During the site survey we check sightlines from several spots, because an effect that lands from one place can look distorted from another.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can a depth illusion run in daylight?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf19q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Outdoor facades perform best after dark, when ambient light is low. Daytime projection is possible, but it demands far brighter equipment and controlled sightlines.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need a special surface?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf19q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. We can map an existing wall, building or stage, or fabricate a structure from scratch when the venue has nothing suitable.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the illusion react to music or movement?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf19q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Because the content is digital, we can build in interactive triggers, audience-movement reactions and music synchronization.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf19q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf19q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf19-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf19b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your 3D illusion",
+        "id": "lf19b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us photos or the address of your surface, your dates, and where your audience will stand. We'll come back with what the illusion can do from that spot. You can see every surface we work on under <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/3d-projection-mapping",
+ "path": "/services/projection-mapping/3d-projection-mapping",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/3d-projection-mapping"
+}

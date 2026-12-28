@@ -1,0 +1,825 @@
+{
+ "title": "Anniversary Projection Mapping Shows | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Anniversary projection mapping from Lumen and Forge tells a company's or university's history on its own walls, from archive photos to what comes next."
+  ],
+  [
+   "og:title",
+   "Anniversary Projection Mapping Shows | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/anniversaries"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Anniversary projection mapping from Lumen and Forge tells a company's or university's history on its own walls, from archive photos to what comes next."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Anniversary Projection Mapping Shows | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Anniversary projection mapping from Lumen and Forge tells a company's or university's history on its own walls, from archive photos to what comes next."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/anniversaries",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/anniversaries#service\",\"name\":\"Anniversary Projection Mapping Shows\",\"serviceType\":\"Anniversary projection mapping\",\"description\":\"Anniversary projection mapping from Lumen and Forge tells a company\\u0027s or university\\u0027s history on its own walls, from archive photos to what comes next.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/anniversaries\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/anniversaries#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/anniversaries\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead should we plan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Earlier is better for a big milestone. Our private-events guidance recommends booking 4 to 6 months ahead to allow time for venue surveys, content creation and technical planning, with the content itself taking two to four weeks to produce.\"}},{\"@type\":\"Question\",\"name\":\"What material do you need from us?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"As much of the archive as you can share: photos, film, logos, documents and the dates that matter. We will help choose what tells the story best.\"}},{\"@type\":\"Question\",\"name\":\"Can the show honor one person as well as the organization?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. A founder\\u0027s or retiring leader\\u0027s career milestones can animate across the room as part of the evening.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/anniversaries#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Anniversaries \\u0026 Milestones\",\"item\":\"https://lumenandforge.com/services/projection-mapping/anniversaries\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-anniversaries page_id-387",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf86h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_projection_mapping_building_red_raiders.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Anniversary Projection Mapping for Company and University Milestones",
+        "id": "lf86h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Anniversary Projection Mapping for Company and University Milestones",
+        "id": "lf86h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf86h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf86-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf86-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf86-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf86b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Twenty-five years, fifty years, a hundred. A milestone is a chance to show people how far an organization has come, and the best place to tell that story is often the building where it all happened. Projection puts the founding photos, first products and faces from every decade onto the walls, at the scale the story deserves."
+         },
+         {
+          "t": "p",
+          "h": "We design and build anniversary shows for companies, universities and institutions, from the archive research to the projectors on the night. If a milestone is coming up, <a href=\"/contact-us\">tell us about the occasion and the space</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_building_projection_mapping_100_anniversary_red_raiders_colors_eyes_on_the_horizon.webp",
+        "alt": "Eyes on the Horizon projection on Texas Tech's building for its 100th anniversary",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf86-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What anniversary projection mapping brings to a milestone",
+        "id": "lf86b48"
+       },
+       {
+        "t": "g",
+        "id": "lf86b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "A milestone story usually lives in boxes: photos, documents, old film and logos that changed over the years. Our team develops a visual script that sequences the projection content, from animations and archival footage to generative graphics, so those pieces become one story with a beginning, a middle and a future."
+         },
+         {
+          "t": "p",
+          "h": "The other half is the room. Visuals can shift from a soft pattern during dinner to a high-energy light show for dancing, so the same walls serve the speeches, the meal and the party. Our projection mapping process involves surveying and scanning the venue's architecture so every beam, column or curve lines up with the visuals."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf86-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for an anniversary event",
+        "id": "lf86b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Archive into story.</strong> We turn photos, film and documents into a sequenced show, with original motion graphics to carry the parts the archive does not cover."
+         },
+         {
+          "h": "<strong>Your brand, in motion.</strong> A company's logo can be projected as a dynamic 3D sculpture, or the whole room can become a branded environment."
+         },
+         {
+          "h": "<strong>People in the spotlight.</strong> A guest's name can appear on a wall as they arrive, and a founder's or retiring leader's career milestones can animate across the room."
+         },
+         {
+          "h": "<strong>Venue mapping.</strong> We survey and scan the building or ballroom before content is built, so the animation sits on the architecture."
+         },
+         {
+          "h": "<strong>On-site show control.</strong> Our team stays on-site throughout the event to manage the show, from the first toast to the last dance."
+         },
+         {
+          "h": "<strong>Practical checks.</strong> The venue's electrical capacity should be confirmed before the event. We also plan power, data connections and rigging around the space."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf86-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Building shows, gala rooms and domes",
+        "id": "lf86b72"
+       },
+       {
+        "t": "g",
+        "id": "lf86b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Building shows</strong> suit a campus or headquarters with a well-known facade. The history plays on the place where it happened, and the show can repeat through the evening for staff, alumni and neighbors."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Gala rooms</strong> keep the story close. Walls and ceilings change from chapter to chapter while guests sit at their tables, with a reveal timed to the speech that matters most."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Domes</strong> surround the audience. At one 50th anniversary celebration, our dome projection system showed childhood photos on the dome's horizon, transitioned to a map of the couple's travels and finished with a live feed of the dance floor. The same storytelling format could be adapted for an organization, moving through its history, milestones and future."
+         },
+         {
+          "t": "p",
+          "h": "City anniversaries have their own civic events page, graduations and homecoming sit on our graduations page, and remembrance events belong on our memorials page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf86-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Anniversary projects we have delivered",
+        "id": "lf86b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/texas-tech-100th-anniversary-celebration\">Texas Tech 100th anniversary</a>: For the university's centennial in February 2023, we turned the Texas Tech Administration Building into a canvas. Seven 4K Barco projectors mounted on custom truss structures ran a five-minute show that combined the university's archival media with original motion graphics and animations. The result was an immersive journey through the institution's legacy."
+         },
+         {
+          "h": "<a href=\"/360-dome-projection-weddings-private-events\">50th anniversary dome</a>: At a private 50th anniversary celebration, our dome projection system carried guests from childhood photos to a map of the couple's travels and then to a live view of the dance floor. It is an example of how personal history can become part of the environment rather than just a slideshow."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf86q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about anniversary projection",
+        "id": "lf86q96"
+       },
+       {
+        "t": "g",
+        "id": "lf86q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf86q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead should we plan?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf86q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Earlier is better for a big milestone. Our private-events guidance recommends booking 4 to 6 months ahead to allow time for venue surveys, content creation and technical planning, with the content itself taking two to four weeks to produce.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What material do you need from us?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf86q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "As much of the archive as you can share: photos, film, logos, documents and the dates that matter. We will help choose what tells the story best.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the show honor one person as well as the organization?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf86q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. A founder's or retiring leader's career milestones can animate across the room as part of the evening.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf86q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf86q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf86-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf86b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your anniversary show",
+        "id": "lf86b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the milestone, the date, the venue and the story you want guests to leave with. We will come back with a script, a content plan and the setup we would use. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/anniversaries",
+ "path": "/services/projection-mapping/anniversaries",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/anniversaries"
+}

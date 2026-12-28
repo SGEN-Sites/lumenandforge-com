@@ -1,0 +1,833 @@
+{
+ "title": "Tent Projection Mapping for Weddings | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Tent projection mapping for wedding tents, marquees and festival structures, with blackout planning, safe rigging height and content made for fabric."
+  ],
+  [
+   "og:title",
+   "Tent Projection Mapping for Weddings | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/tents"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Tent projection mapping for wedding tents, marquees and festival structures, with blackout planning, safe rigging height and content made for fabric."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Tent Projection Mapping for Weddings | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Tent projection mapping for wedding tents, marquees and festival structures, with blackout planning, safe rigging height and content made for fabric."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/tents",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tents#service\",\"name\":\"Tent Projection Mapping for Weddings\",\"serviceType\":\"Tent projection mapping\",\"description\":\"Tent projection mapping for wedding tents, marquees and festival structures, with blackout planning, safe rigging height and content made for fabric.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/tents\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tents#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/tents\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can you project in a daytime tent?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Only if the tent blocks the light. A blackout tent works; a clear or white tent in daylight will wash out the image, so most tent shows run from dusk.\"}},{\"@type\":\"Question\",\"name\":\"How tall does the tent need to be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tall enough for safe projector mounting above the guests. We check the height early, and short-throw lenses help in lower tents.\"}},{\"@type\":\"Question\",\"name\":\"Who approves the rigging?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The venue or the tent provider. Rigging points like truss or ceiling mounts must be approved before install.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tents#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Tent \\u0026 Marquee Projection\",\"item\":\"https://lumenandforge.com/services/projection-mapping/tents\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-tents page_id-345",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf44h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/big_sur_private_event_dome_interior_projection_mapping_rainbow.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Tent Projection Mapping for Wedding Tents and Event Structures",
+        "id": "lf44h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Tent Projection Mapping for Wedding Tents and Event Structures",
+        "id": "lf44h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf44h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf44-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf44-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf44-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf44b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A white tent is a blank page. Hire it for the weekend and it holds tables, a dance floor and a few hundred guests, but on its own it says nothing about the couple, the brand or the night."
+         },
+         {
+          "t": "p",
+          "h": "We turn tents and marquees into scenes for weddings, galas, festivals and brand events. If your event lives under canvas, <a href=\"/contact-us\">send us the tent size and your date</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/big_sur_private_event_dome_reflective_decor.webp",
+        "alt": "Reflective decor inside a projection dome at a private Big Sur event",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf44-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What tent projection mapping does inside a marquee",
+        "id": "lf44b48"
+       },
+       {
+        "t": "g",
+        "id": "lf44b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Tent projection mapping fits content to the fabric overhead and around the guests, so the structure itself changes with the evening. Because projection mapping works with any surface, you can turn a plain white tent into a forest, a cityscape or an abstract art installation. Under a white canopy, even a DJ booth can become a jungle oasis."
+         },
+         {
+          "t": "p",
+          "h": "The defining challenge is light. A tent is a light structure by design, and daylight passes straight through it. The space must be dark enough for projection, so blackout tents work best, and direct sunlight washes out the image. For outdoor weddings, covered patios, tents or dusk-to-dark settings yield the best results."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf44-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle in a tent",
+        "id": "lf44b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Surface planning.</strong> Tent fabric pulls, peaks and curves. Projection mapping can wrap around irregular surfaces such as scaffolding and tents, so content follows the roofline instead of fighting it."
+         },
+         {
+          "h": "<strong>Rigging and height.</strong> In a tent, we check the ceiling height first, because projectors need clearance for safe mounting. Rigging points like truss or ceiling mounts must be approved by the venue, or in this case by the tent provider."
+         },
+         {
+          "h": "<strong>Lenses for tight spaces.</strong> High ceilings are ideal, but we can work with low ceilings using short-throw lenses."
+         },
+         {
+          "h": "<strong>Light and wind.</strong> For immersive projection outdoors, we require a fully enclosed structure like a tent or clear-span pavilion to block ambient light and wind."
+         },
+         {
+          "h": "<strong>Content for the evening.</strong> Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team builds scenes for each part of the night, from the first dance to the last song."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf44-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Wedding tents, festival tents and brand marquees",
+        "id": "lf44b72"
+       },
+       {
+        "t": "g",
+        "id": "lf44b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Wedding tents.</strong> The roof becomes the centerpiece: a sky that darkens as dinner ends, a garden that blooms for the first dance, or the couple's own colors for the party. Ballroom weddings have their own page on <a href=\"/services/projection-mapping/ballrooms\">ballroom projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Festival and concert tents.</strong> We can project onto almost any non-porous surface, including tents, scaffolding and custom-built sets. At concerts and festivals, we also project onto stage backdrops, inflatables and custom-built scrims and truss structures."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Brand marquees.</strong> A branded tent at a race, a fair or a launch can carry the campaign across every wall and the roof, for a few hours or a few days. One-night and short-run builds are covered by <a href=\"/services/projection-mapping/temporary\">temporary and event projection</a>."
+         },
+         {
+          "t": "p",
+          "h": "For the roof alone, see <a href=\"/services/projection-mapping/ceilings\">ceiling projection mapping</a>. For full surround, see <a href=\"/services/projection-mapping/360-degree\">360 projection mapping</a>, and for open-air shows, <a href=\"/services/projection-mapping/outdoor\">outdoor projection mapping</a>. Self-supporting structures without poles are covered by <a href=\"/services/dome-projection\">dome projection</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf44-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Event structures we have delivered",
+        "id": "lf44b84"
+       },
+       {
+        "t": "g",
+        "id": "lf44b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "None of our published projects is a tent show. The closest is an event we built with a tent company."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/big-sur-360-projection-event\">Big Sur private dome event</a>, California.</strong> Zephyr Tents and Pacific Domes hired us to provide dome and projection services for a private birthday party in Big Sur. We set up three 30ft geodesic domes and handled everything from building the venue to creating content and VJing the night."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf44q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Tent projection FAQ",
+        "id": "lf44q96"
+       },
+       {
+        "t": "g",
+        "id": "lf44q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf44q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can you project in a daytime tent?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf44q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Only if the tent blocks the light. A blackout tent works; a clear or white tent in daylight will wash out the image, so most tent shows run from dusk.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How tall does the tent need to be?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf44q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Tall enough for safe projector mounting above the guests. We check the height early, and short-throw lenses help in lower tents.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Who approves the rigging?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf44q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "The venue or the tent provider. Rigging points like truss or ceiling mounts must be approved before install.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf44q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf44q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf44-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf44b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Bring your tent to life",
+        "id": "lf44b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the tent size and type, the provider, your guest count and your date. We will come back with a projector layout, a rigging plan to share with the tent company and a content plan for the evening. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">talk to our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/tents",
+ "path": "/services/projection-mapping/tents",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/tents"
+}

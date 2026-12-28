@@ -1,0 +1,835 @@
+{
+ "title": "Projection Escape Room Design and Build | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "A projection escape room from Lumen and Forge puts the puzzles in the light, with sensors, game logic and content that reacts to every move players make."
+  ],
+  [
+   "og:title",
+   "Projection Escape Room Design and Build | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/escape-rooms"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "A projection escape room from Lumen and Forge puts the puzzles in the light, with sensors, game logic and content that reacts to every move players make."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Projection Escape Room Design and Build | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "A projection escape room from Lumen and Forge puts the puzzles in the light, with sensors, game logic and content that reacts to every move players make."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/escape-rooms",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/escape-rooms#service\",\"name\":\"Projection Escape Room Design and Build\",\"serviceType\":\"Projection escape room\",\"description\":\"A projection escape room from Lumen and Forge puts the puzzles in the light, with sensors, game logic and content that reacts to every move players make.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/escape-rooms\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/escape-rooms#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/escape-rooms\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can we see a puzzle working before the full build?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We build rapid proof-of-concept in-house so you can see the interaction working before we commit to a complete build, not after. It also helps align the creative direction and lock the technical approach early.\"}},{\"@type\":\"Question\",\"name\":\"How do you make the sensors dependable?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A raw sensor signal has to be interpreted and smoothed before it is mapped to a visual parameter. Integration then connects the sensors, logic and playback into one system.\"}},{\"@type\":\"Question\",\"name\":\"Does the room need upkeep?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Some. Interactive elements are tested on site with real visitors before launch, and sensors may need recalibration after heavy use. Conditions in the space, such as low light or reflective floors, can also affect tracking.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/escape-rooms#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Projection Escape Rooms\",\"item\":\"https://lumenandforge.com/services/projection-mapping/escape-rooms\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-escape-rooms page_id-358",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf57h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_echoes_of_the_past_1.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Projection Escape Room Design for Puzzle Rooms and Attractions",
+        "id": "lf57h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Projection Escape Room Design for Puzzle Rooms and Attractions",
+        "id": "lf57h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf57h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf57-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf57-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf57-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf57b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "In a classic escape room, the clues might be padlocks, hidden keys and props on a shelf. With projection, the puzzles can become part of the room itself. A wall can reveal a hidden clue, a door can open onto another world, and the visuals can change as a team solves each step."
+         },
+         {
+          "t": "p",
+          "h": "We build interactive installations where audiences don't just watch: they steer, tap, throw, move and become part of the story. If you are planning a puzzle room, <a href=\"/contact-us\">tell us about the room and the game you have in mind</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_shifting_grounds_1.webp",
+        "alt": "A projected globe in Toro Verde's Shifting Grounds exhibit",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf57-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How a projection escape room reacts to the players",
+        "id": "lf57b48"
+       },
+       {
+        "t": "g",
+        "id": "lf57b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "We blend projection mapping, interactive surfaces, sensors and real-time visuals so the story responds to the people in the room. Players can trigger animations, reveal hidden layers or change projected scenes as they work through the clues."
+         },
+         {
+          "t": "p",
+          "h": "Behind the walls, every puzzle is a set of states. Deeper interactions can move a camera, drive an avatar with bone tracking or trigger scene states. Each input and state has to be designed and tested so the experience responds as intended."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf57-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we build for a puzzle room",
+        "id": "lf57b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>The story comes first.</strong> We start with the story you want your audience to leave with, then work backwards to the technology that delivers it."
+         },
+         {
+          "h": "<strong>Sensors that read the room.</strong> Skeletal tracking, depth cameras such as Azure Kinect, laser pucks and infrared can let players control projections with their bodies. We pick the tracking method based on the space and the story."
+         },
+         {
+          "h": "<strong>Objects as keys.</strong> RFID pucks add physical-object interaction on a table surface, where placement and proximity drive behavior."
+         },
+         {
+          "h": "<strong>Game logic.</strong> TouchDesigner and Notch help handle interactive logic and live visuals. They can read sensor data and pass parameters into Unreal. The logic is modular, so it can grow as the game takes shape."
+         },
+         {
+          "h": "<strong>Progress between stations.</strong> NFC, RFID or QR codes can let each player carry a unique profile from one station to the next."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf57-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Puzzle styles that suit projection",
+        "id": "lf57b72"
+       },
+       {
+        "t": "g",
+        "id": "lf57b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Body puzzles</strong> turn movement into the answer. Guests can grow trees, trigger supernovas or paint walls just by moving."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Device puzzles</strong> bring phones into play. Augmented reality can let visitors solve digital puzzles on their own devices. A projection-mapped game can award points based on how players interact with it."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Replayable rooms</strong> keep returning teams guessing. Unlike a fixed video loop, interactive projection adapts to the audience, so no two visits are the same."
+         },
+         {
+          "t": "p",
+          "h": "Story-led shows that guests simply walk through belong on our immersive theater page, and play floors for families on our interactive play page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf57-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Interactive work we have delivered",
+        "id": "lf57b84"
+       },
+       {
+        "t": "g",
+        "id": "lf57b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not published an escape room project. Our closest published examples are interactive exhibits at the Toro Verde Interactive Museum in Puerto Rico, where Lumen and Forge serves as the park's technology partner."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/toro-verde-interactive-museum\">Retro Radiowaves</a>: In a reimagined 1960s Arecibo Observatory control room, visitors find and decode radio signals by moving an antenna in six directions. The installation includes CRT monitors, oscilloscopes and analog controls."
+           },
+           {
+            "h": "<a href=\"/projects/toro-verde-interactive-museum\">Portal Of Ages</a>: Visitors open a door to reveal a generative AI landscape image, and a new landscape appears each time the door opens."
+           },
+           {
+            "h": "<a href=\"/projects/toro-verde-interactive-museum\">Pressure Chamber</a>: Visitors press buttons to select and crush different objects under simulated deep-sea pressure."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf57q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about projection escape rooms",
+        "id": "lf57q96"
+       },
+       {
+        "t": "g",
+        "id": "lf57q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf57q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we see a puzzle working before the full build?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf57q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. We build rapid proof-of-concept in-house so you can see the interaction working before we commit to a complete build, not after. It also helps align the creative direction and lock the technical approach early.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How do you make the sensors dependable?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf57q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A raw sensor signal has to be interpreted and smoothed before it is mapped to a visual parameter. Integration then connects the sensors, logic and playback into one system.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does the room need upkeep?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf57q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Some. Interactive elements are tested on site with real visitors before launch, and sensors may need recalibration after heavy use. Conditions in the space, such as low light or reflective floors, can also affect tracking.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf57q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf57q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf57-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf57b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your projection escape room",
+        "id": "lf57b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us about the room, the story, how many players go in at once and how many puzzles you want. We will come back with how we would build the game, the sensors and the content. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/escape-rooms",
+ "path": "/services/projection-mapping/escape-rooms",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/escape-rooms"
+}

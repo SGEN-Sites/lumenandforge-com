@@ -1,0 +1,2173 @@
+{
+ "title": "Lumen and Forge | Immersive Experience Studio in Las Vegas",
+ "meta": [
+  [
+   "description",
+   "Meet the team behind Lumen and Forge. With 15+ years in projection mapping, dome projection and immersive design, we bring bold ideas to life for brands."
+  ],
+  [
+   "og:title",
+   "Lumen and Forge | Immersive Experience Studio in Las Vegas"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/about-us"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Meet the team behind Lumen and Forge. With 15+ years in projection mapping, dome projection and immersive design, we bring bold ideas to life for brands."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Lumen and Forge | Immersive Experience Studio in Las Vegas"
+  ],
+  [
+   "twitter:description",
+   "Meet the team behind Lumen and Forge. With 15+ years in projection mapping, dome projection and immersive design, we bring bold ideas to life for brands."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/about-us",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"About\",\"item\":\"https://lumenandforge.com/about-us\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-about-us page_id-67",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mo828ugkgu554",
+    "k": [
+     {
+      "t": "g",
+      "id": "i33f",
+      "k": [
+       {
+        "t": "ol",
+        "k": [
+         {
+          "h": "<a href=\"/\">Home</a>"
+         },
+         {
+          "h": "/About"
+         }
+        ],
+        "c": "sg-breadcrumb"
+       },
+       {
+        "t": "h",
+        "l": 1,
+        "h": "About Lumen and Forge",
+        "id": "iml9"
+       },
+       {
+        "t": "g",
+        "id": "i6pq",
+        "k": [
+         {
+          "t": "p",
+          "h": "We Don't Create Backdrops. We Create Worlds."
+         },
+         {
+          "t": "p",
+          "h": "Lumen &amp; Forge is a Las Vegas-based creative technology and immersive experience company specializing in projection mapping, 360-degree dome projection, immersive environments, interactive systems, custom content, and large-scale technology integration. We work with clients from the earliest stages of an idea to help define what the experience should be, identify the right technologies to make it possible, and design a system that brings everything together in the right place, for the right purpose."
+         },
+         {
+          "t": "p",
+          "h": "Our specialty is not simply providing equipment -- it is understanding how art, technology, space, and storytelling work together. Whether we are transforming a building with projection, engineering an immersive dome, integrating interactive media and sensors, or developing a custom technical solution from the ground up, we approach every project by asking what will create the strongest experience and then finding, designing, and integrating the technology required to make it real."
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "i1rgk",
+        "k": [
+         {
+          "t": "p",
+          "h": "We Don't Create Backdrops. We Create Worlds.",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Lumen &amp; Forge is a Las Vegas-based creative technology and immersive experience company specializing in projection mapping, 360-degree dome projection, immersive environments, interactive systems, custom content, and large-scale technology integration. We work with clients from the earliest stages of an idea to help define what the experience should be, identify the right technologies to make it possible, and design a system that brings everything together in the right place, for the right purpose.",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Our specialty is not simply providing equipment — it is understanding how art, technology, space, and storytelling work together. Whether we are transforming a building with projection, engineering an immersive dome, integrating interactive media and sensors, or developing a custom technical solution from the ground up, we approach every project by asking what will create the strongest experience and then finding, designing, and integrating the technology required to make it real.",
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"#sgp_2\">Book a Call</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "ih9us",
+    "k": [
+     {
+      "t": "g",
+      "id": "iow8d",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/natgeo_d23_beneaththeblue_round1-38-of-42.jpg",
+        "alt": "Natgeo D23 Beneath the blue",
+        "w": 1080,
+        "h": 607
+       },
+       {
+        "t": "g",
+        "id": "comp_mo9dcsxyqk88z",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Built on the Belief That Shared Experiences Change People",
+          "id": "id9al"
+         },
+         {
+          "t": "g",
+          "id": "ihisg",
+          "k": [
+           {
+            "t": "p",
+            "h": "At the heart of everything we build is a conviction: immersion is most powerful when it's communal."
+           },
+           {
+            "t": "p",
+            "h": "The most unforgettable moments in life are ones you experience alongside others -- a crowd holding its breath as a building transforms before their eyes, a group of strangers standing inside a 60-foot dome watching a world spin around them. We design for that electricity. Our work is engineered to make dozens, hundreds, or thousands of people feel something at the same time."
+           },
+           {
+            "t": "p",
+            "h": "That's why we specialize in large-scale, group-immersive formats. 360-degree dome environments that surround audiences completely. Projection-mapped structures that reshape the physical world. Interactive installations that invite participation and reward curiosity. These aren't spectacles -- they're entry points into a different kind of reality, one we invite audiences to step into together."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/natgeo_d23_beneaththeblue_round1-38-of-42.jpg",
+      "alt": "Natgeo D23 Beneath the blue",
+      "w": 1080,
+      "h": 607,
+      "x": 1
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo9dtffpscgr4",
+    "k": [
+     {
+      "t": "g",
+      "id": "i99kh",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Our core services",
+        "id": "i7x7z",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "ixecj",
+        "k": [
+         {
+          "t": "g",
+          "id": "ioy3g",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "360-Degree Dome Projection",
+            "id": "idzj6",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Our geodesic and inflatable domes feature ultra-high resolution spherical screens, live-playback systems, and fully portable components — deployable anywhere, at any scale.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "imgy4",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Event &amp; Project Design",
+            "id": "iwqnz",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "From early-stage renders to full event architecture, we design the entire experience, not just the visuals.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "iftxd",
+        "k": [
+         {
+          "t": "g",
+          "id": "i07xg",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Animation &amp; Visual Storytelling",
+            "id": "iaeg6",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Our in-house animation team creates custom 3D content built specifically for immersive formats — content that doesn't just fill a screen, but transforms a space.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "imjyf",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Projection Mapping",
+            "id": "ijffr",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "We turn any surface into a canvas. Buildings, stages, vehicles, sculptures: we use advanced 3D mapping techniques to make the physical world reshape itself in real time.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "sg-card-items-comp_mo9dwj2anrdsm",
+        "c": "sg-card-items sg-layoutGrid layout-grid itemsPerRow-2",
+        "k": [
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/dome-projections.png",
+            "alt": "Dome Projections",
+            "w": 366,
+            "h": 358,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Dome Projection",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/dome-projection\">Dome Projection</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/event-and-project-design.png",
+            "alt": "Event And Project Design",
+            "w": 352,
+            "h": 268,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Event and Project Design",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/event-and-project-design\">Event Design</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/animation-and-visual.png",
+            "alt": "Animation And Visual",
+            "w": 398,
+            "h": 276,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Animation &amp; Visual Storytelling",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/animation-visual-storytelling\">Animation</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/projection-mapping.png",
+            "alt": "Projection Mapping",
+            "w": 332,
+            "h": 253,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Projection Mapping",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "sg-card-items-comp_mqohseclzj8mo",
+    "c": "sg-card-items sg-layoutGrid layout-grid itemsPerRow-2",
+    "k": [
+     {
+      "t": "g",
+      "c": "inner style_2",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/image-4.webp",
+        "alt": "Projection Dome Services",
+        "w": 1196,
+        "h": 670,
+        "x": 1,
+        "c": "thumbnail"
+       },
+       {
+        "t": "g",
+        "c": "info",
+        "k": [
+         {
+          "t": "p",
+          "h": "Dome Projection",
+          "c": "title",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/services/dome-projection\">Dome Projection</a>",
+          "c": "ctas",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "c": "inner style_2",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/154a41a6ccde3a8fa6f833804bd0e1304ca49c2c.webp",
+        "alt": "Architectural sketch of a modern house on a notepad beside colored pencils",
+        "w": 1024,
+        "h": 1024,
+        "x": 1,
+        "c": "thumbnail"
+       },
+       {
+        "t": "g",
+        "c": "info",
+        "k": [
+         {
+          "t": "p",
+          "h": "Event and Project Design",
+          "c": "title",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/services/event-and-project-design\">Event Design</a>",
+          "c": "ctas",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "c": "inner style_2",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/84aee4a1e0e47422c77079afe2c93541fd2d56a8.webp",
+        "alt": "Hand sketching storyboard panels with a pencil",
+        "w": 1024,
+        "h": 1024,
+        "x": 1,
+        "c": "thumbnail"
+       },
+       {
+        "t": "g",
+        "c": "info",
+        "k": [
+         {
+          "t": "p",
+          "h": "Animation &amp; Visual Storytelling",
+          "c": "title",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/services/animation-visual-storytelling\">Animation</a>",
+          "c": "ctas",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "c": "inner style_2",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/tower.webp",
+        "alt": "Projection Mapping Services tower",
+        "w": 930,
+        "h": 628,
+        "x": 1,
+        "c": "thumbnail"
+       },
+       {
+        "t": "g",
+        "c": "info",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection Mapping",
+          "c": "title",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+          "c": "ctas",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo9f4hwee7kpw",
+    "k": [
+     {
+      "t": "g",
+      "id": "iix1v",
+      "k": [
+       {
+        "t": "g",
+        "id": "itjvh",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mo9fhjemydilw",
+          "k": [
+           {
+            "t": "h",
+            "l": 2,
+            "h": "From Concept to Completion -- All Under One Roof",
+            "id": "i1xq5"
+           },
+           {
+            "t": "g",
+            "id": "iaqo8",
+            "k": [
+             {
+              "t": "p",
+              "h": "Most agencies hand off your vision at some point. We don't."
+             },
+             {
+              "t": "p",
+              "h": "Lumen &amp; Forge covers the full lifecycle of an immersive project: creative concepting and event design, 3D animation and custom content production, technical engineering, hardware procurement, and live-event execution. Our in-house team spans creative directors, animators, projection engineers, and on-site technicians -- which means your vision doesn't get lost in translation between vendors."
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/le-petit-chef-motion-capture-shoot-10.jpg",
+          "alt": "Le Petit Chef Motion Capture Shoot",
+          "w": 2048,
+          "h": 1366
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/le-petit-chef-motion-capture-shoot-10.jpg",
+        "alt": "Le Petit Chef Motion Capture Shoot",
+        "w": 2048,
+        "h": 1366,
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "iyb56",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/dell-dome-nowm-12_3_2_1_optimized_850.jpg",
+          "alt": "Projection Dome Services",
+          "w": 2048,
+          "h": 1366
+         },
+         {
+          "t": "g",
+          "id": "comp_mo9fn6wdntvou",
+          "k": [
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Work Speaks for Itself",
+            "id": "iigcn"
+           },
+           {
+            "t": "g",
+            "id": "ipv9j",
+            "k": [
+             {
+              "t": "p",
+              "h": "Over 15 years, we've built experiences for some of the world's most recognized brands -- and pulled off projects that made headlines."
+             },
+             {
+              "t": "p",
+              "h": "We projection-mapped the Stratosphere for McLaren and Mastercard during Formula 1 Las Vegas, deploying 30 high-powered Panasonic projectors to cover one of the most iconic structures on the Strip. We projected Nike and Air Jordan content across an entire building next to the Vivint Arena during the 2023 NBA All-Star Game. We helped Tropicana shatter a world record, creating the largest video game screen ever seen. And we built the centerpiece of Travis Scott's CactusCon at ComplexCon -- a 60-foot geodesic dome with full 360-degree projection mapping."
+             },
+             {
+              "t": "p",
+              "h": "Our client list reads like a who's who of global brands: Nike, Toyota, McLaren, Mastercard, Jeep, Capital One, Google, National Geographic, Microsoft, Meta, Coca-Cola, Verizon, EA Sports, HP, Dell, Pepsi, Bud Light, Samuel Adams, The Venetian, and more."
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/dell-dome-nowm-12_3_2_1_optimized_850.jpg",
+        "alt": "Projection Dome Services",
+        "w": 2048,
+        "h": 1366,
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "i37yf",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Why Las Vegas?",
+          "id": "idf24"
+         },
+         {
+          "t": "g",
+          "id": "ix3p1",
+          "k": [
+           {
+            "t": "p",
+            "h": "Las Vegas is more than our home base -- it is one of the most demanding creative technology environments in the world. This is a city built on spectacle, where audiences expect scale, originality, and flawless execution every night. Working here has shaped the way we think: move quickly, solve difficult problems, push technology further, and never settle for something simply because it has been done before. It has given us the experience to design and integrate ambitious systems in environments where there is very little room for compromise."
+           },
+           {
+            "t": "p",
+            "h": "But Las Vegas is only where we start. Our work takes us across the country and beyond -- from rooftops and arenas to Super Bowls, convention centers, brand activations, permanent installations, and large-scale outdoor environments. Wherever the project lives, we bring the same combination of creative thinking, technical engineering, and hands-on integration required to turn an ambitious idea into something people have never experienced before."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "l": 2,
+    "h": "Lumen &amp; Forge Projects",
+    "id": "ip8fj",
+    "x": 1
+   },
+   {
+    "t": "g",
+    "id": "ils7k",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Lumen &amp; Forge Projects",
+      "id": "imtwf"
+     },
+     {
+      "t": "g",
+      "id": "projectGalleries",
+      "c": "lumen-forge-projects",
+      "k": [
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/image-2.webp",
+          "alt": "Louvre, Paris"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/image-removebg-preview.webp",
+          "alt": "Louvre logo"
+         },
+         {
+          "t": "a",
+          "href": "https://www.louvre.fr/en",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1065.png",
+          "alt": "Don Julio Stratosphere – Super Bowl 2024"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-301.png",
+          "alt": "Don Julio 1942 logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1067.png",
+          "alt": "Nike Building Projection (NBA All-Star)"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-311.png",
+          "alt": "Nike logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/nike-building-projection",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1068.png",
+          "alt": "Renaissance Esmeralda Resort"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-911.png",
+          "alt": "Renaissance Esmeralda Resort & Spa logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1069.png",
+          "alt": "360° Journey – Dominican Republic/Times Square"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-931.png",
+          "alt": "Dominican Republic Ministry of Tourism, Times Square NYC logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/360-degree-journey-dominican-republic-times-square",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1071.png",
+          "alt": "Toyota Convention Projection Mapping"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-92.png",
+          "alt": "Toyota logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/toyota-convention-projection-mapping",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1072.png",
+          "alt": "Travis Scott x Air Jordan – ComplexCon"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-74.png",
+          "alt": "Cactus Jack and Jack Outpost logos"
+         },
+         {
+          "t": "a",
+          "href": "/projects/travis-scott-air-jordan-complex-con",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1073.png",
+          "alt": "Texas Tech 100th Anniversary"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-69.png",
+          "alt": "Texas Tech University logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/texas-tech-100th-anniversary-celebration",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1074.png",
+          "alt": "Bitmain WDMS Crypto Conference"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-94.png",
+          "alt": "Bitmain logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/bitmain-wdms-crypto-conference",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1075.png",
+          "alt": "Dodgers World Series – Hollywood Sign Projection"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-70.png",
+          "alt": "Los Angeles Dodgers logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1077.png",
+          "alt": "Tropicana World Record"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-72.png",
+          "alt": "Tropicana Las Vegas and World’s Largest Video Game Screen logos"
+         },
+         {
+          "t": "a",
+          "href": "/projects/tropicana-world-record",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1076.png",
+          "alt": "Samuel Adams Air & Après"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-71.png",
+          "alt": "Samuel Adams logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/samuel-adams-air-and-apres",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1078.png",
+          "alt": "Big Sur 360 Projection Event"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-73.png",
+          "alt": "Big Sur logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/big-sur-360-projection-event",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1079.png",
+          "alt": "Nat Geo \"Beneath the Blue\""
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-75.png",
+          "alt": "National Geographic logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/immersive-exhibit-nat-geo",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1080.png",
+          "alt": "Las Vegas NYE at Area 15"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-66.png",
+          "alt": "AREA15 logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/las-vegas-new-years-eve-at-area-15",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1081.png",
+          "alt": "Chabad of Summerlin Chanukah"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-65.png",
+          "alt": "Chabad of Summerlin logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/chabad-of-summerlin-chanukah",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1082.png",
+          "alt": "Picnic in the Alley"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-67.png",
+          "alt": "Picnic in the Alley logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/picnic-in-the-alley-outdoor-projection-space",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1083.png",
+          "alt": "Immersive Dining – Urban Seed Gala"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-68.png",
+          "alt": "Urban Seed logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/immersive-dining-experience-urban-seed",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1085.png",
+          "alt": "The X Pot"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-76.png",
+          "alt": "The X Pot logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/the-xpot",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1084.png",
+          "alt": "The Venetian Holiday Show"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-77.png",
+          "alt": "The Venetian Las Vegas logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/the-venetian-holiday-show",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1086.png",
+          "alt": "US Marines Luxury Home"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-78.png",
+          "alt": "U.S. Marines logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1087.png",
+          "alt": "McLaren x Mastercard – Stratosphere"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-79.png",
+          "alt": "McLaren Formula 1 Team and Mastercard logos"
+         },
+         {
+          "t": "a",
+          "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1088.png",
+          "alt": "HP \"Digital Detox\" – Toronto"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-80.png",
+          "alt": "HP logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/experiential-branding-dome-hp-toronto",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1089.png",
+          "alt": "Jeep 4D Immersive Theater"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-81.png",
+          "alt": "Jeep logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/4d-immersive-theater-jeep",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1090.png",
+          "alt": "Dreambox360 5D Entertainment"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-82.png",
+          "alt": "Dreambox 360 logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/dreambox360-5d-immersive-entertainment",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1091.png",
+          "alt": "Worldmark Wyndham Mural"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-83.png",
+          "alt": "WorldMark by Wyndham logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1093.png",
+          "alt": "Wild Child Interactive Museum"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-84.png",
+          "alt": "Wild Child logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/interactive-museum-wild-child",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1092.png",
+          "alt": "Toro Verde Interactive Museum"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-85.png",
+          "alt": "Toro Verde Puerto Rico logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/toro-verde-interactive-museum",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1094.png",
+          "alt": "Capital One Venture Dome"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-86.png",
+          "alt": "Capital One logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/360-projection-dome-capital-one-venture",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1095.png",
+          "alt": "Resorts World Rooftop Domes"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-87.png",
+          "alt": "Resorts World Las Vegas logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/resorts-world-rooftop-domes",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1096.png",
+          "alt": "League of Legends 360° Nightclub"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-88.png",
+          "alt": "League of Legends logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/360-projection-space-league-of-legends",
+          "aria": "View project"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "card",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-1097.png",
+          "alt": "The Dome, Miami"
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/image-89.png",
+          "alt": "The Dome Miami logo"
+         },
+         {
+          "t": "a",
+          "href": "/projects/worlds-largest-projection-dome-miami",
+          "aria": "View project"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_msh2lah4a76pt",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_msh2lah5wjbyy",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_msh2lah6igdj1",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_msh2lah7mrhg3",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/dome-projection-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31bbcebc405",
+            "k": [
+             {
+              "t": "h",
+              "l": 3,
+              "h": "Dome Projection Systems",
+              "id": "ipmoc"
+             },
+             {
+              "t": "p",
+              "h": "Our geodesic and inflatable domes feature ultra-high resolution spherical screens, live-playback systems, and fully portable components, built to deploy anywhere, at any scale."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/dome-projection\">Dome Projection</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_msh2lahavuea4",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/event-project-design-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31bbcebc430",
+            "k": [
+             {
+              "t": "h",
+              "l": 3,
+              "h": "Event and Project Design",
+              "id": "ix6pz"
+             },
+             {
+              "t": "p",
+              "h": "From early-stage renders to full event architecture, we design the entire experience, not just the visuals."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/event-and-project-design\">Event Design</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "comp_msh2lahckr1aj",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_msh2lahesu7nq",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/animation-visual-storytelling-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31bbcebc43a",
+            "k": [
+             {
+              "t": "h",
+              "l": 3,
+              "h": "Animation &amp; Visual Storytelling",
+              "id": "ilykd"
+             },
+             {
+              "t": "p",
+              "h": "Our in-house animation team creates custom 3D content built specifically for immersive formats, content designed not just to fill a screen, but to transform a space."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/animation-visual-storytelling\">Animation</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_msh2lahgjfzcb",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/projection-mapping-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31bbcebc441",
+            "k": [
+             {
+              "t": "h",
+              "l": 3,
+              "h": "Projection Mapping",
+              "id": "i091e"
+             },
+             {
+              "t": "p",
+              "h": "We turn any surface into a canvas. Buildings, stages, vehicles, sculptures: we use advanced 3D mapping techniques to make the physical world reshape itself in real time."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "comp_msh2lahckr1aj-2",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_msh2lahesu7nqerwss",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/programming-interactivity_sq-v2.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31bbcebc44c",
+            "k": [
+             {
+              "t": "h",
+              "l": 3,
+              "h": "Programming &amp; Interactivity",
+              "id": "ilykd-2"
+             },
+             {
+              "t": "p",
+              "h": "We engineer the technology that powers interaction, from custom software to sensors and real-time control, turning audiences into participants instead of spectators."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/programming-and-interactivity\">Interactivity</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_msh2lahgjfzcbhfgds",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/tradeshow-technology-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31bbcebc452",
+            "k": [
+             {
+              "t": "h",
+              "l": 3,
+              "h": "Tradeshow Technologies",
+              "id": "i091e-2"
+             },
+             {
+              "t": "p",
+              "h": "We turn booths into destinations, combining touch, motion, and display tech that stops foot traffic and keeps attention long after the pitch ends."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/tradeshow-technologies\">Tradeshow Tech</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo9g9vn4fr0ww",
+    "k": [
+     {
+      "t": "g",
+      "id": "ib67d",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Contact Us",
+        "id": "i9qpt",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "ibgj5",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+          "alt": "lumen forge logo",
+          "w": 617,
+          "h": 419,
+          "x": 1
+         },
+         {
+          "t": "form",
+          "id": "2",
+          "name": "Contact Us",
+          "fields": [
+           {
+            "n": "first_name",
+            "y": "text",
+            "r": true,
+            "l": "First Name *"
+           },
+           {
+            "n": "last_name",
+            "y": "text",
+            "r": true,
+            "l": "Last Name *"
+           },
+           {
+            "n": "email",
+            "y": "email",
+            "r": true,
+            "l": "Email Address *"
+           },
+           {
+            "n": "phone_number",
+            "y": "tel",
+            "r": true,
+            "l": "Phone Number *"
+           },
+           {
+            "n": "subject",
+            "y": "text",
+            "r": true,
+            "l": "Subject *"
+           },
+           {
+            "n": "company",
+            "y": "text",
+            "l": "Company"
+           },
+           {
+            "n": "message",
+            "y": "textarea",
+            "r": true,
+            "l": "Message *"
+           },
+           {
+            "n": "project_location",
+            "y": "text",
+            "l": "Project Location"
+           },
+           {
+            "n": "i_agree",
+            "y": "checkbox",
+            "r": true,
+            "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+           }
+          ],
+          "btn": [
+           "Contact"
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq4qg3pdu0jc3",
+    "k": [
+     {
+      "t": "g",
+      "id": "ijmnm",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Let's Build Something Together",
+        "id": "ixw4r",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "irofg",
+        "k": [
+         {
+          "t": "p",
+          "h": "If you're trying to create an experience that people will talk about for years, we want to hear about it. We don't replicate — we innovate. Bring us your vision, and we'll bring something back that exceeds it.",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "<strong>Lumen &amp; Forge</strong>",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112, Las Vegas, NV 89103",
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/contact-us\">CONTACT US</a>",
+        "c": "sgb-component sgb-component-cta",
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/about-us",
+ "path": "/about-us",
+ "status": 200,
+ "final": "https://lumenandforge.com/about-us"
+}

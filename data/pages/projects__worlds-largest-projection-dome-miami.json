@@ -1,0 +1,764 @@
+{
+ "title": "Miami Super Bowl Largest Projection Dome | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "For the 2019 Super Bowl, Lumen and Forge built and mapped the world’s largest projection dome, creating a fully immersive nightlife event."
+  ],
+  [
+   "og:title",
+   "Miami Super Bowl Largest Projection Dome | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/worlds-largest-projection-dome-miami"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "For the 2019 Super Bowl, Lumen and Forge built and mapped the world’s largest projection dome, creating a fully immersive nightlife event."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Miami Super Bowl Largest Projection Dome | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "For the 2019 Super Bowl, Lumen and Forge built and mapped the world’s largest projection dome, creating a fully immersive nightlife event."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/worlds-largest-projection-dome-miami",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/worlds-largest-projection-dome-miami#project\",\"name\":\"The Dome, Miami - World\\u0027s Largest Projection Dome\",\"description\":\"For the 2019 Super Bowl, Lumen and Forge built and mapped the world’s largest projection dome, creating a fully immersive nightlife event.\",\"url\":\"https://lumenandforge.com/projects/worlds-largest-projection-dome-miami\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/worlds-largest-projection-dome-miami\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_tech_set_up.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/dome-projection#service\",\"name\":\"Dome Projection Services\"}],\"video\":{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/projects/worlds-largest-projection-dome-miami#video-855447831\",\"name\":\"L\\u0026F | The Dome: Miami 2020 | World\\u0027s Largest Projection Dome | BTS\",\"description\":\"In this video, we recap the Miami Dome projection mapping event. The Lumen and Forge team worked with AG Entertainment to create one of the world\\u0027s largest projection mapping domes, 40,000 sq ft and 24 projectors, for the Super Bowl. Watch this video to see some of the stunning visuals from the event created by our custom server.\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1716788225-34fead717b606e65d745912dc7027905bee3f3052cf926d95f16cb8010786975-d_1280?region=us\",\"uploadDate\":\"2023-08-17\",\"duration\":\"PT1M28S\",\"embedUrl\":\"https://player.vimeo.com/video/855447831\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"The Dome, Miami - World\\u0027s Largest Projection Dome\",\"item\":\"https://lumenandforge.com/projects/worlds-largest-projection-dome-miami\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-worlds-largest-projection-dome-miami page_id-39",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "/sites/sgen_lumenandforge_com/uploads/2026/04/6167438-hd_1920_1080_24fps.mp4",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/1044522318?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/thedome-desktop.png",
+      "alt": "Thedome Desktop",
+      "w": 458,
+      "h": 288
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/nike-building-projection\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/immersive-exhibit-nat-geo\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mo84xq9tmds13",
+      "k": [
+       {
+        "t": "g",
+        "id": "iwjen5",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/projects\">Projects</a>"
+           },
+           {
+            "h": "/The Dome, Miami - World's Largest Projection Dome"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "The Dome, Miami - World's Largest Projection Dome",
+          "id": "ijh9o7"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Where Music Meets Immersive Innovation"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"https://agentertainment.com/\">AG Entertainment</a> hired Lumen &amp; Forge to design, build, produce content and run the world’s largest <a href=\"/services/dome-projection\">projection dome</a> located in the heart of downtown Miami. Inside, The Dome encased a massive immersive nightclub, which featured performances from world renowned rappers and musicians. The experiential nightclub transported over 60,000 attendees to a visually stimulating, virtual world."
+         },
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/855447831",
+          "title": "Embedded vimeo video",
+          "c": "lf-vimeo-embed__inner"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Actualizing Our Vision Of The World's Largest Dome",
+          "id": "igebs"
+         },
+         {
+          "t": "g",
+          "id": "im3ob",
+          "k": [
+           {
+            "t": "p",
+            "h": "The immersive event ran for 3 days and hosted over 60,000 guests. Our team handled all of the design and planning related to the dome, such as the structure and the interior layout. Then, we constructed the dome and strategically set up AV equipment, lighting and seating. To complete the job, our creative team produced over an hour of custom 4K Domemaster content as well VJed the entire 3-day event."
+           },
+           {
+            "t": "p",
+            "h": "At 225 x 175 feet, the dome was pill shaped and that came with its own challenges. Our content had to be custom rendered so that it stretched across the projection liner’s unique shape. Camera calibration was critical. In order to tackle this, we used two powerful Lumen &amp; Forge servers. One server handled the mixing of content and the other handled the playback system. The playback system then fed content through twenty-four 18K lumen HD laser projectors, seamlessly delivering visuals across 40,000 sq ft. of screen space."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mpz283yetidr4",
+        "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_tech_set_up.webp",
+          "aria": "Open image via popup 1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_tech_set_up.webp",
+            "alt": "Miami Largest Dome Interior Tech Set Up",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_white_seating.webp",
+          "aria": "Open image via popup 2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_white_seating.webp",
+            "alt": "Miami Largest Dome Interior White Seating",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_visuals_immersive_projection_mapping.webp",
+          "aria": "Open image via popup 3",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_visuals_immersive_projection_mapping.webp",
+            "alt": "Miami Largest Dome Interior Visuals Immersive Projection Mapping",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_visuals.webp",
+          "aria": "Open image via popup 4",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_visuals.webp",
+            "alt": "Miami Largest Dome Interior Visuals",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_visuals_immersive_projection.webp",
+          "aria": "Open image via popup 5",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_visuals_immersive_projection.webp",
+            "alt": "Miami Largest Dome Interior Visuals Immersive Projection",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_skyline_visuals.webp",
+          "aria": "Open image via popup 6",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_skyline_visuals.webp",
+            "alt": "Miami Largest Dome Interior Skyline Visuals",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_guests.webp",
+          "aria": "Open image via popup 7",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_guests.webp",
+            "alt": "Miami Largest Dome Interior Guests",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_test_and_calibration_patterns.webp",
+          "aria": "Open image via popup 8",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_test_and_calibration_patterns.webp",
+            "alt": "Miami Largest Dome Interior Test And Calibration Patterns",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_crowd_sky_visuals.webp",
+          "aria": "Open image via popup 9",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_crowd_sky_visuals.webp",
+            "alt": "Miami Largest Dome Interior Crowd Sky Visuals",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_crowd_sky_visuals_neon.webp",
+          "aria": "Open image via popup 10",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_crowd_sky_visuals_neon.webp",
+            "alt": "Miami Largest Dome Interior Crowd Sky Visuals Neon",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_crowd.webp",
+          "aria": "Open image via popup 11",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_crowd.webp",
+            "alt": "Miami Largest Dome Interior Crowd",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_outside_inflatable_dome.webp",
+          "aria": "Open image via popup 12",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_outside_inflatable_dome.webp",
+            "alt": "Miami Largest Outside Inflatable Dome",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/worlds-largest-projection-dome-miami",
+ "path": "/projects/worlds-largest-projection-dome-miami",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/worlds-largest-projection-dome-miami"
+}

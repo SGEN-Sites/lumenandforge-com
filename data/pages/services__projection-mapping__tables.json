@@ -1,0 +1,847 @@
+{
+ "title": "Table Projection Mapping for Dinners | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Table projection mapping from Lumen and Forge turns dining tables into moving storytelling surfaces for dinner shows, receptions and restaurants."
+  ],
+  [
+   "og:title",
+   "Table Projection Mapping for Dinners | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/tables"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Table projection mapping from Lumen and Forge turns dining tables into moving storytelling surfaces for dinner shows, receptions and restaurants."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Table Projection Mapping for Dinners | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Table projection mapping from Lumen and Forge turns dining tables into moving storytelling surfaces for dinner shows, receptions and restaurants."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/tables",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tables#service\",\"name\":\"Table Projection Mapping for Dinners\",\"serviceType\":\"Table projection mapping\",\"description\":\"Table projection mapping from Lumen and Forge turns dining tables into moving storytelling surfaces for dinner shows, receptions and restaurants.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/tables\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tables#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/tables\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do we need special tables?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not always, but they help. For permanent installs we can fabricate a tabletop made for projection that also stands up to cleaning, as we did at The X Pot.\"}},{\"@type\":\"Question\",\"name\":\"Can guests interact with the table?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. A tabletop can ripple as guests touch it, and interactive pieces can respond to objects placed on the surface.\"}},{\"@type\":\"Question\",\"name\":\"What affects the cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Cost depends on venue size, surface complexity, custom content creation and the level of interactivity.\"}},{\"@type\":\"Question\",\"name\":\"Will it work with plates and glasses on the table?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, if the content is designed for it. We plan the show around the place setting so the key moments land in the open space between plates.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tables#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Table Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/tables\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-tables page_id-319",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf15h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_6.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Table Projection Mapping for Dinner Shows and Receptions",
+        "id": "lf15h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Table Projection Mapping for Dinner Shows and Receptions",
+        "id": "lf15h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf15h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf15-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf15-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf15-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf15b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "At a dinner, the table is one surface every guest keeps looking at. Projection mapping turns it into part of the show: a story that unfolds with each course, a pattern that responds to a guest's touch, or a name that appears just as the toast begins."
+         },
+         {
+          "t": "p",
+          "h": "We create tabletop shows for restaurants, event producers and private dinner hosts. If you are planning one, <a href=\"/contact-us\">tell us about your tables, your room and your guests</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban_seed_gala_woman_holding_glass.webp",
+        "alt": "A guest holding a glass at the Urban Seed Foundation's projection-mapped dinner",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf15-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How table projection mapping turns a table into a stage",
+        "id": "lf15b48"
+       },
+       {
+        "t": "g",
+        "id": "lf15b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "A table may look like a flat surface, but it is rarely empty. Plates, glasses, cutlery and guests' hands all become part of the image, so the content has to be designed around the place setting rather than a blank screen. Every element needs to work with the table's layout, from where each plate sits to how the light moves around it."
+         },
+         {
+          "t": "p",
+          "h": "The surface itself is just as important. It needs to display images consistently while standing up to spills, cleaning and daily service. At The X Pot, we addressed this with a custom tabletop designed for both projection quality and practicality, an approach that works well for permanent installations."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf15-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we build for a tabletop show",
+        "id": "lf15b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>A table built to project on.</strong> We can design and fabricate a dedicated tabletop. At The X Pot it was 14 gauge aluminum with a gray powder coat, a consistent, lightweight surface that is easily removable for cleaning."
+         },
+         {
+          "h": "<strong>Content paced to the meal.</strong> The tabletop can transform with each course, so the story moves at the speed of service instead of a fixed timer."
+         },
+         {
+          "h": "<strong>Interactive effects.</strong> A tabletop can ripple when guests touch it, or show a custom monogram that animates at a chosen moment."
+         },
+         {
+          "h": "<strong>Details that complement the setting.</strong> Plate textures can echo the theme, such as a smooth bowl for an underwater scene or a coarse ceramic mug for a forest, so the setting and the projection feel like one design."
+         },
+         {
+          "h": "<strong>Ongoing content.</strong> For restaurants, we can keep supporting the system and refresh the audiovisual content over time."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf15-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Restaurants, receptions and one-night dinners",
+        "id": "lf15b72"
+       },
+       {
+        "t": "g",
+        "id": "lf15b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Restaurants</strong> need a system that runs every night. That favors purpose-built tables, projectors placed out of the way of staff, and content that can be updated without rebuilding anything."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Wedding receptions and galas</strong> usually run for one evening. The tabletop can follow the night's running order, from a calm pattern while guests sit down to a moment timed to the first dance."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Private dinners</strong> sit in between. A single table for a small group can carry a full story, and it does not need the whole room to be dressed to match."
+         },
+         {
+          "t": "p",
+          "h": "Projection across walls, floors and whole dining rooms is a separate design, which belongs to immersive dining. Multi-player touch tables for trade shows, with four networked screens and RFID pucks, belong to our interactive work."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf15-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Table and dining projects we have delivered",
+        "id": "lf15b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/the-xpot\">The X Pot</a>: For this immersive restaurant in Las Vegas and Chicago, we designed, built, installed and produced the content. Every surface of the 5D dining room, including the table, is a projection surface, and the project used ten Optoma 660 projectors with a custom-built projection server for the VIP room. Our team continues to provide on-going tech support and regularly updated content."
+         },
+         {
+          "h": "<a href=\"/projects/immersive-dining-experience-urban-seed\">Urban Seed Foundation</a>: At the Palms Casino in Las Vegas, we created an immersive dining experience with projected walls, floors and entrances."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf15q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions hosts and restaurants ask",
+        "id": "lf15q96"
+       },
+       {
+        "t": "g",
+        "id": "lf15q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf15q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need special tables?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf15q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Not always, but they help. For permanent installs we can fabricate a tabletop made for projection that also stands up to cleaning, as we did at The X Pot.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can guests interact with the table?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf15q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. A tabletop can ripple as guests touch it, and interactive pieces can respond to objects placed on the surface.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What affects the cost?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf15q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Cost depends on venue size, surface complexity, custom content creation and the level of interactivity.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will it work with plates and glasses on the table?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf15q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes, if the content is designed for it. We plan the show around the place setting so the key moments land in the open space between plates.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf15q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf15q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf15-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf15b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your table projection project",
+        "id": "lf15b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us how many tables you have, their size, the room, the date or opening and what the evening is for. We will come back with how we would light the tables and pace the content. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to get started."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/tables",
+ "path": "/services/projection-mapping/tables",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/tables"
+}

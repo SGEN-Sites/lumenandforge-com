@@ -1,0 +1,834 @@
+{
+ "title": "Beverage Brand Projection Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Beverage brand projection mapping for bottle reveals, tastings and bar takeovers, from a single bottle on a back bar to a tower lit as your label."
+  ],
+  [
+   "og:title",
+   "Beverage Brand Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/beverage-spirits"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Beverage brand projection mapping for bottle reveals, tastings and bar takeovers, from a single bottle on a back bar to a tower lit as your label."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Beverage Brand Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Beverage brand projection mapping for bottle reveals, tastings and bar takeovers, from a single bottle on a back bar to a tower lit as your label."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/beverage-spirits",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/beverage-spirits#service\",\"name\":\"Beverage Brand Projection Mapping\",\"serviceType\":\"Beverage brand projection mapping\",\"description\":\"Beverage brand projection mapping for bottle reveals, tastings and bar takeovers, from a single bottle on a back bar to a tower lit as your label.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/beverage-spirits\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/beverage-spirits#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/beverage-spirits\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can you map onto a real bottle?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, and onto oversized replicas. Object mapping is built for three-dimensional surfaces, and for glass we plan the projection around reflections so the label reads cleanly.\"}},{\"@type\":\"Question\",\"name\":\"Can the content match our brand guidelines?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. On Air \\u0026 Après, our team crafted bespoke content that aligned with the event\\u0027s theme and brand, and your label art, colors and campaign assets are the starting point for the content.\"}},{\"@type\":\"Question\",\"name\":\"Does the venue need to be changed?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually not. Retail and venue projection can run without permanent construction, and the equipment comes out when the activation ends.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/beverage-spirits#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Beverage \\u0026 Spirits Activations\",\"item\":\"https://lumenandforge.com/services/projection-mapping/beverage-spirits\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-beverage-spirits page_id-376",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf75h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/stratosphere-donjulio-2.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Beverage Brand Projection Mapping for Spirits, Beer and Wine",
+        "id": "lf75h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Beverage Brand Projection Mapping for Spirits, Beer and Wine",
+        "id": "lf75h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf75h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf75-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf75-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf75-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf75b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A bottle is the most photographed object in any bar. It sits under the same lights as every competitor on the shelf, and it has a few seconds to earn a second look. Projection gives it a stage of its own, whether that stage is a tasting table, a club wall or the side of a tower."
+         },
+         {
+          "t": "p",
+          "h": "We create projection for spirits, beer, wine and soft drink brands, and for the agencies and hospitality groups that launch them. If you have a bottle, a venue and a date, <a href=\"/contact-us\">tell us about your activation</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_beer_can_electric_multi_color_projection.webp",
+        "alt": "Samuel Adams Air & Après beer can projected in electric colors",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf75-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What beverage brand projection mapping does for a bottle",
+        "id": "lf75b48"
+       },
+       {
+        "t": "g",
+        "id": "lf75b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Beverage brand projection mapping turns the bottle, the bar or the building into a moving version of the label, so the brand is the thing people come to see. Object projection mapping is one of our team's specialties, where we apply our innovative technology to transform three-dimensional objects into captivating visual displays. A blank object becomes a multidimensional video screen, one that curves and moves with the space around it."
+         },
+         {
+          "t": "p",
+          "h": "Glass and bar lighting are the hard part. In retail settings we design for real retail constraints: ambient light, reflective materials, narrow sightlines, and customer flow. A back bar brings all four at once, so we plan the projection around where guests stand and what the glass reflects before any content is made."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf75-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we produce for beverage activations",
+        "id": "lf75b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Bottle and label mapping.</strong> Oversized bottle props, sculptures and displays carry the label's art in motion, from the liquid pouring to the botanicals growing around it."
+         },
+         {
+          "h": "<strong>Brand worlds in custom content.</strong> Our animation team builds the visual effects a brand story needs, such as the fire, water and smoke simulations we created for Samuel Adams."
+         },
+         {
+          "h": "<strong>Tasting moments that respond.</strong> Interactive projection mapping allows one to use stimuli, such as movement, touch, or an object, to manipulate the digitally projected content, so lifting a glass or touching a table can change the scene."
+         },
+         {
+          "h": "<strong>Product stories without the pitch.</strong> Interactive touch tables, configurators, and choose-your-adventure stories teach your product story without a sales pitch, which suits a cocktail menu or a distillery story."
+         },
+         {
+          "h": "<strong>Takeaways and leads.</strong> We can trigger a print on a configurator save, a photo capture, or a quiz result, and adding email or SMS capture converts a moment of delight into a named lead."
+         },
+         {
+          "h": "<strong>Venue builds.</strong> Animated product displays, window installations, and in-store experiences need no permanent construction, so a bar or store can host the activation and return to normal after it."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf75-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Tastings, bar takeovers and launch nights",
+        "id": "lf75b72"
+       },
+       {
+        "t": "g",
+        "id": "lf75b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Tastings and dinners.</strong> A tasting table is close-up work, where the projection sits under the glass and on the surfaces around it. Tabletop shows are covered on <a href=\"/services/projection-mapping/tables\">table projection mapping</a>, and full projection-mapped dinners on <a href=\"/services/projection-mapping/immersive-dining\">immersive dining experiences</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Bar and club takeovers.</strong> Here the brand takes the room: back bar, walls and dance floor carry one look for the night. Gaming floors and casino bars have their own page on <a href=\"/services/projection-mapping/casinos\">immersive casino experiences</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Launch nights and big moments.</strong> A new release or a sponsorship week calls for something visible from across the city. Building-scale shows are on <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>, campaigns on <a href=\"/services/projection-mapping/advertising\">projection mapping advertising</a>, and short-run branded spaces on <a href=\"/services/projection-mapping/pop-up-events\">pop-up projection mapping</a>. Product mapping in depth is on <a href=\"/services/projection-mapping/object-mapping\">object projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf75-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Beverage brand work we have delivered",
+        "id": "lf75b84"
+       },
+       {
+        "t": "g",
+        "id": "lf75b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Don Julio 1942 on the Stratosphere</a>, Las Vegas, February 2024. During Super Bowl week we transformed the 1,149-foot tower into the Don Julio 1942 tequila bottle, projecting on the south and east faces. The show ran for 4 nights from 7 pm to 2 am, using 63 high-powered projectors of 30,000 lumens each housed in custom weatherproof enclosures on two scaffolding rigs, and could be seen from the outskirts of Las Vegas. We handled it turnkey, from planning and content creation to onsite operations and final execution."
+           },
+           {
+            "h": "<a href=\"/projects/samuel-adams-air-and-apres\">Air &amp; Après by Samuel Adams</a>, Sugarloaf Mountain Resort. With MELT Interactive, we turned the slopes into a spectacle of light and color, with visuals timed to riders' tricks and footage composited to align with the jump dimensions."
+           },
+           {
+            "h": "<a href=\"/projects/resorts-world-rooftop-domes\">Veuve Clicquot winter rooftop at Resorts World</a>, Las Vegas. Working alongside Moet Hennessy and Zouk Group, we installed six 13-foot geodesic domes on the Rose Rooftop as private viewing spaces for the Veuve Clicquot winter experience, with elevated views of the Strip's fireworks on New Year's Eve 2022."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf75q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions brands ask before an activation",
+        "id": "lf75q96"
+       },
+       {
+        "t": "g",
+        "id": "lf75q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf75q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can you map onto a real bottle?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf75q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes, and onto oversized replicas. Object mapping is built for three-dimensional surfaces, and for glass we plan the projection around reflections so the label reads cleanly.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the content match our brand guidelines?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf75q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. On Air &amp; Après, our team crafted bespoke content that aligned with the event's theme and brand, and your label art, colors and campaign assets are the starting point for the content.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does the venue need to be changed?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf75q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Usually not. Retail and venue projection can run without permanent construction, and the equipment comes out when the activation ends.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf75q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf75q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf75-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf75b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your beverage activation",
+        "id": "lf75b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the venue, the dates, the bottle or range you are featuring and the kind of guest you expect. We will come back with where projection belongs, from the bar to the building, and what each moment should show. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/beverage-spirits",
+ "path": "/services/projection-mapping/beverage-spirits",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/beverage-spirits"
+}

@@ -1,0 +1,835 @@
+{
+ "title": "Cultural Celebration Projection Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Cultural celebration projection mapping for faith holidays and heritage festivals: a community’s story on its buildings, streets and domes."
+  ],
+  [
+   "og:title",
+   "Cultural Celebration Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/cultural-celebrations"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Cultural celebration projection mapping for faith holidays and heritage festivals: a community’s story on its buildings, streets and domes."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Cultural Celebration Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Cultural celebration projection mapping for faith holidays and heritage festivals: a community’s story on its buildings, streets and domes."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/cultural-celebrations",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/cultural-celebrations#service\",\"name\":\"Cultural Celebration Projection Mapping\",\"serviceType\":\"Cultural celebration projection mapping\",\"description\":\"Cultural celebration projection mapping for faith holidays and heritage festivals: a community’s story on its buildings, streets and domes.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/cultural-celebrations\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/cultural-celebrations#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/cultural-celebrations\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How do you make sure the content is respectful?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The content starts with you. We build it from the imagery, symbols and stories your community provides, and you review it before the event.\"}},{\"@type\":\"Question\",\"name\":\"Can the projection share the stage with live performance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. In Times Square, the projection worked alongside dancers, musicians, artisans and food, and content can be timed around a program of speakers and performers.\"}},{\"@type\":\"Question\",\"name\":\"Will it work outdoors at night?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The Chanukah celebration at Chabad of Summerlin was a joyous, outdoor event, mapped onto the synagogue itself.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/cultural-celebrations#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Religious \\u0026 Cultural Celebrations\",\"item\":\"https://lumenandforge.com/services/projection-mapping/cultural-celebrations\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-cultural-celebrations page_id-393",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf92h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Cultural Celebration Projection Mapping for Faith and Heritage",
+        "id": "lf92h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Cultural Celebration Projection Mapping for Faith and Heritage",
+        "id": "lf92h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf92h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf92-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf92-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf92-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf92b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Every community has nights it waits for all year: a holiday that brings families back to the same building, a festival that fills a street with music and food, a heritage day when a culture shares itself with the city. Projection lets those nights tell their story in the community’s own images, on a scale everyone can share."
+         },
+         {
+          "t": "p",
+          "h": "We create projection for faith communities, cultural organizations, festival organizers and the cities and sponsors that support them. If you have a celebration on the calendar, <a href=\"/contact-us\">tell us about it</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/pop_up_mob_dancing_in_times_square_new_york.webp",
+        "alt": "Dancers in Times Square at the Dominican Republic dome event",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf92-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What cultural celebration projection mapping brings to a community",
+        "id": "lf92b48"
+       },
+       {
+        "t": "g",
+        "id": "lf92b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Cultural celebration projection mapping turns a familiar building or gathering place into a storytelling canvas for one night or one season, with content made from the community's own traditions. At Chabad of Summerlin in Las Vegas, during the annual Chanukah celebration, a standard building facade became a storytelling canvas. Using custom visuals and synchronized soundscapes, the experience brought the story of Chanukah to life in a way that captivated both kids and adults alike."
+         },
+         {
+          "t": "p",
+          "h": "The goal is shared meaning, not just spectacle. As our write-up of that night put it, the result was \"a shared cultural moment wrapped in digital art and community spirit.\" That is what we design for: a moment the whole community recognizes as its own."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf92-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we create for a celebration",
+        "id": "lf92b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Content from the community's own story.</strong> For the arts and culture institutions we work with, content can be built around the institution's own archive, imagery and history, and the same approach works for a congregation or a heritage group."
+         },
+         {
+          "h": "<strong>Custom digital art.</strong> Our designers create original artwork for each celebration rather than stock loops, so symbols, colors and stories are handled with care."
+         },
+         {
+          "h": "<strong>A story planned in every direction.</strong> Immersive storyboarding maps a narrative tailored to your immersive space instead of a traditional flat frame, so you plan what the audience sees in every direction."
+         },
+         {
+          "h": "<strong>Visuals and sound together.</strong> Soundscapes, music and narration are timed with the visuals, so the story reads for children and elders alike."
+         },
+         {
+          "h": "<strong>Interactive moments.</strong> Interactive projection mapping allows one to use stimuli, such as movement, touch, or an object, to manipulate the digitally projected content, which invites families to take part."
+         },
+         {
+          "h": "<strong>Festival venues.</strong> Inflatable domes are popular for festivals, exhibitions, and corporate events, and give a celebration its own room when no building is available."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf92-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Faith holidays, heritage festivals and cultural showcases",
+        "id": "lf92b72"
+       },
+       {
+        "t": "g",
+        "id": "lf92b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Faith holidays.</strong> Holy days are when a community gathers outdoors and the building becomes the backdrop. Projection can carry the holiday's story across the facade while families gather below. Weekly use inside houses of worship is covered on <a href=\"/services/projection-mapping/churches\">church projection mapping</a>, and Christmas shows on <a href=\"/services/projection-mapping/christmas\">christmas projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Heritage festivals.</strong> A festival often has no single building, so the projection travels with the program: a stage backdrop, a dome, a plaza wall. City-wide light trails have their own page on <a href=\"/services/projection-mapping/light-festivals\">light festival projection mapping</a>, and city anniversaries and commemorations on <a href=\"/services/projection-mapping/civic-government-events\">civic event projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Cultural showcases.</strong> When a culture introduces itself to a new audience, projection can sit beside food, craft and performance as one part of a larger experience. Destination campaigns are covered on <a href=\"/services/projection-mapping/tourism\">tourism projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "Family coming-of-age celebrations have their own pages on <a href=\"/services/projection-mapping/bar-bat-mitzvahs\">bar mitzvah projection mapping</a> and <a href=\"/services/projection-mapping/quinceaneras-sweet-16\">quinceanera projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf92-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Celebrations we have helped tell",
+        "id": "lf92b84"
+       },
+       {
+        "t": "g",
+        "id": "lf92b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/chabad-of-summerlin-chanukah\">Chanukah at Chabad of Summerlin</a>, Las Vegas. We projection mapped visuals across the synagogue for Chanukah, and custom made digital art added a fantastical element to the joyous, outdoor event. We used MadMapper to program the shape of the building, so the visuals followed every curve and corner of the edifice."
+           },
+           {
+            "h": "<a href=\"/projects/360-degree-journey-dominican-republic-times-square\">The Dominican Republic in Times Square</a>, New York. The dome's canvas cover was painted by iconic Dominican Republic artists in a special event that celebrated the country's creative spirit. Inside, the projection sat alongside cigar rolling demonstrations by skilled artisans, traditional Dominican cuisine from local artisanal vendors and performances by dancers and musicians, and the Minister of Tourism and the President of the Dominican Republic both visited the dome."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf92q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions communities ask",
+        "id": "lf92q96"
+       },
+       {
+        "t": "g",
+        "id": "lf92q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf92q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How do you make sure the content is respectful?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf92q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "The content starts with you. We build it from the imagery, symbols and stories your community provides, and you review it before the event.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the projection share the stage with live performance?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf92q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. In Times Square, the projection worked alongside dancers, musicians, artisans and food, and content can be timed around a program of speakers and performers.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will it work outdoors at night?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf92q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. The Chanukah celebration at Chabad of Summerlin was a joyous, outdoor event, mapped onto the synagogue itself.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf92q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf92q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf92-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf92b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your celebration",
+        "id": "lf92b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the date, the place, the expected crowd and the story you want to tell, along with any images or symbols that matter to your community. We will come back with where projection fits and what the night could look like. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/cultural-celebrations",
+ "path": "/services/projection-mapping/cultural-celebrations",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/cultural-celebrations"
+}

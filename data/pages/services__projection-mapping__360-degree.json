@@ -1,0 +1,839 @@
+{
+ "title": "360 Projection Mapping for Events | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "360 projection mapping that wraps every wall of a room in one continuous image, with blended seams, 360 content and projectors kept out of the crowd."
+  ],
+  [
+   "og:title",
+   "360 Projection Mapping for Events | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/360-degree"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "360 projection mapping that wraps every wall of a room in one continuous image, with blended seams, 360 content and projectors kept out of the crowd."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "360 Projection Mapping for Events | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "360 projection mapping that wraps every wall of a room in one continuous image, with blended seams, 360 content and projectors kept out of the crowd."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/360-degree",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/360-degree#service\",\"name\":\"360 Projection Mapping for Events\",\"serviceType\":\"360 projection mapping\",\"description\":\"360 projection mapping that wraps every wall of a room in one continuous image, with blended seams, 360 content and projectors kept out of the crowd.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/360-degree\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/360-degree#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/360-degree\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How is 360 projection different from VR?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"VR suits one person at a time. A 360 projected room holds the whole audience in the same world, with no headsets.\"}},{\"@type\":\"Question\",\"name\":\"Can we use video we already have?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often, yes. Existing footage can be edited to fit the room, the way we cut clips to the aspect ratio of the 360 space for the League of Legends afterparty. Content made for 360 viewing from the start will always use the room better.\"}},{\"@type\":\"Question\",\"name\":\"What decides how many projectors we need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The size of the room, the number of walls and how close guests stand. Those set the resolution, and the resolution sets the projector count.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/360-degree#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"360° Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/360-degree\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-360-degree page_id-324",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf20h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/atlanta-dome-instagram-3-denoiseai-severe-noise.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "360 Projection Mapping That Wraps Every Wall of the Room",
+        "id": "lf20h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "360 Projection Mapping That Wraps Every Wall of the Room",
+        "id": "lf20h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf20h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf20-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf20-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf20-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf20b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A screen gives your audience something to look at. A 360 space gives them somewhere to be. Turn around and the image is still there, behind you, beside you and overhead."
+         },
+         {
+          "t": "p",
+          "h": "We build full-surround projection for brands, venues, exhibits and private events, in ballrooms, convention halls, clubs and purpose-built spaces. If you want a room your guests step into rather than face, <a href=\"/contact-us\">tell us about the space</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_9.webp",
+        "alt": "Guests at high tables in a blue projection-mapped room at the Toyota National Dealer Meeting",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf20-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How 360 projection mapping surrounds an audience",
+        "id": "lf20b48"
+       },
+       {
+        "t": "g",
+        "id": "lf20b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "360 projection mapping wraps one continuous picture around the people in the room. In a room setup, that means projecting on all walls, floors and ceilings of a room to surround viewers. The other main setup is spherical projection, using a curved projection screen and projecting 360 degree content inside a dome."
+         },
+         {
+          "t": "p",
+          "h": "The defining challenge is the seams. Every wall needs its own projectors, and the image has to cross each corner without a visible line. Projectors along each surface blend where wall meets wall, so content flows around the room. Projection mapping software then calibrates and blends the visuals into a cohesive wrap-around picture, so guests read the space as one world instead of four screens."
+         },
+         {
+          "t": "p",
+          "h": "Unlike a VR headset, 360 projection lets an entire audience share the experience at the same time. Nobody has to wait for a turn or wear anything."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf20-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we deliver on a 360 build",
+        "id": "lf20b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Projector layout and lenses.</strong> A ring of projectors can cover 360° walls or even an entire dome ceiling. On wraparound rooms, specialty optics reduce shadow risk and keep hardware out of the audience footprint."
+         },
+         {
+          "h": "<strong>Resolution planning.</strong> Resolution depends on the size of your space, the number of projectors required and the pixels per square inch at the viewing distance. We plan it early, because when an image wraps around you, small details become large focal points."
+         },
+         {
+          "h": "<strong>Blending and calibration.</strong> We align the overlaps and match color wall to wall, so the edges disappear. Our guide to <a href=\"/blending-multiple-projectors-creating-seamless-large-scale-visuals\">blending multiple projectors</a> explains the method."
+         },
+         {
+          "h": "<strong>360 content.</strong> Footage is captured and rendered in 360 degrees. Live-action shoots run on a multi-camera array, the preferred choice for its superior image quality. Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team builds the animated worlds."
+         },
+         {
+          "h": "<strong>Show playback and live mixing.</strong> Content can run as a timed show or be mixed live by VJs to the music and the mood of the night."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf20-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Choosing the space and the content",
+        "id": "lf20b72"
+       },
+       {
+        "t": "g",
+        "id": "lf20b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Rooms and halls.</strong> Ballrooms, convention halls and event rooms become 360 spaces when every wall carries part of the picture. 4K projection is especially powerful in wraparound or floor-to-ceiling installations, where guests stand close enough to see the detail."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Close viewing.</strong> Professional immersive rooms typically use WUXGA or 4K laser projectors in the 10,000 to 20,000 lumen class with interchangeable lenses, well suited to 360 rooms, small domes and bright brand environments where guests walk close to the image."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Content made for the round.</strong> Most content can be adapted, but content should ideally be created with 360-degree viewing in mind. A flat video stretched around a room has no front and no back; a 360 piece is composed so every wall has something to show."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Related pages.</strong> Domes have their own page on <a href=\"/services/dome-projection\">dome projection</a>, and permanent or pop-up attractions are covered by <a href=\"/services/projection-mapping/immersive-rooms\">immersive projection rooms</a>. Single-wall pieces sit under <a href=\"/services/projection-mapping/projection-murals\">projection murals</a>, the surfaces above and below under <a href=\"/services/projection-mapping/ceilings\">ceiling projection mapping</a> and <a href=\"/services/projection-mapping/floors\">floor projection mapping</a>, and city-sized shows under <a href=\"/services/projection-mapping/large-scale\">large scale projection mapping</a>. For ticketed formats, see <a href=\"/services/projection-mapping/immersive-art-exhibitions\">immersive art exhibitions</a>, <a href=\"/services/projection-mapping/immersive-event-venues\">immersive event venues</a>, <a href=\"/services/projection-mapping/4d-5d-theaters\">4D and 5D theaters</a> and <a href=\"/services/projection-mapping/immersive-dining\">immersive dining</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf20-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "360 spaces we have built",
+        "id": "lf20b84"
+       },
+       {
+        "t": "g",
+        "id": "lf20b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/toyota-convention-projection-mapping\">Toyota National Dealer Meeting</a>, Mandalay Bay.</strong> For this large-scale 360° trade show projection, six Panasonic PT-RQ22KU 4K projectors lit the curved front wall while twelve Barco UDX-4K32 projectors powered the surrounding walls. Precise edge-blending and color calibration across all surfaces kept the image uniform from every angle."
+           },
+           {
+            "h": "<strong><a href=\"/projects/360-projection-space-league-of-legends\">League of Legends All Stars afterparty</a>, Las Vegas.</strong> At Mansion 54, we set up a panoramic 360 projection display that encased the main hall for MasterCard's afterparty. We used 8 6K lumen 4K projectors, cut the content into VJ-friendly clips that fit the aspect ratio of the 360 space, and our VJs live-mixed it through the night."
+           },
+           {
+            "h": "<strong><a href=\"/projects/immersive-exhibit-nat-geo\">National Geographic, Beneath the Blue</a>.</strong> Content production combined 8K spherical live action content with CG rendered animals. The walls were double shot with two projectors on each, angled to greatly reduce shadowing."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf20q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "360 projection FAQ",
+        "id": "lf20q96"
+       },
+       {
+        "t": "g",
+        "id": "lf20q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf20q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How is 360 projection different from VR?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf20q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "VR suits one person at a time. A 360 projected room holds the whole audience in the same world, with no headsets.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we use video we already have?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf20q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Often, yes. Existing footage can be edited to fit the room, the way we cut clips to the aspect ratio of the 360 space for the League of Legends afterparty. Content made for 360 viewing from the start will always use the room better.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What decides how many projectors we need?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf20q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "The size of the room, the number of walls and how close guests stand. Those set the resolution, and the resolution sets the projector count.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf20q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf20q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf20-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf20b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your 360 space",
+        "id": "lf20b124"
+       },
+       {
+        "t": "p",
+        "h": "Share the room dimensions, a floor plan, your dates and how many guests will be inside at once. We will come back with a projector layout and a content plan for the full surround. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">start a conversation with our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/360-degree",
+ "path": "/services/projection-mapping/360-degree",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/360-degree"
+}

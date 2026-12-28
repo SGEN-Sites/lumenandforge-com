@@ -1,0 +1,825 @@
+{
+ "title": "Nonprofit Event Projection Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Nonprofit event projection mapping from Lumen and Forge puts your mission on the walls at fundraisers and galas, so donors see the cause, not a slideshow."
+  ],
+  [
+   "og:title",
+   "Nonprofit Event Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/nonprofit-events"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Nonprofit event projection mapping from Lumen and Forge puts your mission on the walls at fundraisers and galas, so donors see the cause, not a slideshow."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Nonprofit Event Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Nonprofit event projection mapping from Lumen and Forge puts your mission on the walls at fundraisers and galas, so donors see the cause, not a slideshow."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/nonprofit-events",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/nonprofit-events#service\",\"name\":\"Nonprofit Event Projection Mapping\",\"serviceType\":\"Nonprofit event projection mapping\",\"description\":\"Nonprofit event projection mapping from Lumen and Forge puts your mission on the walls at fundraisers and galas, so donors see the cause, not a slideshow.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/nonprofit-events\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/nonprofit-events#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/nonprofit-events\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead should we book?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A typical gala production requires 4 to 8 weeks for content creation, and on-site installation takes 1 to 3 days, with a full rehearsal the day before the event. We recommend booking at least 3 months out, especially during peak gala season in Las Vegas, from October through May.\"}},{\"@type\":\"Question\",\"name\":\"What does it cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A single-wall projection for a 300-person gala might start around $15,000 to $25,000, including hardware, installation, content creation and on-site support. Larger rooms and outdoor work are quoted once we know the venue and the program.\"}},{\"@type\":\"Question\",\"name\":\"Can we use our own videos and photos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Bring the footage, photography and stories you already have, and we build the show around them.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/nonprofit-events#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Charity \\u0026 Nonprofit Events\",\"item\":\"https://lumenandforge.com/services/projection-mapping/nonprofit-events\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-nonprofit-events page_id-392",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf91h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban-seed-gala-hero-1920x960-min.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Nonprofit Event Projection Mapping for Fundraisers and Galas",
+        "id": "lf91h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Nonprofit Event Projection Mapping for Fundraisers and Galas",
+        "id": "lf91h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf91h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf91-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf91-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf91-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91b26",
+      "k": [
+       {
+        "t": "p",
+        "h": "A fundraiser asks a room full of people to care about something they can’t see from their table. The families served, the programs funded, and the difference a gift makes usually live in a short video on a screen beside the stage. Projection lets the whole room tell that story, so the mission becomes the setting of the night rather than a single segment of it.We design projection for nonprofits, foundations and the event teams who produce their galas, dinners and awareness nights. If you have a cause and an event date, <a href=\"/contact-us\">tell us about your event</a>."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_three_girls.webp",
+        "alt": "Costumed guests at Picnic in the Alley, a charity event in the Las Vegas Arts District",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf91-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How nonprofit event projection mapping tells the story",
+        "id": "lf91b48"
+       },
+       {
+        "t": "g",
+        "id": "lf91b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Nonprofit event projection mapping turns the venue into part of the appeal. For galas, where the goal is often to build emotional resonance for a cause or celebrate a milestone, immersion drives engagement. At a charity gala, guests don't just hear about the mission; they are enveloped by it."
+         },
+         {
+          "t": "p",
+          "h": "What shapes the work is how often a fundraiser changes tone. In a single evening, a gala moves through formal announcements, emotional speeches, and high-energy performances, and it has to hold the room’s attention through all of them. The projection follows that running order, shifting from a welcome to an impact story to a sponsor thank-you without any physical change to the room."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf91-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we create for a cause",
+        "id": "lf91b60"
+       },
+       {
+        "t": "g",
+        "id": "lf91b62",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong>The mission story.</strong> Content can be a curated video package that uses the full field of view to tell a story, built from the photos, footage and words your team already has. You can also supply existing assets like logos or video clips, which we integrate into the show."
+           },
+           {
+            "h": "<strong>Impact in numbers.</strong> We build dynamic data visualizations for a fundraising gala, so the reach of a program reads across a wall rather than off a slide."
+           },
+           {
+            "h": "<strong>Honorees and tributes.</strong> Content can include visual narratives for honorees, and when a video tribute fills the room, the emotional impact is multiplied."
+           },
+           {
+            "h": "<strong>Sponsor recognition.</strong> You can map a sponsor's logo onto a 40-foot wall, then move into the next segment in real time, with no physical changes."
+           },
+           {
+            "h": "<strong>A room guests can explore.</strong> A pre-show cocktail hour can feature a mapped wall that responds to touch or movement, allowing guests to explore the event's theme or sponsor content."
+           },
+           {
+            "h": "<strong>Changes up to the night.</strong> Because the content is digital, you can revise it up to the day of the event, so a late honoree or a new sponsor still makes the show."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "For room decor and ceiling wraps, see <a href=\"/services/projection-mapping/ballrooms\">ballroom projection mapping</a>. For public civic events, see <a href=\"/services/projection-mapping/civic-government-events\">civic event projection mapping</a>, and for remembrance events, see <a href=\"/services/projection-mapping/memorials-tributes\">memorial projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf91-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Galas, fundraising dinners and awareness nights",
+        "id": "lf91b72"
+       },
+       {
+        "t": "g",
+        "id": "lf91b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Fundraising galas</strong> run on a script: arrival, dinner, the appeal, honorees, the close. Every gala we produce starts with a creative brief that defines the event's narrative and technical requirements, so each segment has its own look."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Fundraising dinners and smaller events</strong> can turn a whole space into the cause's world, from the entrance to the tables."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Outdoor and awareness events</strong> take the story to the street or a courtyard. Outdoor facades perform best after dark when ambient light is low, and the property owner's consent comes first: always seek and obtain consent from property owners before proceeding with any projection mapping activity."
+         },
+         {
+          "t": "p",
+          "h": "For organizers, the payoff is a higher perceived production value and a stronger emotional connection to the brand or cause being celebrated."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf91-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Nonprofit events we have supported",
+        "id": "lf91b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/picnic-in-the-alley-outdoor-projection-space\">Picnic in the Alley for Dress for Success</a>: We projection mapped a slew of surfaces to support the Dress for Success fundraiser, which raised funds for a non-profit providing support, career development and professional attire to local women of the Las Vegas valley. We installed 13 projectors powered by four media servers to cover thousands of square feet of walls and foliage."
+         },
+         {
+          "h": "<a href=\"/projects/immersive-dining-experience-urban-seed\">Urban Seed Foundation immersive dinner</a>: For the Urban Seed Foundation, we created an immersive dining experience with 360 projected walls, floors and entrances, and even custom mapped topiaries."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf91q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions nonprofit teams ask",
+        "id": "lf91q96"
+       },
+       {
+        "t": "g",
+        "id": "lf91q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf91q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead should we book?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf91q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "A typical gala production requires 4 to 8 weeks for content creation, and on-site installation takes 1 to 3 days, with a full rehearsal the day before the event. We recommend booking at least 3 months out, especially during peak gala season in Las Vegas, from October through May.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What does it cost?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf91q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A single-wall projection for a 300-person gala might start around $15,000 to $25,000, including hardware, installation, content creation and on-site support. Larger rooms and outdoor work are quoted once we know the venue and the program.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we use our own videos and photos?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf91q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Bring the footage, photography and stories you already have, and we build the show around them.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf91q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf91q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf91-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf91b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your event with us",
+        "id": "lf91b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the event date, the venue, your guest count and the story you want donors to leave with. We will come back with how the projection would follow your program and a timeline to the night. Browse our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start planning."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/nonprofit-events",
+ "path": "/services/projection-mapping/nonprofit-events",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/nonprofit-events"
+}

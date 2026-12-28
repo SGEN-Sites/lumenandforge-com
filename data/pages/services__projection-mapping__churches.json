@@ -1,0 +1,858 @@
+{
+ "title": "Church Projection Mapping for Sanctuaries | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Church projection mapping for sanctuaries, holiday services and youth rooms, with quiet, bright projection planned around worship and your building."
+  ],
+  [
+   "og:title",
+   "Church Projection Mapping for Sanctuaries | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/churches"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Church projection mapping for sanctuaries, holiday services and youth rooms, with quiet, bright projection planned around worship and your building."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Church Projection Mapping for Sanctuaries | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Church projection mapping for sanctuaries, holiday services and youth rooms, with quiet, bright projection planned around worship and your building."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/churches",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/churches#service\",\"name\":\"Church Projection Mapping for Sanctuaries\",\"serviceType\":\"Church projection mapping\",\"description\":\"Church projection mapping for sanctuaries, holiday services and youth rooms, with quiet, bright projection planned around worship and your building.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/churches\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/churches#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/churches\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can projection work in a sanctuary with the lights on?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with the right output and surface. Large rooms or spaces with moderate ambient light often need more lumens per projector, and we check your lighting and wall color before we choose equipment.\"}},{\"@type\":\"Question\",\"name\":\"Will the projectors be noisy during prayer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We choose and place equipment for quiet rooms. For LED walls in houses of worship we review fan noise specifications during procurement, and we place projectors with the same care.\"}},{\"@type\":\"Question\",\"name\":\"Can volunteers run it each week?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"That is the goal for a permanent system. If your show runs daily or operates for extended periods, laser projection dramatically reduces operational headaches.\"}},{\"@type\":\"Question\",\"name\":\"Do you only work with churches?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The same approach serves synagogues, mosques, temples and other houses of worship, and our Chanukah work at Chabad of Summerlin is an example.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/churches#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Immersive Worship Spaces\",\"item\":\"https://lumenandforge.com/services/projection-mapping/churches\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-churches page_id-367",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf66h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Church Projection Mapping for Sanctuaries, Holy Days and Youth Spaces",
+        "id": "lf66h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Church Projection Mapping for Sanctuaries, Holy Days and Youth Spaces",
+        "id": "lf66h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf66h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf66-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf66-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf66-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf66b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A sanctuary already has a story, a shape and a rhythm. Good projection works with all three: it follows the arches and walls that are there, it changes with the service, and it steps back when the room needs quiet."
+         },
+         {
+          "t": "p",
+          "h": "We design projections for churches and other houses of worship, from a single wall behind the altar to a full holiday program on the building outside. If you are planning something for your congregation, <a href=\"/contact-us\">tell us about the space and the occasion</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_kids_rabbi.webp",
+        "alt": "Children and a rabbi at the Chabad of Summerlin Chanukah projection celebration",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf66-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What church projection mapping can do in your building",
+        "id": "lf66b48"
+       },
+       {
+        "t": "g",
+        "id": "lf66b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Church projection mapping fits light and imagery to the architecture of your building, so the visuals sit on the stone, plaster or wood rather than on a screen in front of it. A screen isn't always necessary as you can project directly onto any surface."
+         },
+         {
+          "t": "p",
+          "h": "That makes it a flexible tool for a congregation. The same walls can carry a seasonal scene for Advent, a backdrop for a youth night, a welcome for a visiting choir or simply light and color for a quiet evening service, and none of it changes the building."
+         },
+         {
+          "t": "p",
+          "h": "Leadership decides what is shown and when. We design the content with your team, so the imagery fits your tradition and your calendar."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf66-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a house of worship",
+        "id": "lf66b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Content shaped to your space.</strong> Our team designs custom imagery and digital art that follows the curves and corners of your walls, arches and ceiling."
+         },
+         {
+          "h": "<strong>Quiet equipment.</strong> For LED walls in noise-sensitive environments such as museums, houses of worship, or corporate spaces, we review fan noise specifications during procurement. We plan projector placement and models with the same care, because in small rooms fan noise can break the immersion illusion."
+         },
+         {
+          "h": "<strong>Enough light for a lit room.</strong> Large rooms or spaces with moderate ambient light often need 10,000 to 20,000 lumens per projector, so we size the system to the room you actually have rather than a darkened theater."
+         },
+         {
+          "h": "<strong>Instant on and off.</strong> Laser systems provide instant on/off functionality, eliminating warm-up and cool-down times associated with lamp-based units, which suits a service that moves quickly between moments."
+         },
+         {
+          "h": "<strong>Long-term alignment.</strong> Auto-calibration technology corrects for drift from vibration, thermal changes or structural movement, keeping a permanent install aligned without constant manual recalibration."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf66-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Sanctuaries, holiday services and youth spaces",
+        "id": "lf66b72"
+       },
+       {
+        "t": "g",
+        "id": "lf66b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Sanctuaries and chapels.</strong> Inside, projection can follow the lines of a chancel wall, a dome or a row of arches. In a wedding chapel, visuals can change throughout the night, matching the tone of the service, the speeches and the music, and the same idea carries into a worship gathering. Ceilings have their own page on <a href=\"/services/projection-mapping/ceilings\">ceiling projection mapping</a>, and fixed systems on <a href=\"/services/projection-mapping/permanent-installations\">permanent projection installations</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Holiday services and outdoor celebrations.</strong> Holy days are when most people see your building. A mapped facade can welcome a community for Christmas, Easter, Chanukah or a festival service. Full exteriors are covered on <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a> and <a href=\"/services/projection-mapping/historic-buildings\">historic building projection</a>, seasonal shows on <a href=\"/services/projection-mapping/christmas\">Christmas projection shows</a>, and festivals across traditions on <a href=\"/services/projection-mapping/cultural-celebrations\">religious and cultural celebrations</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Youth rooms and family spaces.</strong> Young people respond to rooms they can move in. We use skeletal tracking, depth cameras like Azure Kinect, laser pucks, and infrared so guests can control projections with their bodies, growing trees, triggering supernovas, or painting walls just by moving. Play-first rooms are covered on <a href=\"/services/projection-mapping/interactive-play\">interactive play and family entertainment</a>."
+         },
+         {
+          "t": "p",
+          "h": "Worship services with a full stage production are covered on <a href=\"/services/projection-mapping/theater-stage\">theater and stage projection</a>, and services of remembrance on <a href=\"/services/projection-mapping/memorials-tributes\">memorials and tributes</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf66-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Worship-space project we have delivered",
+        "id": "lf66b84"
+       },
+       {
+        "t": "g",
+        "id": "lf66b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"/projects/chabad-of-summerlin-chanukah\">Chabad of Summerlin</a>, Las Vegas. For Chanukah, we projection mapped visuals across the synagogue for a joyous, outdoor community event. Our technicians set up two 4K projectors at opposite sides of the building and edge-blended them to reduce shadow, then used MadMapper to program the shape of the building, so that our visuals perfectly followed every curve and corner."
+         },
+         {
+          "t": "p",
+          "h": "This is the house-of-worship project on our site today. The same process, from programming the shape of the building to blending the projectors, carries into a church sanctuary or exterior."
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf66q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Church projection FAQ",
+        "id": "lf66q96"
+       },
+       {
+        "t": "g",
+        "id": "lf66q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf66q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can projection work in a sanctuary with the lights on?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf66q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes, with the right output and surface. Large rooms or spaces with moderate ambient light often need more lumens per projector, and we check your lighting and wall color before we choose equipment.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will the projectors be noisy during prayer?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf66q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "We choose and place equipment for quiet rooms. For LED walls in houses of worship we review fan noise specifications during procurement, and we place projectors with the same care.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can volunteers run it each week?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf66q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "That is the goal for a permanent system. If your show runs daily or operates for extended periods, laser projection dramatically reduces operational headaches.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do you only work with churches?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf66q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. The same approach serves synagogues, mosques, temples and other houses of worship, and our Chanukah work at Chabad of Summerlin is an example.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf66q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf66q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf66-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf66b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your church projection",
+        "id": "lf66b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us photos or plans of the building, the services or seasons you have in mind and who will run it week to week. We will come back with a concept, a projector plan and a schedule. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">talk to our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/churches",
+ "path": "/services/projection-mapping/churches",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/churches"
+}

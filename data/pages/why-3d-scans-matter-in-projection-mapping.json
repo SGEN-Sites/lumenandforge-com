@@ -1,0 +1,1199 @@
+{
+ "title": "Why 3D Scans Matter In Projection Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "We explain what 3D scanning is, why it improves both quality and speed, and how it fits into a modern projection mapping workflow."
+  ],
+  [
+   "og:title",
+   "Why 3D Scans Matter In Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "article"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/why-3d-scans-matter-in-projection-mapping"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "We explain what 3D scanning is, why it improves both quality and speed, and how it fits into a modern projection mapping workflow."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/3d_scans_in_projection_mapping.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/3d_scans_in_projection_mapping.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Why 3D Scans Matter In Projection Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "We explain what 3D scanning is, why it improves both quality and speed, and how it fits into a modern projection mapping workflow."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/3d_scans_in_projection_mapping.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/why-3d-scans-matter-in-projection-mapping",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"Why 3D Scans Matter In Projection Mapping\",\"url\":\"https://lumenandforge.com/why-3d-scans-matter-in-projection-mapping\",\"mainEntityOfPage\":\"https://lumenandforge.com/why-3d-scans-matter-in-projection-mapping\",\"datePublished\":\"2026-01-28\",\"dateModified\":\"2026-09-29T04:22:20-07:00\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/3d_scans_in_projection_mapping.webp\",\"description\":\"We explain what 3D scanning is, why it improves both quality and speed, and how it fits into a modern projection mapping workflow.\",\"author\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://lumenandforge.com/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Why 3D Scans Matter In Projection Mapping\",\"item\":\"https://lumenandforge.com/why-3d-scans-matter-in-projection-mapping\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "sgposts-blog_single post_id-45",
+ "main": {
+  "t": "sec",
+  "id": "comp_cwj1vx0v99",
+  "c": "lf-blog-single sgposts-blog_single sg-section sg-section-post-single",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_cyvh1h87wq",
+    "c": "-lg-8 sg-post-body",
+    "k": [
+     {
+      "t": "p",
+      "h": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a> / Why 3D Scans Matter In Projection Mapping",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "h",
+      "l": 1,
+      "h": "Why 3D Scans Matter In Projection Mapping",
+      "c": "sg-post-title"
+     },
+     {
+      "t": "p",
+      "h": "January 28, 2026",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/05/3d_scans_in_projection_mapping.webp",
+      "alt": "3d Scans In Projection Mapping",
+      "w": 1999,
+      "h": 1691,
+      "x": 1,
+      "c": "sg-post-hero lf-hero-collapsed"
+     },
+     {
+      "t": "g",
+      "id": "comp_mq0p7mzte6itz",
+      "c": "sg-post-content",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Why 3D Scans Matter In Projection Mapping"
+       },
+       {
+        "t": "p",
+        "h": "Great <a href=\"/services/projection-mapping\">projection mapping</a> looks effortless. Content hugs every contour, lines match masonry joints, and motion flows across complex shapes without drifting. That level of precision does not happen by eye. It starts with a reliable digital twin of the space. A 3D scan gives you that ground truth."
+       },
+       {
+        "t": "p",
+        "h": "Below, we explain what 3D scanning is, why it improves both quality and speed, and how it fits into a modern projection mapping workflow. The goal is to make the topic clear for non-technical readers and useful for technical teams planning their next installation."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/3d-scans-in-projection-mapping.webp",
+        "alt": "3D scan data displayed for projection mapping setup",
+        "w": 1999,
+        "h": 1691
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What a 3D scan actually is"
+       },
+       {
+        "t": "p",
+        "h": "A 3D scan is a measured capture of a real surface. The scanner records millions of points in space, each with an exact position and often a color. Those points form a point cloud that can be turned into a polygon mesh. Common capture methods include tripod laser scanning, mobile or handheld LiDAR, photogrammetry from calibrated photos, and drone-based scanning for facades and rooftops."
+       },
+       {
+        "t": "p",
+        "h": "The output is a scaled digital model. File types you will see include E57 or PLY for point clouds, and OBJ or FBX for meshed geometry. Once you have that model, you can measure distances, see true curves and relief, and align graphics to the real object before a projector ever turns on."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Why scanning changes the outcome"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "It removes guesswork from geometry"
+       },
+       {
+        "t": "p",
+        "h": "Projection mapping fails when the virtual canvas does not match the physical surface. A scan shows the true shape, not a sketch or an assumption. You see every cornice, pilaster, weld seam, and curve. That means masks fit, edges meet, and illusions land where the eye expects them to."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "It speeds up creative production"
+       },
+       {
+        "t": "p",
+        "h": "Designers can texture the scanned mesh, unwrap UVs, and preview animation on the real geometry in the content tools they already use. Artists avoid rework because they are painting on the correct shape from day one. You save on-site corrections and late night re-renders."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "It improves technical planning"
+       },
+       {
+        "t": "p",
+        "h": "With a scaled model, you can test projector positions, throws, and lenses in software, confirm coverage, and predict pixel density on every part of the surface. You can estimate brightness by area and plan overlaps for blends. That reduces surprises and prevents last-minute compromises."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "It makes calibration easier"
+       },
+       {
+        "t": "p",
+        "h": "Auto-alignment systems and media servers solve faster and more accurately when their internal model matches reality. Even if you finish with manual tweaks, starting from a clean 3D reference shortens the last mile."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana-projection-mapping-02-2022-1-1-1-3.webp",
+        "alt": "Tropicana projection mapping installation with visuals mapped across a large facade",
+        "w": 1080,
+        "h": 720
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Where 3D scans deliver the most value"
+       },
+       {
+        "t": "p",
+        "h": "For perfectly flat rectangles, a full scan may be unnecessary. Simple field measurements and a quick survey can be enough. As soon as the surface becomes irregular or the coverage is panoramic, scanning pays for itself."
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Historic or sculptural facades</strong>. Stone relief, columns, and deep reveals need precise masks and content that follows the architecture."
+         },
+         {
+          "h": "<strong>Sculptures and sets</strong>. Freeform shapes are hard to measure with a tape measure. A scan captures the form in minutes and gives artists something solid to work on."
+         },
+         {
+          "h": "<strong>Domes and curved rooms</strong>. Cylinders, spheres, and compound curves benefit from accurate meshes for warping and blend studies."
+         },
+         {
+          "h": "<strong>Tight timelines and high-stakes shows</strong>. When load-in windows are short or the venue cannot accommodate long after-hours alignment, scanning pulls hours of trial and error into preproduction."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How a scan fits into the mapping workflow"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Site capture</strong>. We choose the right method for the space. Tripod laser scanners for millimeter level accuracy, handheld LiDAR for fast interiors, and photogrammetry or drone passes for tall facades and roofs. We place registration markers when needed and plan the path so we see every surface from multiple angles."
+         },
+         {
+          "h": "<strong>Registration and cleanup</strong>. Multiple passes are aligned into one coordinate system. We trim stray points, remove people or vehicles captured in motion, and decimate very dense data to a size that is efficient but still accurate."
+         },
+         {
+          "h": "<strong>Meshing and UVs</strong>. The point cloud becomes a watertight mesh where possible. We generate UVs so that content can be painted directly onto the geometry. For some jobs, we preserve the point cloud and drive mapping from that if meshing would introduce rounding errors."
+         },
+         {
+          "h": "<strong>Previsualization</strong>. The scaled model moves into our previz and mapping tools. We test projector locations, lens options, and blends, then export masks and warps to the media server or projector."
+         },
+         {
+          "h": "<strong>Content production</strong>. Artists build animation and interactive elements on the same mesh, so final frames already match the real surface."
+         },
+         {
+          "h": "<strong>Onsite alignment</strong>. With measurements and masks in hand, we position the hardware, run auto-alignment where appropriate, and finish with manual mesh tweaks. Because the virtual and physical canvases already agree, the onsite phase is shorter and cleaner."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Planning and design advantages"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Lens and throw selection</strong>. The scan gives exact throw distances and image sizes for each potential rigging point. That helps you pick the correct lens family, avoid extreme zoom losses, and keep beams out of sightlines."
+         },
+         {
+          "h": "<strong>Sightlines and occlusions</strong>. You can see where truss, speakers, or architecture will block light and adjust placements early."
+         },
+         {
+          "h": "<strong>Pixel density planning</strong>. Knowing the surface area and viewing distance, you can decide where 4K is necessary and where WUXGA is sufficient, and when to deploy different projectors to balance clarity, brightness, and budget across the space."
+         },
+         {
+          "h": "<strong>Blend strategy</strong>. Overlap zones can be placed where they are least visible and where content will hide them."
+         },
+         {
+          "h": "<strong>Safety and logistics</strong>. Accurate heights and clearances inform lift access, rigging loads, and cable runs before you arrive on-site."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Creative advantages"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Perfect edges</strong>. Content can trace architectural lines and seams with confidence."
+         },
+         {
+          "h": "<strong>Trompe-l'oeil and depth tricks</strong>. With true geometry, you can create illusions that appear to reshape the surface."
+         },
+         {
+          "h": "<strong>Consistent parallax</strong>. Camera moves and perspective effects read correctly from intended viewing zones."
+         },
+         {
+          "h": "<strong>Asset reuse</strong>. Once captured, the model becomes a reusable asset for seasonal shows or touring versions."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Accuracy, formats, and scale"
+       },
+       {
+        "t": "p",
+        "h": "Accuracy depends on the tool and the workflow. Tripod laser scanners can capture at the millimeter scale under the right conditions. Handheld LiDAR and photogrammetry commonly deliver centimeter-level accuracy when properly registered. For projection mapping, both levels are useful. Large facades typically do not require sub-millimeter meshes everywhere, but key features like cornice lines and sculpture faces benefit from higher density."
+       },
+       {
+        "t": "p",
+        "h": "We typically deliver a clean, scaled mesh in OBJ or FBX, plus the original E57 or PLY point cloud for archive. We include notes on coordinate origin, units, and orientation so every team works in the same space. If your content pipeline uses UDIMs or specific texture layouts, we can UV the model to match."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/photogrammetry-1.webp",
+        "alt": "Photogrammetry process creating a 3D model from multiple photos for accurate projection mapping",
+        "w": 1080,
+        "h": 608
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Common pitfalls and how to avoid them"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Reflective or transparent materials</strong>. Mirrors, glass, and polished metals confuse many scanners. We plan additional angles, use cross-polarized photography for photogrammetry, or mask those regions for manual treatment in content."
+         },
+         {
+          "h": "<strong>Moving elements</strong>. Trees, flags, or LED walls change between passes. We capture quickly and schedule scans when movement is minimal."
+         },
+         {
+          "h": "<strong>Occlusions</strong>. Deep recesses and undercuts need extra angles. A single pass rarely sees everything. We plan coverage so every nook is visible in multiple frames."
+         },
+         {
+          "h": "<strong>Scale drift</strong>. Photogrammetry must be anchored to known dimensions. We place scale bars or measure reference spans with calibrated tools."
+         },
+         {
+          "h": "<strong>Oversized meshes</strong>. Ultra-dense models can bog down content tools. We keep a master mesh at full resolution and provide decimated versions for production, keeping detail where it matters."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How scanning reduces onsite time"
+       },
+       {
+        "t": "p",
+        "h": "Every hour spent guessing with grids and tape measures during load-in is an hour you are not being productive. A good scan moves that effort upstream. Masks, warps, and lens choices are ready before the truck doors open. Onsite, you set hardware, run the first alignment pass, and fine-tune. That keeps crews on schedule and protects show quality when review windows are short."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "A short checklist to decide if you should scan"
+       },
+       {
+        "t": "p",
+        "h": "If you are projecting a simple rectangular image on a flat screen, a measured drawing and a quick test are usually sufficient. If the surface is planar but very large, a basic laser rangefinder survey, a few photos, and careful planning can still get you home. As soon as content must wrap edges, follow relief, or span multiple curved surfaces, scanning moves from nice to have to necessary."
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Is the surface irregular, curved, or heavily detailed?"
+         },
+         {
+          "h": "Will content trace architectural lines or product edges?"
+         },
+         {
+          "h": "Are timelines tight with limited overnight access?"
+         },
+         {
+          "h": "Do you expect to repeat the show seasonally or tour versions?"
+         },
+         {
+          "h": "Do you need to test multiple projector placements or lens options in advance?"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "If you answered yes to any of these, a 3D scan will likely save time and improve the final result."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Privacy, access, and coordination"
+       },
+       {
+        "t": "p",
+        "h": "Scanning collects detailed geometry. Treat that data with care. Secure storage, limited distribution, and clear agreements with venue owners are part of a professional workflow. Plan access windows for exterior scans, coordinate with building management, and align on lift use or drone permissions early. Good coordination keeps capture safe and respectful of operations."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How Lumen and Forge uses 3D scans"
+       },
+       {
+        "t": "p",
+        "h": "We scan before we draw. Our team selects the right capture method for the site, registers and cleans the data, and delivers a production-ready mesh that drops directly into our media server and content tools. We use that same model to study projector placements, choose lenses, plan blends, and estimate brightness. On-site, the alignment process is faster because the virtual and physical canvases already agree."
+       },
+       {
+        "t": "p",
+        "h": "The result is consistent. Edges are crisp, blends are clean, and the story stays locked to the surface from the front row to the back of the room."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Turn the real world into a reliable canvas"
+       },
+       {
+        "t": "p",
+        "h": "Projection mapping lives or dies on alignment. A 3D scan gives you the accuracy to design with confidence, the speed to hit tight schedules, and the flexibility to iterate without guesswork. If you are planning a dome, a wraparound room, a sculptural set, or a building facade, start with a measured model. It will make every decision that follows easier."
+       },
+       {
+        "t": "p",
+        "h": "If you want help choosing the right capture approach and integrating scans into your mapping workflow, <a href=\"/\">Lumen and Forge</a> can scope the site, deliver the digital twin, and carry it through to a calibrated, seamless show."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-post-footer",
+      "c": "lf-post-footer",
+      "k": [
+       {
+        "t": "g",
+        "id": "ivknm",
+        "c": "lf-foot-bar",
+        "k": [
+         {
+          "t": "g",
+          "id": "lf-share-cluster",
+          "c": "lf-share-cluster",
+          "k": [
+           {
+            "t": "p",
+            "h": "Share this",
+            "c": "sgb-share__label"
+           }
+          ]
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/blog#ijqof\">Projection Mapping</a>"
+           }
+          ],
+          "c": "lf-post-cats"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/blog\">More Posts</a>",
+        "c": "sgb-component lf-foot-nav sgb-component-text"
+       },
+       {
+        "t": "g",
+        "c": "sgen--posts archived-posts sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-weddings-private-events",
+            "aria": "View article 360° Dome Projection for Weddings and Private Events"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/wedding-mapping-source-arnold-brower-photography.webp",
+            "alt": "Wedding Mapping Source Arnold Brower Photography",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-weddings-private-events",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Weddings and Private Events"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "360° Dome Projection for Weddings and Private Events When you're planning a wedding or high-end private event, the challenge isn't just...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-museum-gallery-exhibits",
+            "aria": "View article 3D Projection Mapping for Museum & Gallery Exhibits"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/klimt-immersive-experience-art-event.webp",
+            "alt": "Klimt Immersive Experience Art Event",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-museum-gallery-exhibits",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Museum &amp; Gallery Exhibits"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Museum &amp; Gallery Exhibits Museums and galleries face a constant challenge: how to make static...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-trade-shows-conventions",
+            "aria": "View article 3D Projection Mapping for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain-trade-show-technology-antminer-closeup-1.webp",
+            "alt": "Bitmain Trade Show Technology Antminer Closeup 1",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Trade Shows &amp; Conventions In the crowded hall of a trade show or convention, every booth fights for a...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-trade-shows-conventions",
+            "aria": "View article 360° Dome Projection for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain_convention_trade_show_technology_360_photobooth.webp",
+            "alt": "Bitmain Convention Trade Show Technology 360 Photobooth",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 360° Dome Projection Transforms Trade Show Booths and Convention Floors Trade shows and conventions are a battlefield of noise—rows of...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-galas-award-shows",
+            "aria": "View article Interactive Projection Mapping for Galas & Award Shows"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/urban_seed_gala_projection_mapping_on_topiary.webp",
+            "alt": "Urban Seed Gala Projection Mapping On Topiary",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-galas-award-shows",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Galas &amp; Award Shows"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Galas &amp; Award Shows Galas and award shows are built on moments of recognition, but the real challenge is...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-brand-activations",
+            "aria": "View article Interactive Projection Mapping for Brand Activations That Work"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/xpot-immersive-dining-project-61.webp",
+            "alt": "Xpot Immersive Dining Project 61",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-brand-activations",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Brand Activations That Work"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Brand Activations: Creating Memorable Experiences Brand activations live or die on one thing: whether people...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/why-3d-scans-matter-in-projection-mapping",
+ "path": "/why-3d-scans-matter-in-projection-mapping",
+ "status": 200,
+ "final": "https://lumenandforge.com/why-3d-scans-matter-in-projection-mapping"
+}

@@ -1,0 +1,832 @@
+{
+ "title": "Event Projection Mapping for Short Runs | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Event projection mapping from Lumen and Forge for one-night and short-run shows, planned around load-in, strike and the venue's schedule."
+  ],
+  [
+   "og:title",
+   "Event Projection Mapping for Short Runs | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/temporary"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Event projection mapping from Lumen and Forge for one-night and short-run shows, planned around load-in, strike and the venue's schedule."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Event Projection Mapping for Short Runs | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Event projection mapping from Lumen and Forge for one-night and short-run shows, planned around load-in, strike and the venue's schedule."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/temporary",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/temporary#service\",\"name\":\"Event Projection Mapping for Short Runs\",\"serviceType\":\"Event projection mapping\",\"description\":\"Event projection mapping from Lumen and Forge for one-night and short-run shows, planned around load-in, strike and the venue\\u0027s schedule.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/temporary\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/temporary#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/temporary\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead should we get in touch?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the scale. For a standard single-room club setup, we recommend starting the conversation at least four weeks out, which gives room for a site survey, custom content development and testing. Larger shows need longer.\"}},{\"@type\":\"Question\",\"name\":\"Should we rent or buy the projectors?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on how often you run. If you only light a few days per quarter, the rental market gives you fresh inventory when you need it, and if every venue is different, renting lets you swap lens types and output levels without owning every configuration. Choosing and supplying the gear itself is covered on our equipment rental page.\"}},{\"@type\":\"Question\",\"name\":\"What happens if a projector fails during the show?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Spares and a rollback plan are part of the build. Renting can also shift a meaningful chunk of that risk to the vendor, especially when the package includes rapid-swap programs and guaranteed replacement timelines.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/temporary#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Temporary \\u0026 Event Projection\",\"item\":\"https://lumenandforge.com/services/projection-mapping/temporary\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-temporary page_id-339",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf35h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/09/2f5919ef4c026e131417c574fc9a7d575606a8b4.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Event Projection Mapping for One-Night and Short-Run Shows",
+        "id": "lf35h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Event Projection Mapping for One-Night and Short-Run Shows",
+        "id": "lf35h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf35h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf35-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf35-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf35-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf35b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Some shows last only one night. The venue opens in the afternoon, the crew has a few hours to build, the audience arrives, and by morning, the room has to look as if nothing happened. On a job like this, the planning can make or break the show."
+         },
+         {
+          "t": "p",
+          "h": "We scope, design, engineer and operate temporary projection for brands, agencies and event producers. If you have a date and a venue, <a href=\"/contact-us\">tell us about the event and how long it runs</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_12.webp",
+        "alt": "Exhibition hall with projection-mapped displays at the Toyota National Dealer Meeting",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf35-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Why event projection mapping suits short runs",
+        "id": "lf35b48"
+       },
+       {
+        "t": "g",
+        "id": "lf35b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection systems are the ideal solution for temporary events of any scale because they're easy to transport and much more convenient when you need to display large-scale visuals. Our own comparison puts it plainly: LED is best for long-term use in a permanent location, whereas projection is best used for temporary activations."
+         },
+         {
+          "t": "p",
+          "h": "For short-run events, the biggest challenge is often the time available on site. Accurate plans, drawings and test content help the crew resolve issues before load-in, rather than losing valuable hours to troubleshooting at the venue."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf35-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a temporary show",
+        "id": "lf35b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Previsualization.</strong> Our previz catches scale issues, timing problems and technical conflicts before load-in, when design changes still happen in planning instead of costing labor hours and rental days."
+         },
+         {
+          "h": "<strong>Site details up front.</strong> Discovery covers venue measurements, ceiling height, rigging points, power and ingress."
+         },
+         {
+          "h": "<strong>Testing before travel.</strong> We stage the entire system, document golden images and lock firmware versions before travel, and run full signal chain tests before load-in."
+         },
+         {
+          "h": "<strong>A load-in and load-out plan.</strong> You get a load-in/load-out plan that keeps the build efficient, safe and predictable, and we coordinate with your load-in schedule to minimize disruption."
+         },
+         {
+          "h": "<strong>Spares on hand.</strong> Backups mean spare gear and a rollback plan."
+         },
+         {
+          "h": "<strong>Strike.</strong> Teardown is planned like the build, around venue access and crew size."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf35-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "One night, a few nights or a weekend",
+        "id": "lf35b72"
+       },
+       {
+        "t": "g",
+        "id": "lf35b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>A single night</strong> is mostly about the clock. A single-room club setup typically installs in 4 to 8 hours, including rigging projectors, calibrating alignment and testing content, and strike and teardown usually take 2 to 4 hours, depending on venue access and crew size."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Multi-night runs</strong> can loop or trigger the same show each night once the content and setup are finalized. For longer runs, we can schedule minor content variations, such as different color palettes or logo animations, to keep the experience fresh."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Larger builds</strong> need more room in the schedule. A standard installation takes one to three days for setup and calibration, plus additional time for content creation."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Outdoor nights</strong> add weather to the plan. Outdoor installations require weatherproof gear and more powerful projectors to combat sunlight."
+         },
+         {
+          "t": "p",
+          "h": "A system that stays in place for months or years is a different build, covered on our permanent installations page. Pop-ups, grand openings and touring shows also have their own pages."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf35-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Short-run events we have delivered",
+        "id": "lf35b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/toyota-convention-projection-mapping\">Toyota National Dealer Meeting</a>: At Mandalay Bay, six Panasonic PT-RQ22KU 4K projectors lit the curved front wall while twelve Barco UDX-4K32 projectors covered the surrounding walls, with edge-blending and color calibration across every surface."
+         },
+         {
+          "h": "<a href=\"/projects/tropicana-world-record\">Tropicana world record</a>: In 2022 we set the record for the world's largest video game screen, at 47,397 square feet, live-streamed to tens of thousands of viewers. The build used thirty-eight Barco projectors plus a few spares, fifty units in total."
+         },
+         {
+          "h": "<a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Don Julio at the Stratosphere</a>: The show ran for 4 nights, from 7 pm to 2 am each night, from two scaffolding rigs with custom weatherproof enclosures for the projectors."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf35q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about temporary projection",
+        "id": "lf35q96"
+       },
+       {
+        "t": "g",
+        "id": "lf35q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf35q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead should we get in touch?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf35q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the scale. For a standard single-room club setup, we recommend starting the conversation at least four weeks out, which gives room for a site survey, custom content development and testing. Larger shows need longer.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Should we rent or buy the projectors?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf35q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on how often you run. If you only light a few days per quarter, the rental market gives you fresh inventory when you need it, and if every venue is different, renting lets you swap lens types and output levels without owning every configuration. Choosing and supplying the gear itself is covered on our equipment rental page.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What happens if a projector fails during the show?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf35q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Spares and a rollback plan are part of the build. Renting can also shift a meaningful chunk of that risk to the vendor, especially when the package includes rapid-swap programs and guaranteed replacement timelines.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf35q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf35q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf35-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf35b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your event projection",
+        "id": "lf35b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the venue, the date, how many nights it runs and how long you have for load-in and strike. We will come back with how we would build it, test it and take it down. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/temporary",
+ "path": "/services/projection-mapping/temporary",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/temporary"
+}

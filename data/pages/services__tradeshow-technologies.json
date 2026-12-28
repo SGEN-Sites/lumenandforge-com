@@ -1,0 +1,3587 @@
+{
+ "title": "Immersive Trade Show Booth Experiences | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Stand out on the show floor with projection-mapped displays, interactive motion walls, 360° projection domes and holographic fans from Lumen and Forge."
+  ],
+  [
+   "og:title",
+   "Immersive Trade Show Booth Experiences | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/tradeshow-technologies"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Stand out on the show floor with projection-mapped displays, interactive motion walls, 360° projection domes and holographic fans from Lumen and Forge."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Trade Show Booth Experiences | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Stand out on the show floor with projection-mapped displays, interactive motion walls, 360° projection domes and holographic fans from Lumen and Forge."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/tradeshow-technologies",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/tradeshow-technologies#service\",\"name\":\"Tradeshow Technology\",\"serviceType\":\"Trade show technology\",\"description\":\"We turn booths into destinations, combining touch, motion, and display tech that stops foot traffic and keeps attention long after the pitch ends.\",\"url\":\"https://lumenandforge.com/services/tradeshow-technologies\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"United States\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/tradeshow-technologies#faq\",\"url\":\"https://lumenandforge.com/services/tradeshow-technologies\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can you ship to a show outside Las Vegas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes — we ship trade-show systems nationwide. We just don\\u0027t add travel surcharges to Vegas-based shows since we\\u0027re already here. For out-of-Vegas shows, we send a tech for install or run a fully remote-supported deployment, whichever fits your budget.\"}},{\"@type\":\"Question\",\"name\":\"How long does an interactive stay running?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Our turnkey rentals run for the show week without intervention. Software lockdown means apps that crash recover to a splash screen. Servers and configurators are pre-configured with auto-recovery, and we monitor everything remotely during show hours.\"}},{\"@type\":\"Question\",\"name\":\"What about NDAs and brand exclusivity?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Standard. We work under NDA on the majority of large activations and never reuse confidential brand assets. Our shop has secure project areas for sensitive builds, and we sign vendor exclusivity agreements when required.\"}},{\"@type\":\"Question\",\"name\":\"Can you integrate with our CRM or lead-capture tool?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes — we hook into Salesforce, HubSpot, Marketo, or whatever you use, plus all the major event-platform lead-capture APIs. We also support CSV and SFTP exports for clients who batch-process leads post-show.\"}},{\"@type\":\"Question\",\"name\":\"What\\u0027s the smallest project you\\u0027ll take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A single licensed kiosk with our lockdown software starts in the low four figures for a show-week rental. There\\u0027s no project too small — we\\u0027d rather get a great-feeling kiosk in your booth than oversell you a system you don\\u0027t need.\"}},{\"@type\":\"Question\",\"name\":\"Can a trade-show build become a permanent activation?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Often — and we design for that path. Many of our touring trade-show systems have a second life in showrooms, museums, brand HQs, or experience centers. We can engineer to a permanent spec from day one, or convert later.\"}}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tradeshow Technologies\",\"item\":\"https://lumenandforge.com/services/tradeshow-technologies\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-tradeshow-technologies page_id-87",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mogr844w7mxiy",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/tradeshow-technology.png",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mogr844w0be83",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mpnqezrfit5js",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/services\">Services</a>"
+           },
+           {
+            "h": "/Tradeshow Technologies"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Tradeshow Technology",
+          "id": "i8xe"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "marquee-track",
+        "k": [
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "CES",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NAB Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "ConExpo",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SEMA",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "MAGIC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "IBTM World",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "WDMS",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SHOT Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "InfoComm",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Surfaces",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "World of Concrete",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NABShow",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "AAPEX",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "CES",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NAB Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "ConExpo",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SEMA",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "MAGIC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "IBTM World",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "WDMS",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SHOT Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "InfoComm",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Surfaces",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "World of Concrete",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NABShow",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "AAPEX",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "CES",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NAB Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "ConExpo",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SEMA",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "MAGIC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "IBTM World",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "WDMS",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SHOT Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "InfoComm",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Surfaces",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "World of Concrete",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NABShow",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "AAPEX",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "CES",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NAB Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "ConExpo",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SEMA",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "MAGIC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "IBTM World",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "WDMS",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SHOT Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "InfoComm",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Surfaces",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "World of Concrete",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NABShow",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "AAPEX",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "CES",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NAB Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "ConExpo",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SEMA",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "MAGIC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "IBTM World",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "WDMS",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SHOT Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "InfoComm",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Surfaces",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "World of Concrete",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NABShow",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "AAPEX",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "CES",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NAB Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "ConExpo",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SEMA",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "MAGIC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "IBTM World",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "WDMS",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "SHOT Show",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "InfoComm",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Surfaces",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "World of Concrete",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "NABShow",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "AAPEX",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogrp6mr16una",
+    "k": [
+     {
+      "t": "g",
+      "id": "i8wtv",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mogs31662lex7",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Immersive Storytelling That Engages",
+          "id": "i3g92",
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "i601f",
+          "k": [
+           {
+            "t": "p",
+            "h": "Immersive storytelling demands a distinct approach compared to traditional animation, inviting audiences to become active participants in the narrative. From character-driven tales to visually striking, ambient environments, we excel at weaving engaging narratives that mesmerize viewers, often integrating interactive technology with the help of Unreal Engine, Notch, TouchDesigner &amp; more.",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "This enables viewers to influence the storyline and deepen their connection with the experience. Our collaborative process begins by identifying the visual aesthetic, tone, and format through storyboards and moodboards. After concepts are honed, we leverage our vast toolkit &amp; rockstar creatives to deliver world-class animations once only achievable by the biggest studios and budgets.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "i37ro",
+        "k": [
+         {
+          "t": "g",
+          "id": "iir4g",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_mogs1vb1e16af",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Trade show tech that ships when the lights go up",
+              "id": "ijf2e"
+             },
+             {
+              "t": "p",
+              "h": "Experts in large format, immersive &amp; 360 Animated Content and Storytelling",
+              "c": "sgb-component sgb-component-heading",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "We're a Las Vegas studio purpose-built for the show floor -- projection, interactivity, kiosks, and deployable systems engineered to land on time, run all week, and pack out clean. No travel surcharges, no last-minute scramble. Just tech that earns its booth space."
+             },
+             {
+              "t": "p",
+              "h": "CONTACT US AND LET US BRING YOUR VISION TO LIFE. NO PROJECT IS TOO BIG.",
+              "c": "sgb-component sgb-component-heading",
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "id": "ify7",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#io877\">Take A Look</a>",
+              "c": "sgb-component sgb-component-cta",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"#ikp0fl\">View Packages</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"#irfgj\">Projects</a>",
+              "c": "sgb-component sgb-component-cta",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"#ibkbi\">See Solutions</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "h": "HEADQUARTERED"
+            },
+            {
+             "h": "Las Vegas, NV"
+            }
+           ],
+           [
+            {
+             "h": "ANNUAL SHOW DENSITY"
+            },
+            {
+             "h": "Multiple per week, year-round"
+            }
+           ],
+           [
+            {
+             "h": "REMOTE-SUPPORTABLE"
+            },
+            {
+             "h": "100% of installations"
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "vegas-band-inner",
+    "k": [
+     {
+      "t": "g",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "The Las Vegas advantage,<br> built into every quote."
+       },
+       {
+        "t": "p",
+        "h": "Most trade-show vendors fly in. We're already here -- at our shop on Polaris Avenue, ten minutes from the convention center. That means lower costs, faster turnaround, on-site support without a per-diem clock, and the ability to react when the show floor doesn't read the script."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "vegas-stats",
+      "k": [
+       {
+        "t": "g",
+        "c": "v-stat",
+        "k": [
+         {
+          "t": "p",
+          "h": "$0 travel",
+          "c": "num"
+         },
+         {
+          "t": "p",
+          "h": "No flights, hotels, or per-diem charges added to Vegas-based projects",
+          "c": "lbl"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "v-stat",
+        "k": [
+         {
+          "t": "p",
+          "h": "10 min",
+          "c": "num"
+         },
+         {
+          "t": "p",
+          "h": "From our shop to LVCC, Mandalay Bay, Caesars Forum",
+          "c": "lbl"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "v-stat",
+        "k": [
+         {
+          "t": "p",
+          "h": "24 /7",
+          "c": "num"
+         },
+         {
+          "t": "p",
+          "h": "On-call response during show week -- local team, local trucks",
+          "c": "lbl"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "v-stat",
+        "k": [
+         {
+          "t": "p",
+          "h": "100 %",
+          "c": "num"
+         },
+         {
+          "t": "p",
+          "h": "In-house fabrication, software, and show control under one roof",
+          "c": "lbl"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "c": "stats",
+    "k": [
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "50+",
+        "c": "number",
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "INTERACTIVE INSTALLATIONS<br> SHIPPED TO DATE",
+        "c": "label",
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "8/8",
+        "c": "number",
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "CORE INTERACTIVITY PLATFORMS<br> BUILT IN-HOUSE",
+        "c": "label",
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "1.2M",
+        "c": "number",
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "GUEST INTERACTIONS TRACKED<br> ACROSS ACTIVATIONS",
+        "c": "label",
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "100%",
+        "c": "number",
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "DESIGNED, BUILT &amp; DEPLOYED<br> UNDER ONE ROOF",
+        "c": "label",
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogw3hup43ilt",
+    "k": [
+     {
+      "t": "g",
+      "id": "i9lll",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Three things every booth has to do in 30 seconds",
+        "id": "i56gg"
+       },
+       {
+        "t": "p",
+        "h": "A trade-show floor is the most competitive square footage in marketing. We design tech that wins all three battles at once."
+       },
+       {
+        "t": "g",
+        "c": "reasons-grid",
+        "k": [
+         {
+          "t": "g",
+          "c": "reason",
+          "k": [
+           {
+            "t": "p",
+            "h": "01",
+            "c": "num-big"
+           },
+           {
+            "t": "p",
+            "h": "Stop the walk-by",
+            "c": "label"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Pull people in from the aisle."
+           },
+           {
+            "t": "p",
+            "h": "Domes, projection mapping, oversized LED, and motion-triggered visuals create a gravitational pull from across the hall -- long before anyone reads your booth signage."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "reason",
+          "k": [
+           {
+            "t": "p",
+            "h": "02",
+            "c": "num-big"
+           },
+           {
+            "t": "p",
+            "h": "Hold them long enough to learn",
+            "c": "label"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Turn curiosity into a conversation."
+           },
+           {
+            "t": "p",
+            "h": "Interactive touch tables, configurators, and choose-your-adventure stories teach your product story without a sales pitch -- and keep guests engaged for two to five minutes instead of five seconds."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "reason",
+          "k": [
+           {
+            "t": "p",
+            "h": "03",
+            "c": "num-big"
+           },
+           {
+            "t": "p",
+            "h": "Capture, don't just engage",
+            "c": "label"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Walk away with a named lead."
+           },
+           {
+            "t": "p",
+            "h": "Digital and printed takeaways trade something cool for an email address. Built into the experience -- never bolted on top, never feels like a survey."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "izip2",
+        "k": [
+         {
+          "t": "g",
+          "id": "ik9aj",
+          "k": [
+           {
+            "t": "p",
+            "h": "A — Hybrid by design",
+            "c": "sgb-component sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Layered, Not Stacked",
+            "c": "sgb-component sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Projection + touchscreen + infographic. Body tracking + real-time visuals + physical props. We layer technologies so each experience feels unlike anything else on the floor.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "i4zxi",
+          "k": [
+           {
+            "t": "p",
+            "h": "B — Built to be played with",
+            "c": "sgb-component sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Stop traffic, don't broadcast at it",
+            "c": "sgb-component sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Projection + touchscreen + infographic. Body tracking + real-time visuals + physical props. We layer technologies so each experience feels unlike anything else on the floor.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "irodq",
+          "k": [
+           {
+            "t": "p",
+            "h": "C — Edutainment",
+            "c": "sgb-component sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Teach, configure, capture — at once",
+            "c": "sgb-component sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Projection + touchscreen + infographic. Body tracking + real-time visuals + physical props. We layer technologies so each experience feels unlike anything else on the floor.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq7oxh6ntzof2",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mq7oxh6pthjoi",
+      "k": [
+       {
+        "t": "g",
+        "id": "iua57",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Show-floor systems,<br>built to deploy",
+          "id": "if0bh"
+         },
+         {
+          "t": "p",
+          "h": "Everything below is engineered for road life -- pre-configured machines, lockdown software, modular fabrication. Pre-built. Pre-tested. Plug it in, log in, go live."
+         },
+         {
+          "t": "g",
+          "c": "cap-list",
+          "k": [
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "01 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Dome Projection Systems"
+               },
+               {
+                "t": "p",
+                "h": "Inflatable &amp; Geodesic 4D Immersion Up to 100+ Guests",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "From private dinner domes to 360° immersive theaters with synchronized scent, wind, and sound. Captures attention from across the hall, holds audiences through full 8-12 minute experiences, and packs out into a single trailer.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "02 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Projection Mapping on Booth Hero Pieces"
+               },
+               {
+                "t": "p",
+                "h": "Vehicle/ Equipment/ Product 3D-Tracked Geometry Looped + On-demand",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Wrap your hero asset -- a car, a tractor, a piece of equipment, an oversized brand object -- in synced motion graphics. Static booth display becomes the visual centerpiece of the hall.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "03 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Interactive 3D Mapped Objects + Touchscreen"
+               },
+               {
+                "t": "p",
+                "h": "Cutaway Exploration Self-guided Rolling Enclosure",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Visitor taps a touchscreen, and the projection-mapped object in front of them transforms -- wireframes, animated subsystems, layered cutaways. Ships in a wheeled enclosure that opens for the show and closes for the truck.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "04 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Multi-Player Touch Tables"
+               },
+               {
+                "t": "p",
+                "h": "Up to 4 Players Networked Leaderboards Modular Scenarios",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Four-screen Unreal Engine games with shared scoring across the show floor. Modular content swap-outs for each show. Add RFID pucks to bring physical objects into the gameplay.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "05 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Branded Kiosks in Lockdown Mode"
+               },
+               {
+                "t": "p",
+                "h": "Website Lockdown Big Screen Mode Privacy Auto-switch",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "We license out kiosk software that wraps your existing site or configurator in a sandbox -- no accidental YouTube, no Windows desktop crash screens. Optional second display lets a brand ambassador walk groups through the same flow.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "06 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Sensor-Triggered Projection Tunnels"
+               },
+               {
+                "t": "p",
+                "h": "Walk-through Corridor Personal Moments Modular Length",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Take a static projection tunnel and embed motion sensors so timeline events fire as guests walk past -- creating a personal \"this is reacting to me\" moment that turns a corridor into a narrative.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "07 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "LED Walls + Live Camera Compositing"
+               },
+               {
+                "t": "p",
+                "h": "Real-time ingest Skeletal Tracking Photo-takeaway Capture",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Step in front of an LED wall, end up inside the brand world. Real-time camera composites, body tracking, and live VFX let guests appear inside the content -- and walk away with a photo to prove it.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "08 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Interactive Video Slider Walls"
+               },
+               {
+                "t": "p",
+                "h": "Encoder-synced Up to 8FT Modular Into Walls",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "A monitor on a physical track that becomes an X-ray you slide across a car, product, or scene. Modular into a larger wall or stands alone with the actual product behind it.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "09 / 09",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Lead Capture + Takeaway Print Kiosks"
+               },
+               {
+                "t": "p",
+                "h": "Auto Print On Trigger QR / Email / SMS CRM-ready exports",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Posters, photo strips, customized prints -- delivered in seconds, no human required. Configured to fire on configurator-save, photo-capture, or quiz-completion. Email and SMS hooks plug straight into your CRM.",
+              "c": "body"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "ifi80k",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "<strong>A Look at Recent Work</strong>",
+          "id": "iyq9rw"
+         },
+         {
+          "t": "p",
+          "h": "A representative slice of recent trade-show, expo, and convention work -- featured projects shown anonymized when NDAs apply."
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "ewrwrd",
+        "c": "cap-grid",
+        "k": [
+         {
+          "t": "g",
+          "id": "ingjj1",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "01 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Interactive 3D Projection Mapping",
+            "id": "iu5maj",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "ie3zuy",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Cutaway exploration",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Product showcase",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Self-guided touch",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "iw1gcs",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "02 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Product Configurators",
+            "id": "ihqelb",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "ijtkxw",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Unreal Engine",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Millions of combos",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Data capture",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "i1ikwz",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "03 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Multi-Player Touch Tables",
+            "id": "ijxk82",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "i5to7l",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Up to 4 players",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Leaderboards",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "RFID / NFC",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "i81bi6",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "04 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Choose-Your-Adventure Journeys",
+            "id": "i2l5mf",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "ikwsgp",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Branching narratives",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Player + audience screens",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "QR takeaway",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "c": "shows",
+        "k": [
+         {
+          "t": "p",
+          "h": "NBA All-Star · Sponsor Activation",
+          "c": "show s1"
+         },
+         {
+          "t": "p",
+          "h": "D23 · Studio Exhibit",
+          "c": "show s2"
+         },
+         {
+          "t": "p",
+          "h": "NFL Super Bowl · Brand Pavilion",
+          "c": "show s3"
+         },
+         {
+          "t": "p",
+          "h": "WDMS · Crypto Activation",
+          "c": "show s4"
+         },
+         {
+          "t": "p",
+          "h": "National Dealer · Auto OEM",
+          "c": "show s5"
+         },
+         {
+          "t": "p",
+          "h": "Geodesic Dome · Music Brand",
+          "c": "show s6"
+         },
+         {
+          "t": "p",
+          "h": "Crypto Trade Show · Body Tracking",
+          "c": "show s7"
+         },
+         {
+          "t": "p",
+          "h": "Hospitality · Igloo Domes",
+          "c": "show s8"
+         },
+         {
+          "t": "p",
+          "h": "Heavy Equipment · Touch Table",
+          "c": "show s9"
+         },
+         {
+          "t": "p",
+          "h": "Defense Mapping",
+          "c": "show s10"
+         },
+         {
+          "t": "p",
+          "h": "Interactive Projection Mapping",
+          "c": "show s11"
+         },
+         {
+          "t": "p",
+          "h": "Hospitality · Resort Activation",
+          "c": "show s12"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq8tqn6qeaufk",
+    "c": "s stack tech-stack-sec",
+    "k": [
+     {
+      "t": "g",
+      "id": "ikp0fl",
+      "k": [
+       {
+        "t": "h",
+        "l": 4,
+        "h": "Three ways to work with us",
+        "id": "ihdiqi"
+       },
+       {
+        "t": "p",
+        "h": "From a single rental kiosk to a full custom build with on-site team. Whatever fits your booth budget, your timeline, and your show calendar."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "comp_mq8tqn6sunjzg",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mq8tqn6wgy4z9",
+        "c": "section-lead",
+        "k": [
+         {
+          "t": "p",
+          "h": "04 Tech Stack",
+          "c": "sgb-component kicker sgb-component-heading",
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn7apf8ye",
+          "c": "lead-body",
+          "k": [
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Under the hood.",
+            "id": "ilby6k",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "We stay platform-agnostic so we can reach for whatever delivers the best guest experience. Here's what's currently in rotation on our bench.",
+            "c": "sgb-component sub sgb-component-text",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8tqn7jjxuqj",
+        "c": "stack-grid",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mq8tqn7njrvce",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Real-Time Engines",
+            "id": "i29b4k",
+            "x": 1
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Unreal EngineConfigurators, games, cinematic visuals"
+             },
+             {
+              "h": "Touch DesignerGenerative visuals, signal routing"
+             },
+             {
+              "h": "NotchReal-time VFX &amp; tracking integration"
+             },
+             {
+              "h": "ResolumeLive camera effects &amp; comping"
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn7vsxt6m",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Projection Tools",
+            "id": "isqu1a",
+            "x": 1
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "FiosoHigh-fidelity object tracking"
+             },
+             {
+              "h": "MadMapperSurface mapping &amp; playback"
+             },
+             {
+              "h": "OSC PilotCustom interaction triggers"
+             },
+             {
+              "h": "DisguiseShow control &amp; media servers"
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn83t2fhj",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Sensing &amp; Tracking",
+            "id": "iq0mjp",
+            "x": 1
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Azure KinectSkeletal &amp; depth tracking"
+             },
+             {
+              "h": "Infrared arraysCostume &amp; object tracking"
+             },
+             {
+              "h": "Laser pucksAny surface becomes touch"
+             },
+             {
+              "h": "RFID / NFCPersistent guest profiles"
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn8bmaedi",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Capture &amp; Delivery",
+            "id": "icufcf",
+            "x": 1
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Wired &amp; optical encodersPhysical-to-digital sync"
+             },
+             {
+              "h": "Kiosk printersAutomated physical takeaways"
+             },
+             {
+              "h": "QR + digital lockersEmail / text delivery"
+             },
+             {
+              "h": "Privacy auto-switchSafe data entry on the floor"
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "c": "pkg-grid",
+        "k": [
+         {
+          "t": "g",
+          "c": "pkg",
+          "k": [
+           {
+            "t": "p",
+            "h": "Tier 01 / Software License",
+            "c": "pkg-label"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Rent the software."
+           },
+           {
+            "t": "p",
+            "h": "Pre-built interactives, deployed on your hardware. Lowest lift, fastest go-live."
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Kiosk Lockdown software license (per machine)"
+             },
+             {
+              "h": "Big Screen audience-mirror module"
+             },
+             {
+              "h": "Privacy-screen auto-switching"
+             },
+             {
+              "h": "Splash + branding customization"
+             },
+             {
+              "h": "Remote support during show week"
+             },
+             {
+              "h": "Show-by-show or annual licensing"
+             }
+            ]
+           },
+           {
+            "t": "a",
+            "href": "#sgp_2",
+            "h": "Get pricing",
+            "c": 1
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "pkg featured",
+          "k": [
+           {
+            "t": "p",
+            "h": "Tier 02 / Turnkey Rental",
+            "c": "pkg-label"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Rent the whole system."
+           },
+           {
+            "t": "p",
+            "h": "We deliver, install, support, and strike. The most popular path for repeat trade-show clients."
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Pre-configured hardware shipped to show"
+             },
+             {
+              "h": "Choice of any in-house interactive platform"
+             },
+             {
+              "h": "Custom branding &amp; content overlay"
+             },
+             {
+              "h": "On-site install &amp; strike (Vegas: included)"
+             },
+             {
+              "h": "Lead capture + CRM integration"
+             },
+             {
+              "h": "24/7 show-week tech support"
+             },
+             {
+              "h": "Modular fabrication options"
+             }
+            ]
+           },
+           {
+            "t": "a",
+            "href": "#sgp_2",
+            "h": "Build your package",
+            "c": 1
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "pkg",
+          "k": [
+           {
+            "t": "p",
+            "h": "Tier 03 / Custom Build",
+            "c": "pkg-label"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Build something unprecedented."
+           },
+           {
+            "t": "p",
+            "h": "A bespoke interactive, fabricated, programmed, and content-developed end-to-end for your launch."
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Concept &amp; creative direction"
+             },
+             {
+              "h": "Custom fabrication &amp; enclosure"
+             },
+             {
+              "h": "Bespoke software &amp; interaction logic"
+             },
+             {
+              "h": "Content production (video, 3D, motion)"
+             },
+             {
+              "h": "Touring rig &amp; multi-show roadmap"
+             },
+             {
+              "h": "Permanent activation conversion option"
+             },
+             {
+              "h": "Dedicated project lead + show team"
+             }
+            ]
+           },
+           {
+            "t": "a",
+            "href": "#sgp_2",
+            "h": "Start a brief",
+            "c": 1
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "iqb6q8",
+    "k": [
+     {
+      "t": "h",
+      "l": 4,
+      "h": "From RFP to show floor",
+      "id": "iosael"
+     },
+     {
+      "t": "p",
+      "h": "A typical timeline for a turnkey trade-show interactive. We can compress to as little as 4 weeks for licensed solutions."
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq8xaaeu35366",
+    "c": "s process-sec",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mq8xaaeyhdaeq",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mq8xaafafrg78",
+        "c": "section-lead",
+        "k": [
+         {
+          "t": "p",
+          "h": "05 Process",
+          "c": "sgb-component kicker sgb-component-heading",
+          "x": 1
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "From brief to booth —<br>four stages.",
+          "id": "ick7n9",
+          "x": 1,
+          "c": "lead-body"
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "The same workflow whether you're launching a flagship activation or a single interactive kiosk.",
+        "x": 1,
+        "c": "sub-"
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8xaag5hntkk",
+        "c": "process-grid",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mq8xaag995b0n",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Week 1 — Brief",
+            "c": "sgb-component n sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Start with the feeling",
+            "id": "i3i3jb",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Start with the feeling.",
+            "id": "ivoqel",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "We start with the story you want your audience to leave with, then work backwards to the technology that delivers it. No tech for tech's sake.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8xaaglr6yl8",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Weeks 2–3 — Design",
+            "c": "sgb-component n sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Prove it in the shop.",
+            "id": "itg3zw",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Prove it in the shop",
+            "id": "ihaf0s",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Rapid proof-of-concept in-house. You see the interaction working before we commit to a full build — not after.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8xaagyh5eg4",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Weeks 4–7 — Build",
+            "c": "sgb-component n sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "One roof, one team.",
+            "id": "in8gya",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "One roof, one team",
+            "id": "io4c6r",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Fabrication, software, content, and show control all under one roof — so the pieces actually fit together when they meet on stage.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8xaah9ssdl6",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "04 / Deploy",
+            "c": "sgb-component n sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Powered on. Supported.",
+            "id": "i3j7uj",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Powered on. Supported",
+            "id": "iw32q7",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "On-site or fully remote. Pre-configured machines ship ready to power on. We're there when the lights go up, on-call the whole run.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "c": "timeline",
+        "k": [
+         {
+          "t": "g",
+          "c": "tl-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Week 1 — Brief",
+            "c": "when"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Discovery &amp; scoping."
+           },
+           {
+            "t": "p",
+            "h": "Goals, audience, booth footprint, lead-capture requirements, and target shows. We come back with a recommended platform set within 5 business days."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "tl-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Weeks 2–3 — Design",
+            "c": "when"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Concept &amp; creative."
+           },
+           {
+            "t": "p",
+            "h": "Wireframes, content treatments, fabrication mockups. Sign-off gate before we commit production resources."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "tl-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Weeks 4–7 — Build",
+            "c": "when"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Software, fab, content."
+           },
+           {
+            "t": "p",
+            "h": "Programming, fabrication, video and 3D content, integration. Internal tech-pass at week 6."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "tl-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Week 8 — Tech Pass",
+            "c": "when"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Pre-show tech rehearsal."
+           },
+           {
+            "t": "p",
+            "h": "Full system run in our shop. You see it working, signed-off, before it ships. Pre-configured machines packed for the truck."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "tl-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "Show Week — Live",
+            "c": "when"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Power on, supported."
+           },
+           {
+            "t": "p",
+            "h": "On-site or remote install. Daily checks during run. Strike, pack, ship. Post-show analytics and lead-capture report within 5 days."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "i20i8d42343",
+    "c": "cap-grid",
+    "k": [
+     {
+      "t": "g",
+      "id": "i0rpjg",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "01 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Interactive 3D Projection Mapping",
+        "id": "ijocui",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "it0wqi",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Cutaway exploration",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Product showcase",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Self-guided touch",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "isrxmj",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "02 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Product Configurators",
+        "id": "ii2ie5",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "iljs2j",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Unreal Engine",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Millions of combos",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Data capture",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "i3r7v1",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "03 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Multi-Player Touch Tables",
+        "id": "iyhx7h",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "i3h5w4",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Up to 4 players",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Leaderboards",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "RFID / NFC",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "ijuvdu",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "04 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Choose-Your-Adventure Journeys",
+        "id": "iret4i",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "iej8vj",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Branching narratives",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Player + audience screens",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "QR takeaway",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq8ydkj3kqlgg",
+    "c": "s takeaways-sec",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mq8ylxatgok36",
+      "k": [
+       {
+        "t": "h",
+        "l": 4,
+        "h": "Every interaction can be a lead",
+        "id": "ipqxdi",
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "Brands don't just want engagement — they want the data. We design capture into the experience, not bolted on top.",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8ylxb0nbeu4",
+        "c": "section-lead",
+        "k": [
+         {
+          "t": "p",
+          "h": "06 Takeaways &amp; Data",
+          "c": "sgb-component kicker sgb-component-heading",
+          "x": 1
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Every interaction<br>can be a lead.",
+          "id": "i18lzw",
+          "x": 1,
+          "c": "lead-body"
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "Brands don't just want engagement — they want the data. We design capture into the experience, not bolted on top.",
+        "x": 1,
+        "c": "sub-"
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8ylxcl6h8p5",
+        "c": "takeaway",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mq8ylxcskwfsp",
+          "c": "tk-block tk-block-first",
+          "k": [
+           {
+            "t": "p",
+            "h": "A — Digital Takeaways",
+            "c": "sgb-component kicker sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Scan, enter ID, walk away with a personalized result",
+            "id": "i744da",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Scan, enter ID, walk away with a personalized result.",
+            "id": "iyq1ij",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "A universal QR and randomly generated ID pulls up each guest's configuration, score, or image. Fully branded, delivered clean, trackable end-to-end. Works great for leaderboard reveals and post-show CRM triggers.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8ylxdjmpswk",
+          "c": "tk-block",
+          "k": [
+           {
+            "t": "p",
+            "h": "B — Physical Takeaways",
+            "c": "sgb-component kicker sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Automated kiosk printers deliver in seconds",
+            "id": "ialvyz",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Automated kiosk printers deliver in seconds.",
+            "id": "i3ymiw",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Trigger a print on a configurator save, a photo capture, or a quiz result. Add email or SMS capture as the trigger, and you've converted a moment of delight into a named lead. No human required.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_mreruzb2323bbxw3434",
+    "k": [
+     {
+      "t": "g",
+      "id": "ibkbi",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Asked by every exhibitor",
+        "id": "i2b3i"
+       },
+       {
+        "t": "g",
+        "id": "sg-accordion-i9j6f",
+        "c": "sg-accordion",
+        "k": [
+         {
+          "t": "g",
+          "c": "sg-accordion-item",
+          "k": [
+           {
+            "t": "btn",
+            "h": "Can you ship to a show outside Las Vegas?",
+            "c": "sg-accordion-header"
+           },
+           {
+            "t": "g",
+            "id": "sg-accordion-i9j6f-0",
+            "c": "sg-accordion-collapse collapse",
+            "k": [
+             {
+              "t": "p",
+              "h": "Yes — we ship trade-show systems nationwide. We just don't add travel surcharges to Vegas-based shows since we're already here. For out-of-Vegas shows, we send a tech for install or run a fully remote-supported deployment, whichever fits your budget.",
+              "c": "sg-accordion-body",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "sg-accordion-item",
+          "k": [
+           {
+            "t": "btn",
+            "h": "How long does an interactive stay running?",
+            "c": "sg-accordion-header"
+           },
+           {
+            "t": "g",
+            "id": "sg-accordion-i9j6f-1",
+            "c": "sg-accordion-collapse collapse",
+            "k": [
+             {
+              "t": "p",
+              "h": "Our turnkey rentals run for the show week without intervention. Software lockdown means apps that crash recover to a splash screen. Servers and configurators are pre-configured with auto-recovery, and we monitor everything remotely during show hours.",
+              "c": "sg-accordion-body",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "sg-accordion-item",
+          "k": [
+           {
+            "t": "btn",
+            "h": "What about NDAs and brand exclusivity?",
+            "c": "sg-accordion-header"
+           },
+           {
+            "t": "g",
+            "id": "sg-accordion-i9j6f-2",
+            "c": "sg-accordion-collapse collapse",
+            "k": [
+             {
+              "t": "p",
+              "h": "Standard. We work under NDA on the majority of large activations and never reuse confidential brand assets. Our shop has secure project areas for sensitive builds, and we sign vendor exclusivity agreements when required.",
+              "c": "sg-accordion-body",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "sg-accordion-item",
+          "k": [
+           {
+            "t": "btn",
+            "h": "Can you integrate with our CRM or lead-capture tool?",
+            "c": "sg-accordion-header"
+           },
+           {
+            "t": "g",
+            "id": "sg-accordion-i9j6f-3",
+            "c": "sg-accordion-collapse collapse",
+            "k": [
+             {
+              "t": "p",
+              "h": "Yes — we hook into Salesforce, HubSpot, Marketo, or whatever you use, plus all the major event-platform lead-capture APIs. We also support CSV and SFTP exports for clients who batch-process leads post-show.",
+              "c": "sg-accordion-body",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "sg-accordion-item",
+          "k": [
+           {
+            "t": "btn",
+            "h": "What's the smallest project you'll take?",
+            "c": "sg-accordion-header"
+           },
+           {
+            "t": "g",
+            "id": "sg-accordion-i9j6f-4",
+            "c": "sg-accordion-collapse collapse",
+            "k": [
+             {
+              "t": "p",
+              "h": "A single licensed kiosk with our lockdown software starts in the low four figures for a show-week rental. There's no project too small — we'd rather get a great-feeling kiosk in your booth than oversell you a system you don't need.",
+              "c": "sg-accordion-body",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "sg-accordion-item",
+          "k": [
+           {
+            "t": "btn",
+            "h": "Can a trade-show build become a permanent activation?",
+            "c": "sg-accordion-header"
+           },
+           {
+            "t": "g",
+            "id": "sg-accordion-i9j6f-5",
+            "c": "sg-accordion-collapse collapse",
+            "k": [
+             {
+              "t": "p",
+              "h": "Often — and we design for that path. Many of our touring trade-show systems have a second life in showrooms, museums, brand HQs, or experience centers. We can engineer to a permanent spec from day one, or convert later.",
+              "c": "sg-accordion-body",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "c": "napkin-cta",
+    "k": [
+     {
+      "t": "g",
+      "c": "cta-inner",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Tell us your show<br> and your deadline."
+       },
+       {
+        "t": "g",
+        "c": "cta-",
+        "k": [
+         {
+          "t": "p",
+          "h": "Fastest path to a quote: send the show name, your booth size, and the calendar week. We'll come back with a platform recommendation and a number within five business days."
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\"> Request a quote ↗ </a> <a href=\"/services/programming-and-interactivity\"> Programming &amp; Interactivity </a>",
+          "c": "cta-btns"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/tradeshow-technologies",
+ "path": "/services/tradeshow-technologies",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/tradeshow-technologies"
+}

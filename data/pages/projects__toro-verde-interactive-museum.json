@@ -1,0 +1,965 @@
+{
+ "title": "Interactive Museum Exhibit Design | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "See how Lumen and Forge created three immersive themed zones for a Puerto Rico park, from an Arecibo Observatory recreation to a storm-surge simulator."
+  ],
+  [
+   "og:title",
+   "Interactive Museum Exhibit Design | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/toro-verde-interactive-museum"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "See how Lumen and Forge created three immersive themed zones for a Puerto Rico park, from an Arecibo Observatory recreation to a storm-surge simulator."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Interactive Museum Exhibit Design | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "See how Lumen and Forge created three immersive themed zones for a Puerto Rico park, from an Arecibo Observatory recreation to a storm-surge simulator."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/toro-verde-interactive-museum",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/toro-verde-interactive-museum#project\",\"name\":\"Toro Verde Interactive Museum\",\"description\":\"See how Lumen and Forge created three immersive themed zones for a Puerto Rico park, from an Arecibo Observatory recreation to a storm-surge simulator.\",\"url\":\"https://lumenandforge.com/projects/toro-verde-interactive-museum\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/toro-verde-interactive-museum\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_cyber_jungle_3.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/programming-and-interactivity#service\",\"name\":\"Programming \\u0026 Interactivity\"}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Toro Verde Interactive Museum\",\"item\":\"https://lumenandforge.com/projects/toro-verde-interactive-museum\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-toro-verde-interactive-museum page_id-157",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "https://player.vimeo.com/video/1061434105?autoplay=1&muted=1&loop=1&background=1",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/1061434105?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/toroverde-desktop.png",
+      "alt": "Toroverde Desktop",
+      "w": 458,
+      "h": 288
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/360-degree-journey-dominican-republic-times-square\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/experiential-branding-dome-hp-toronto\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mo84xq9tmds13",
+      "k": [
+       {
+        "t": "g",
+        "id": "iwjen5",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/projects\">Projects</a>"
+           },
+           {
+            "h": "/Toro Verde Interactive Museum"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Toro Verde Interactive Museum",
+          "id": "ijh9o7"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Creating Immersive Environmental Experiences - A Puerto Rican Adventure"
+         },
+         {
+          "t": "g",
+          "id": "iwvok",
+          "k": [
+           {
+            "t": "p",
+            "h": "Lumen and Forge proudly serves as the technology partner for Toro Verde Adventure Park in Puerto Rico. We built an interactive environmental museum, creating an innovative fusion of technology and nature across three immersive thematic areas: Cyber Rainforest, Oceanic Odyssey, and Echoes of the Past. Our team brought Puerto Rico’s rich biodiversity, marine ecosystems, and geological history to life through custom-designed interactive experiences."
+           },
+           {
+            "t": "p",
+            "h": "The museum utilizes a range of interactive technologies—including LED lighting, touch-activated displays, and projection mapping—to transform natural science education into an engaging, hands-on adventure. Through this comprehensive exploration of Puerto Rico’s natural wonders, Toro Verde Interactive Museum stands as a testament to the island’s unique environmental heritage and the power of technology to enhance our understanding of the natural world."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "i3ows",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_cyber_jungle_3.webp",
+            "alt": "Toro Verde Cyber Jungle 3",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "g",
+            "id": "idts3",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Retro Radiowaves Arecibo Observatory",
+              "id": "igebs"
+             },
+             {
+              "t": "p",
+              "h": "‘Retro Radiowaves’ is an interactive exhibit that gives visitors access to a reimagined Arecibo Observatory’s control room from the 1960s. The installation allows visitors to find and decode radio signals by moving the antenna in six directions (up, down, left, right, forward, backward).<br>We installed multitudes of tech including CRT monitors, oscilloscopes, keyboards, mouse track wheels and auxiliary analog controls to create a nostalgic experience for our guests."
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "irr1i",
+          "k": [
+           {
+            "t": "g",
+            "id": "i56gi",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Beneath and Beyond 3D Map",
+              "id": "imrdh"
+             },
+             {
+              "t": "p",
+              "h": "‘Beneath &amp; Beyond’ is a topographical 3D island map providing educational information about Puerto Rico’s geographic and historic landmarks.This three-screen display offers a bird’s-eye view of the island, highlighting historic and geographic features. The animated projection highlights different areas of the island as information is presented on the companion screens. The display cycles through various views showing regional divisions, popular cities (which light up in the day-to-night transition), bioluminescent bays, elevation features, and cave systems throughout Puerto Rico. This educational display requires no interaction and loops automatically."
+             }
+            ]
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_beneath_and_beyond_1.webp",
+            "alt": "Toro Verde Beneath And Beyond 1",
+            "w": 1080,
+            "h": 720
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "ia4oi",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_oceanic_odyssey_1.webp",
+            "alt": "Toro Verde Oceanic Odyssey 1",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "g",
+            "id": "iobii",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Deep Sea Wonders",
+              "id": "ir6mg"
+             },
+             {
+              "t": "p",
+              "h": "‘Deep Sea Wonders’ plunges you into Puerto Rico’s marine environments through an artistic installation featuring a custom-designed vinyl mural with printed marine life artwork. The exhibit includes sculpted coral elements created by local artists using recycled materials. A notable interactive feature is the kiosk area with buttons that trigger different coral reef light shows. Each button activates different projection mapping effects that spotlight various elements of the coral bed with different timings and lighting patterns."
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "idv6f",
+          "k": [
+           {
+            "t": "g",
+            "id": "i9k91",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Depths Unveiled Submarine",
+              "id": "iaqh7"
+             },
+             {
+              "t": "g",
+              "id": "ikxyt",
+              "k": [
+               {
+                "t": "p",
+                "h": "‘Depths Unveiled Submarine’ contains three different interactive installations:"
+               },
+               {
+                "t": "p",
+                "h": "Pressure Chamber: A highly interactive simulation where visitors can press buttons to select and crush different objects under deep-sea pressure."
+               },
+               {
+                "t": "p",
+                "h": "Interactive Ocean Depth Chart: An educational display that allows visitors to control a virtual submersible’s descent into the Puerto Rico Trench (the deepest part of the Atlantic Ocean). Users can navigate up and down to various depths, with a zoom feature that lets them focus on different elements like marine wildlife, shipwrecks (including the Titanic), and comparative depth markers such as the Eiffel Tower. The 3D display shows depth references including the deepest free-diving record (831 feet) and whale diving depths (656 feet).<br>Live Camera Connection: A webcam system connected to the Arecibo Observatory. Visitors can see themselves on one screen and people at the Arecibo Observatory on another, creating a real-time connection between locations."
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_cyber_jungle_2.webp",
+            "alt": "Toro Verde Cyber Jungle 2",
+            "w": 1080,
+            "h": 720
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "i0u0r",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_echoes_of_the_past_1.webp",
+            "alt": "Toro Verde Echoes Of The Past 1",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "g",
+            "id": "ipb08",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Portal of Ages",
+              "id": "ib54f"
+             },
+             {
+              "t": "p",
+              "h": "‘Portal Of Ages’ is a simple but engaging interactive display where visitors open a door to reveal a generative AI landscape image. Each time the door is opened, a completely new landscape appears, designed to never repeat the same image twice. The installation uses generative AI technology to create an endless variety of unique nature scenes."
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "idmxw",
+          "k": [
+           {
+            "t": "g",
+            "id": "iasej",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Shifting Grounds",
+              "id": "iaolw"
+             },
+             {
+              "t": "p",
+              "h": "‘Shifting Grounds’ features an interactive globe projection displayed on a repurposed cable spool and half-dome. This is a custom interactive display of Earth that visitors can control and explore. The installation includes day/night cycle transitions and topographical height mapping. The projection is displayed on a large cable spool from an old mine and a cut half-dome structure."
+             }
+            ]
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_shifting_grounds_1.webp",
+            "alt": "Toro Verde Shifting Grounds 1",
+            "w": 1080,
+            "h": 720
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "irl5n",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_storm_surge_1.webp",
+            "alt": "Toro Verde Storm Surge 1",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "g",
+            "id": "i3gvg",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Storm Surge",
+              "id": "iei9i"
+             },
+             {
+              "t": "p",
+              "h": "The ‘Storm Surge’ exhibit is an interactive installation that allows visitors to control precipitation levels and observe the resulting flood effects in a simulated urban environment. Visitors can see how different intensities of rainfall impact street flooding and storm surge levels in realistic scenarios."
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mpz283yetidr4",
+        "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_echoes_of_the_past_3.webp",
+          "aria": "Open image via popup 1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_echoes_of_the_past_3.webp",
+            "alt": "Toro Verde Echoes Of The Past 3",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_cyber_jungle_1.webp",
+          "aria": "Open image via popup 2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_cyber_jungle_1.webp",
+            "alt": "Toro Verde Cyber Jungle 1",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_3d_projection_mapping_doorways_shiny_floor.webp",
+          "aria": "Open image via popup 3",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_3d_projection_mapping_doorways_shiny_floor.webp",
+            "alt": "Toro Verde Puerto Rico Adventure Park 3d Projection Mapping Doorways Shiny Floor",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_oceanic_odyssey_2.webp",
+          "aria": "Open image via popup 4",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_oceanic_odyssey_2.webp",
+            "alt": "Toro Verde Oceanic Odyssey 2",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_walkways_entrance.webp",
+          "aria": "Open image via popup 5",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_walkways_entrance.webp",
+            "alt": "Toro Verde Puerto Rico Adventure Park Walkways Entrance",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_the_living_reef_1.webp",
+          "aria": "Open image via popup 6",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_the_living_reef_1.webp",
+            "alt": "Toro Verde The Living Reef 1",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_layers_of_puerto_rico_4.webp",
+          "aria": "Open image via popup 7",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_layers_of_puerto_rico_4.webp",
+            "alt": "Toro Verde Layers Of Puerto Rico 4",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_echoes_of_the_past_2.webp",
+          "aria": "Open image via popup 8",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_echoes_of_the_past_2.webp",
+            "alt": "Toro Verde Echoes Of The Past 2",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_sea_coral.webp",
+          "aria": "Open image via popup 9",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_sea_coral.webp",
+            "alt": "Toro Verde Puerto Rico Adventure Park Sea Coral",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_bay_of_light_tunnel_1.webp",
+          "aria": "Open image via popup 10",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_bay_of_light_tunnel_1.webp",
+            "alt": "Toro Verde Bay Of Light Tunnel 1",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_coral.webp",
+          "aria": "Open image via popup 11",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_coral.webp",
+            "alt": "Toro Verde Puerto Rico Adventure Park Coral",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_tropical_creatures.webp",
+          "aria": "Open image via popup 12",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_puerto_rico_adventure_park_tropical_creatures.webp",
+            "alt": "Toro Verde Puerto Rico Adventure Park Tropical Creatures",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/toro-verde-interactive-museum",
+ "path": "/projects/toro-verde-interactive-museum",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/toro-verde-interactive-museum"
+}

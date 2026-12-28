@@ -1,0 +1,835 @@
+{
+ "title": "Immersive Wellness Experience Design | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "An immersive wellness experience from Lumen and Forge turns a spa, meditation or relaxation room into a quiet projected setting, designed for the space."
+  ],
+  [
+   "og:title",
+   "Immersive Wellness Experience Design | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/wellness-spa"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "An immersive wellness experience from Lumen and Forge turns a spa, meditation or relaxation room into a quiet projected setting, designed for the space."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Wellness Experience Design | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "An immersive wellness experience from Lumen and Forge turns a spa, meditation or relaxation room into a quiet projected setting, designed for the space."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/wellness-spa",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/wellness-spa#service\",\"name\":\"Immersive Wellness Experience Design\",\"serviceType\":\"Immersive wellness experience\",\"description\":\"An immersive wellness experience from Lumen and Forge turns a spa, meditation or relaxation room into a quiet projected setting, designed for the space.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/wellness-spa\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/wellness-spa#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/wellness-spa\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Will the projectors be noisy?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They should not be. Fan noise matters most in small rooms, so we check stated sound levels and plan ventilation before choosing units.\"}},{\"@type\":\"Question\",\"name\":\"Can the room change between sessions?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. At the Capital One Venture Dome, our team managed all audiovisual elements and adapted the environment for each scheduled activity.\"}},{\"@type\":\"Question\",\"name\":\"Do guests have to watch from one spot?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. With projection across the ceiling and surrounding walls, the experience can extend beyond a single screen and fill more of the room.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/wellness-spa#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Immersive Wellness \\u0026 Spa Spaces\",\"item\":\"https://lumenandforge.com/services/projection-mapping/wellness-spa\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-wellness-spa page_id-354",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf53h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/09/b027631fe52236b6a541b533657a7600eed4d146.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Immersive Wellness Experience Design for Spas and Relaxation Rooms",
+        "id": "lf53h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Immersive Wellness Experience Design for Spas and Relaxation Rooms",
+        "id": "lf53h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf53h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf53-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf53-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf53-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf53b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A spa suite, meditation room or quiet lounge calls for a different kind of immersive experience than a stage show. Nothing should flash, hum or demand attention. Projection can still transform these rooms: the ceiling becomes a forest canopy, a wall opens onto a shoreline, and the light shifts slowly throughout a session."
+         },
+         {
+          "t": "p",
+          "h": "We design projected environments for spas, meditation spaces and relaxation rooms, from the visual content to the hardware hidden behind it. If you have a room in mind, <a href=\"/contact-us\">tell us about the space and how guests use it</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/capital_one_dome_interior_group_watching_installation-3.webp",
+        "alt": "Guests watching the projection installation inside the Capital One Venture dome",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf53-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What an immersive wellness experience needs from projection",
+        "id": "lf53b48"
+       },
+       {
+        "t": "g",
+        "id": "lf53b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "It starts with the feeling you want to create, not the projector. Are you building a calm, contemplative environment or a more energetic, interactive space? That decision influences how bright the image needs to be, how the setup handles shadows and where equipment can be placed."
+         },
+         {
+          "t": "p",
+          "h": "From there, the room becomes the canvas. The ceiling and surrounding walls can carry the imagery, allowing one setup to move from a serene forest canopy to a starry night sky without changing the physical space. Projection can bring moving imagery and atmospheric environments directly onto walls or across an entire room."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf53-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we design for a quiet room",
+        "id": "lf53b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Calm, curated lounges.</strong> A low-sensory, high-design lounge uses calming visuals, audio, haptic seating and curated environments."
+         },
+         {
+          "h": "<strong>Sound, light and scent together.</strong> Visuals, soundscapes, lighting and even scents can all be customized for a multi-sensory experience."
+         },
+         {
+          "h": "<strong>Quiet hardware.</strong> In small rooms, fan noise can break the immersion illusion, so we check stated sound levels and plan ventilation so units do not recirculate hot air."
+         },
+         {
+          "h": "<strong>Content that runs on its own.</strong> For spaces where guests come and go, content loops can repeat every few minutes. For fixed-viewing experiences, a timed show can start on the hour."
+         },
+         {
+          "h": "<strong>Ambient content.</strong> We create visually striking, ambient environments as well as character-driven stories."
+         },
+         {
+          "h": "<strong>Hardware for long operating hours.</strong> Continuous operation calls for laser light sources, sealed optics and reliable network monitoring. Sealed or filter-free optical blocks also reduce dust-related maintenance."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf53-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Spas, meditation rooms and relaxation lounges",
+        "id": "lf53b72"
+       },
+       {
+        "t": "g",
+        "id": "lf53b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Spa suites and corridors</strong> depend on light control. Controlled lighting is essential for visibility and projection clarity, and in dark, controlled rooms, higher native contrast helps imagery appear dimensional."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Meditation and quiet rooms</strong> suit slow, natural scenes. Projection can surround guests and transport them to a digital environment like a serene rainforest."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Relaxation lounges at events and resorts</strong> borrow from hospitality. We design themed lounge zones with dome architecture, ambient projections and immersive soundscapes, and these can provide a quieter, more inviting environment for wellness companies and luxury experiences."
+         },
+         {
+          "t": "p",
+          "h": "Studios built for yoga and fitness classes have their own page, as do walk-through projection rooms and healthcare and senior living spaces."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf53-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Related projects we have delivered",
+        "id": "lf53b84"
+       },
+       {
+        "t": "g",
+        "id": "lf53b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not published a spa or meditation room project. These are the nearest published projects: calm, nature-led domes and a resort installation."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/360-projection-dome-capital-one-venture\">Capital One Venture Dome</a>: With Publicis Hawkeye, 360 Labs and Pacific Domes, we projection mapped a 44-foot geodesic dome and designed its lighting and sound across four locations in Denver. It transported guests from the busy city into natural environments, with 360° projections of mountains, ski slopes and underwater scenes from four 25K-lumen projectors and our custom Domemaster server."
+           },
+           {
+            "h": "<a href=\"/projects/renaissance-esmeralda-resort-spa-palm-springs\">Renaissance Esmeralda Resort &amp; Spa</a>: For a shareholder conference at the resort, our 120-foot inflatable dome with 4K Panasonic projectors and custom content gave guests an immersive environment for networking and connection."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf53q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about wellness projection",
+        "id": "lf53q96"
+       },
+       {
+        "t": "g",
+        "id": "lf53q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf53q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will the projectors be noisy?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf53q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "They should not be. Fan noise matters most in small rooms, so we check stated sound levels and plan ventilation before choosing units.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the room change between sessions?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf53q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. At the Capital One Venture Dome, our team managed all audiovisual elements and adapted the environment for each scheduled activity.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do guests have to watch from one spot?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf53q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. With projection across the ceiling and surrounding walls, the experience can extend beyond a single screen and fill more of the room.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf53q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf53q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf53-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf53b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your immersive wellness space",
+        "id": "lf53b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us about the room, its size, how dark it can get, how long guests stay and the mood you want them to walk into. We will come back with how we would light it, what the content could show and where the hardware would go. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/wellness-spa",
+ "path": "/services/projection-mapping/wellness-spa",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/wellness-spa"
+}

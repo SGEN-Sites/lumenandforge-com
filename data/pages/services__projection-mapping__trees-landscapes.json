@@ -1,0 +1,838 @@
+{
+ "title": "Tree Projection Mapping for Gardens | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Tree projection mapping for gardens, parks and estate grounds, with content planned around leaves, branches, wind and the spot where guests will stand."
+  ],
+  [
+   "og:title",
+   "Tree Projection Mapping for Gardens | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/trees-landscapes"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Tree projection mapping for gardens, parks and estate grounds, with content planned around leaves, branches, wind and the spot where guests will stand."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Tree Projection Mapping for Gardens | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Tree projection mapping for gardens, parks and estate grounds, with content planned around leaves, branches, wind and the spot where guests will stand."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/trees-landscapes",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/trees-landscapes#service\",\"name\":\"Tree Projection Mapping for Gardens\",\"serviceType\":\"Tree projection mapping\",\"description\":\"Tree projection mapping for gardens, parks and estate grounds, with content planned around leaves, branches, wind and the spot where guests will stand.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/trees-landscapes\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/trees-landscapes#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/trees-landscapes\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can trees be projected on during the day?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not clearly. With such a fragmented surface, the projection is only clearly visible at night, when the dark sky helps create more contrast between the image and the foliage.\"}},{\"@type\":\"Question\",\"name\":\"What happens if the wind moves the branches?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Foliage is never perfectly still, so movement is part of the plan from the first scan, which we time for the calmest conditions we can get.\"}},{\"@type\":\"Question\",\"name\":\"Can guests interact with the projection?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. With skeletal tracking, depth cameras like Azure Kinect, laser pucks and infrared, guests can control projections with their bodies. Our programming and interactivity team builds those systems.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/trees-landscapes#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Tree \\u0026 Landscape Projection\",\"item\":\"https://lumenandforge.com/services/projection-mapping/trees-landscapes\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-trees-landscapes page_id-327",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf23h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban_seed_gala_projection_mapping_on_topiary.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Tree Projection Mapping for Gardens, Parks and Landscapes",
+        "id": "lf23h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Tree Projection Mapping for Gardens, Parks and Landscapes",
+        "id": "lf23h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf23h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf23-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf23-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf23-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf23b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "After dark, a garden stops being scenery and becomes a stage. Light ripples through a canopy, color climbs a trunk, and a path between hedges turns into a walk through moving art. There’s no screen to build. The trees are the canvas."
+         },
+         {
+          "t": "p",
+          "h": "We bring projection to the living parts of a site: the trees around a home, the gardens and planting of an outdoor event, the grounds of a private estate. If you have grounds you’d like to light up, <a href=\"/contact-us\">tell us about the space and the night</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_tree_projection_mapping.webp",
+        "alt": "Projection mapping on a tree at Picnic in the Alley in the Las Vegas Arts District",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf23-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How tree projection mapping works on living surfaces",
+        "id": "lf23b48"
+       },
+       {
+        "t": "g",
+        "id": "lf23b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Tree projection mapping treats foliage, trunks and planting as the projection surface, with content built for their shape rather than for a flat screen. That shape is the challenge. Even the most ordinary plants and trees do not grow into large, flat canvases; they have intricate surface textures and fine details, and constant growth and organic change affect the surface too."
+         },
+         {
+          "t": "p",
+          "h": "The one point that defines the work is the viewer's position. On a canopy, the image looks best when the viewer watches from the same perspective as the projector. Step to one side and the image will warp and scatter in the tangle of uneven branches. So we plan where guests will stand before we plan where the projectors go."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf23-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we take on for a garden or park show",
+        "id": "lf23b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>A viewing plan first.</strong> We place projectors to share the guests' line of sight, and we keep key visuals out from behind pillars, trees or street furniture that would block them."
+         },
+         {
+          "h": "<strong>Distance on our side.</strong> A larger projection distance helps reduce distortion on an uneven surface, so we look for positions that give the beam room."
+         },
+         {
+          "h": "<strong>Scans timed for still air.</strong> Trees change between scan passes, so we capture quickly and schedule scans when movement is minimal."
+         },
+         {
+          "h": "<strong>Content that suits foliage.</strong> Darker colors disappear on a dark surface because it does not reflect light, so we design with lighter colors and strong contrast."
+         },
+         {
+          "h": "<strong>Kit for the outdoors.</strong> Outdoor work needs weather-proofing and high-lumen projectors to cut through the glow around a site."
+         },
+         {
+          "h": "<strong>Lighting alongside projection.</strong> On grounds where projection carries the trees, RGB lighting can carry the gardens around them."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf23-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Single trees, gardens and open landscapes",
+        "id": "lf23b72"
+       },
+       {
+        "t": "g",
+        "id": "lf23b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>A single tree or a tree line.</strong> A specimen tree or a row along a drive makes a strong focal point. Because the image holds best from one viewpoint, these suit an arrival moment or a spot where guests gather."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Gardens and courtyards.</strong> Here projection often shares the space with walls and built features, so the content can move from a wall into the planting and back. Each type of plant takes light differently. When Klip Collective mapped Longwood Gardens for Nightscape, content that worked on some plants did not work on others, so testing on the real planting matters."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Parks and open landscapes.</strong> Larger grounds call for several projector positions working together, as at Picnic in the Alley below."
+         },
+         {
+          "t": "p",
+          "h": "Brightness and weather for open-air sites are covered on <a href=\"/services/projection-mapping/outdoor\">outdoor projection mapping</a>, and rock faces have their own page on <a href=\"/services/projection-mapping/mountains-cliffs\">mountain projection mapping</a>. Shows on the house itself are on <a href=\"/services/projection-mapping/homes-estates\">house projection mapping</a>. For images that seem to float in the air over a lake or lawn, see water screen projection and fog screen projection. City trails are on <a href=\"/services/projection-mapping/light-festivals\">light festival projection mapping</a>, and holiday shows on <a href=\"/services/projection-mapping/christmas\">Christmas projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf23-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Gardens and grounds we have lit",
+        "id": "lf23b84"
+       },
+       {
+        "t": "g",
+        "id": "lf23b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/picnic-in-the-alley-outdoor-projection-space\">Picnic in the Alley</a>, Las Vegas. For the Dress for Success fundraiser, we installed 13 projectors powered by four media servers to cover thousands of square feet of walls and foliage."
+           },
+           {
+            "h": "<a href=\"/projects/us-marines-luxury-home-projection-mapping-event\">US Marines Annual Birthday Ball</a>. For the past 4 years we have mapped the home that hosts the ball. Two projectors face the house while a third augments the surrounding trees with undulating visuals, and the team added extensive RGB lighting in the trees and gardens."
+           },
+           {
+            "h": "<a href=\"/projects/big-sur-360-projection-event\">Big Sur private party</a>, California. Alongside the dome venue, the event featured projection mapped features around the rest of the property."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf23q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about projecting onto trees",
+        "id": "lf23q96"
+       },
+       {
+        "t": "g",
+        "id": "lf23q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf23q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can trees be projected on during the day?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf23q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "Not clearly. With such a fragmented surface, the projection is only clearly visible at night, when the dark sky helps create more contrast between the image and the foliage.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What happens if the wind moves the branches?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf23q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Foliage is never perfectly still, so movement is part of the plan from the first scan, which we time for the calmest conditions we can get.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can guests interact with the projection?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf23q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. With skeletal tracking, depth cameras like Azure Kinect, laser pucks and infrared, guests can control projections with their bodies. Our <a href=\"/services/programming-and-interactivity\">programming and interactivity</a> team builds those systems.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf23q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf23q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf23-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf23b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your garden or landscape show",
+        "id": "lf23b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us photos of the trees and grounds, your event date, and where guests will walk and stand. We will come back with where the projectors can go and what the planting can carry. You can browse every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/trees-landscapes",
+ "path": "/services/projection-mapping/trees-landscapes",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/trees-landscapes"
+}

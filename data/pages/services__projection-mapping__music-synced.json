@@ -1,0 +1,841 @@
+{
+ "title": "Music Synced Projection Mapping Shows | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Music synced projection mapping for concerts, DJ sets and live shows, with visuals locked to timecode, cued to the drop or mixed live by our VJs."
+  ],
+  [
+   "og:title",
+   "Music Synced Projection Mapping Shows | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/music-synced"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Music synced projection mapping for concerts, DJ sets and live shows, with visuals locked to timecode, cued to the drop or mixed live by our VJs."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Music Synced Projection Mapping Shows | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Music synced projection mapping for concerts, DJ sets and live shows, with visuals locked to timecode, cued to the drop or mixed live by our VJs."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/music-synced",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/music-synced#service\",\"name\":\"Music Synced Projection Mapping Shows\",\"serviceType\":\"Music synced projection mapping\",\"description\":\"Music synced projection mapping for concerts, DJ sets and live shows, with visuals locked to timecode, cued to the drop or mixed live by our VJs.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/music-synced\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/music-synced#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/music-synced\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead should we book?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We recommend booking at least 8 to 12 weeks ahead for a single show, and 4 to 6 months for a multi-day festival.\"}},{\"@type\":\"Question\",\"name\":\"How long does the production take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A typical production needs 4 to 6 weeks for content creation, depending on the complexity of the visuals and the number of songs. On-site setup takes 2 to 3 days for a single stage, including rigging, calibration and testing.\"}},{\"@type\":\"Question\",\"name\":\"Can the show change from night to night?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Modular content can be swapped for different headliners or moods, and a finished show can also be looped or triggered unchanged for a multi-night run.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/music-synced#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Music-Synced Projection Shows\",\"item\":\"https://lumenandforge.com/services/projection-mapping/music-synced\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-music-synced page_id-330",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf26h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/atlanta-dome-instagram-1-denoiseai-severe-noise.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Music Synced Projection Mapping for Concerts, DJs and Live Shows",
+        "id": "lf26h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Music Synced Projection Mapping for Concerts, DJs and Live Shows",
+        "id": "lf26h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf26h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf26-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf26-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf26-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf26b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "The bass drops and the whole wall breaks apart in color. The bridge goes quiet and the stage fades to a slow drift of texture. When picture and sound land on the same beat, the audience stops watching a screen and starts feeling the song."
+         },
+         {
+          "t": "p",
+          "h": "We build projection shows that move with the music, for artists, festival stages, clubs, brand parties and holiday spectacles. If you have a set, a track or a live act in mind, <a href=\"/contact-us\">tell us about the music and the venue</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian_st_marks_square_christmas_lumen_and_forge.webp",
+        "alt": "A Lumen & Forge operator running the Christmas show at St. Mark’s Square, The Venetian",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf26-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What music synced projection mapping does for a show",
+        "id": "lf26b48"
+       },
+       {
+        "t": "g",
+        "id": "lf26b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Music synced projection mapping ties every visual cue to the audio, so the mapped surface behaves like another member of the band. The visuals are custom-created for the music, not generic loops, and they follow the song's dynamics from the loudest hit to the softest passage."
+         },
+         {
+          "t": "p",
+          "h": "The one technical point that holds it together is timecode. Our media servers synchronize the projection with the audio feed: the server receives timecode from the soundboard and fires each visual cue as the song reaches it. For live performances we can adjust on the fly, so if a guitarist extends a solo, the visuals stretch with it."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf26-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we deliver on a music show",
+        "id": "lf26b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Content built from the music.</strong> We start with the tempo, mood and narrative of each track, then design bespoke animation that follows the setlist, from high-energy bursts for dance tracks to atmospheric washes for ballads."
+         },
+         {
+          "h": "<strong>Sync and playback.</strong> We supply and program the media servers, whether the show runs on timecode, on audio triggers or on live inputs."
+         },
+         {
+          "h": "<strong>Live VJs.</strong> Our VJs can live-mix content to the music on the night, and we can work with assets your own creative team or resident VJ already produces."
+         },
+         {
+          "h": "<strong>Rigging that respects the stage.</strong> Projectors often sit behind the stage so they do not cast shadows on performers."
+         },
+         {
+          "h": "<strong>Coordination with your crew.</strong> Our event design team coordinates with lighting and sound engineers so the projection complements the rest of the production instead of competing with it."
+         },
+         {
+          "h": "<strong>A rehearsal day.</strong> We build in a rehearsal day where the artist can run through the set with the visuals and make last-minute tweaks."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf26-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Locked to a track, cued to a DJ, or mixed live",
+        "id": "lf26b72"
+       },
+       {
+        "t": "g",
+        "id": "lf26b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Timecoded shows.</strong> For a fixed piece of music, the whole show is built and rendered in advance and plays in lockstep with the track. Once the content and setup are finalized, we can loop or trigger the same show night after night."
+         },
+         {
+          "t": "p",
+          "h": "<strong>DJ sets and club nights.</strong> Here the projection has to adapt to the DJ's set rather than a fixed track. In a club we design around the moments that matter most, like the main drop, and the media server syncs content to audio triggers or live inputs as the set unfolds."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Concerts and festivals.</strong> On a festival bill, modular content can be swapped nightly to match each headliner. Outdoors, evening sets work best, because daylight washes out projection."
+         },
+         {
+          "t": "p",
+          "h": "Shows where the visuals are generated live from cameras or data are covered on <a href=\"/services/projection-mapping/real-time\">real-time projection mapping</a>, and shows that respond to guests' movement on <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a>. Add beams and fixtures with <a href=\"/services/projection-mapping/lasers-lighting\">projection mapping and laser shows</a>, or the sky with drone projection mapping shows. The animation itself is produced by our <a href=\"/services/projection-mapping/content-creation\">projection content creation</a> team. For narrative shows with the audience inside the story, see <a href=\"/services/projection-mapping/immersive-theater\">immersive theater</a>, and for seasonal spectacles see <a href=\"/services/projection-mapping/light-festivals\">light festivals</a>, <a href=\"/services/projection-mapping/christmas\">Christmas shows</a> and <a href=\"/services/projection-mapping/fourth-of-july\">Fourth of July shows</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf26-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Music shows we have produced",
+        "id": "lf26b84"
+       },
+       {
+        "t": "g",
+        "id": "lf26b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/the-venetian-holiday-show\">The Venetian Holiday Spectacular</a>, Las Vegas. Our holiday projection on the St. Marks Clock Tower was timed to live music from the Streetmosphere musical group. Because the content was processed in advance, the 17-minute show ran at the press of a button."
+           },
+           {
+            "h": "<a href=\"/projects/worlds-largest-projection-dome-miami\">The Dome in Miami</a>. For AG Entertainment's immersive nightclub, with performances from rappers and musicians, our creative team produced over an hour of custom 4K Domemaster content and VJed the entire 3-day event for over 60,000 guests. One server mixed the content while a second ran playback through twenty-four 18K lumen HD laser projectors."
+           },
+           {
+            "h": "<a href=\"/projects/360-projection-space-league-of-legends\">League of Legends All Stars afterparty</a>, Las Vegas. At Mansion 54 we cut the visuals into VJ friendly clips sized for the 360 space, and our VJs live-mixed them to the music through the night on 8 6K lumen 4K projectors."
+           },
+           {
+            "h": "<a href=\"/projects/big-sur-360-projection-event\">Big Sur private party</a>, California. Our team handled everything from building the venue itself to creating the content and VJing the event."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf26q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Planning questions for music shows",
+        "id": "lf26q96"
+       },
+       {
+        "t": "g",
+        "id": "lf26q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf26q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead should we book?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf26q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "We recommend booking at least 8 to 12 weeks ahead for a single show, and 4 to 6 months for a multi-day festival.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How long does the production take?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf26q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A typical production needs 4 to 6 weeks for content creation, depending on the complexity of the visuals and the number of songs. On-site setup takes 2 to 3 days for a single stage, including rigging, calibration and testing.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the show change from night to night?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf26q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Modular content can be swapped for different headliners or moods, and a finished show can also be looped or triggered unchanged for a multi-night run.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf26q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf26q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf26-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf26b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Put your music on the walls",
+        "id": "lf26b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the setlist or track, the venue, the date, and who controls sound and lighting on the night. We will come back with how the show syncs and what it takes to build. Browse every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to get started."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/music-synced",
+ "path": "/services/projection-mapping/music-synced",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/music-synced"
+}

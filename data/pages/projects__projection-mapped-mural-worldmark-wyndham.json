@@ -1,0 +1,608 @@
+{
+ "title": "Animated Projection Mural for Hotel Lobby | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Permanent projection mapping installation at Worldmark by Wyndham in Anaheim that layers custom animation, from meteor showers to spotlights, over a mural."
+  ],
+  [
+   "og:title",
+   "Animated Projection Mural for Hotel Lobby | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Permanent projection mapping installation at Worldmark by Wyndham in Anaheim that layers custom animation, from meteor showers to spotlights, over a mural."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Animated Projection Mural for Hotel Lobby | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Permanent projection mapping installation at Worldmark by Wyndham in Anaheim that layers custom animation, from meteor showers to spotlights, over a mural."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham#project\",\"name\":\"Worldmark By Wyndham - A Dynamic Art Installation\",\"description\":\"Permanent projection mapping installation at Worldmark by Wyndham in Anaheim that layers custom animation, from meteor showers to spotlights, over a mural.\",\"url\":\"https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_view_flowers.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping#service\",\"name\":\"Projection Mapping Services\"}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Project Worldmark By Wyndham - A Dynamic Art Installation\",\"item\":\"https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-projection-mapped-mural-worldmark-wyndham page_id-13",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "/sites/sgen_lumenandforge_com/uploads/2026/04/6167438-hd_1920_1080_24fps.mp4",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/1047646189?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_logo_white.webp",
+      "alt": "Worldmark By Wyndham Logo White",
+      "w": 587,
+      "h": 369
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/us-marines-luxury-home-projection-mapping-event\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/chabad-of-summerlin-chanukah\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "iwjen5",
+      "k": [
+       {
+        "t": "ol",
+        "k": [
+         {
+          "h": "<a href=\"/\">Home</a>"
+         },
+         {
+          "h": "/<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "/Project Worldmark By Wyndham - A Dynamic Art Installation"
+         }
+        ],
+        "c": "sg-breadcrumb"
+       },
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Worldmark By Wyndham - A Dynamic <br> Art Installation",
+        "id": "ijh9o7"
+       },
+       {
+        "t": "p",
+        "h": "We had the opportunity to create a vibrant projection mural at the Worldmark by Wyndham hotel in Anaheim. Lumen &amp; Forge collaborated with Master Graffiti Artist, Robert Gomez, to combine his still art murals with our immersive digital content. Using our projection mapping systems, we turned his painting into a live mural for Guests to enjoy year-round at the new permanent installation."
+       },
+       {
+        "t": "g",
+        "id": "comp_mogvastuu31hp",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_astronaut-1.webp",
+        "k": []
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Out of This World - Wyndham's Animated Mural",
+        "id": "igebs"
+       },
+       {
+        "t": "g",
+        "id": "im3ob",
+        "k": [
+         {
+          "t": "p",
+          "h": "The projection mural is a permanent immersive installation located in the lobby of the Wordmark by Wyndham hotel in Anaheim. The team set up a total of four projectors with two on either side in order to create seamless projection mapped visuals. The multi-projector setup enabled us to perfectly edge blend the projection and align our custom visuals with the mural . The painting created by Robert Gomez of Blank Canvas LA is titled, “Out of this World”, which features astronauts in space over a Hollywood skyline. The title was named in homage to how the hotel’s Guests describe their experience staying at the Wyndham."
+         },
+         {
+          "t": "p",
+          "h": "We created custom content to bring Robert’s art to life. Some of our scenes include spotlights highlighting the Hollywood sign, a meteor shower over the landscape and even the classic man fishing on the moon."
+         },
+         {
+          "t": "p",
+          "h": "Robert Gomez embodies Southern California’s diverse culture that has influenced the world, including graffiti street art, Hollywood, beaches, palm trees, and a magical allure that’s impossible to find elsewhere. Whimsical depictions of Disney’s Mickey &amp; Minnie Mouse were also featured around the hotel, continuing with the Disneyland themed decor that is ever present around Anaheim."
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "comp_mogtat70lst39",
+        "k": [
+         {
+          "t": "g",
+          "c": "masonry-gallery",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/worldmark_by_wyndham_street_view_flowers.webp",
+            "alt": "Image 1",
+            "w": 1080,
+            "h": 720,
+            "c": "item item-1"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/projection_mapping_art_covid_mask_wyndham_disney_anaheim.webp",
+            "alt": "Image 2",
+            "w": 1080,
+            "h": 720,
+            "c": "item item-2"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/art_walk_alley_at_the_wyndham_hotel_anaheim.webp",
+            "alt": "Image 3",
+            "w": 1080,
+            "h": 720,
+            "c": "item item-3"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/outside_anaheim_city_street_worldmark_by_wyndham-1.webp",
+            "alt": "Image 4",
+            "w": 1080,
+            "h": 720,
+            "c": "item item-4"
+           }
+          ]
+         },
+         {
+          "t": "btn",
+          "h": "×",
+          "x": 1,
+          "c": "mg-lightbox"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham",
+ "path": "/projects/projection-mapped-mural-worldmark-wyndham",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/projection-mapped-mural-worldmark-wyndham"
+}

@@ -1,0 +1,3003 @@
+{
+ "title": "Interactive Experience Programming | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Lumen and Forge designs, builds and deploys interactive installations, from concept to on-site support, with RFID, skeletal tracking and lead capture."
+  ],
+  [
+   "og:title",
+   "Interactive Experience Programming | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/programming-and-interactivity"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Lumen and Forge designs, builds and deploys interactive installations, from concept to on-site support, with RFID, skeletal tracking and lead capture."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Interactive Experience Programming | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Lumen and Forge designs, builds and deploys interactive installations, from concept to on-site support, with RFID, skeletal tracking and lead capture."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/programming-and-interactivity",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/programming-and-interactivity#service\",\"name\":\"Programming \\u0026 Interactivity\",\"serviceType\":\"Programming and interactivity\",\"description\":\"We engineer the technology that powers interaction, from custom software to sensors and real-time control, turning audiences into participants instead of spectators.\",\"url\":\"https://lumenandforge.com/services/programming-and-interactivity\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"United States\"}}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Programming \\u0026 Interactivity\",\"item\":\"https://lumenandforge.com/services/programming-and-interactivity\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-programming-and-interactivity page_id-154",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mogr844w7mxiy",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/image-7.png",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mogr844w0be83",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mpnqezrfit5js",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/services\">Services</a>"
+           },
+           {
+            "h": "/Programming &amp; Interactivity"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Programming &amp; Interactivity",
+          "id": "i8xe"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "marquee-track",
+        "k": [
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "Projection Mapping",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Interactive Touch Tables",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Skeletal Tracking",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "RFID &amp; NFC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Camera Portals",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "4D Effects",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Sensor-Triggered Tunnels",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Multi-Screen Leaderboards",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Product Configurators",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Live Compositing",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "Projection Mapping",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Interactive Touch Tables",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Skeletal Tracking",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "RFID &amp; NFC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Camera Portals",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "4D Effects",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Sensor-Triggered Tunnels",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Multi-Screen Leaderboards",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Product Configurators",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Live Compositing",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "Projection Mapping",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Interactive Touch Tables",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Skeletal Tracking",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "RFID &amp; NFC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Camera Portals",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "4D Effects",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Sensor-Triggered Tunnels",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Multi-Screen Leaderboards",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Product Configurators",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Live Compositing",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "Projection Mapping",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Interactive Touch Tables",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Skeletal Tracking",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "RFID &amp; NFC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Camera Portals",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "4D Effects",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Sensor-Triggered Tunnels",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Multi-Screen Leaderboards",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Product Configurators",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Live Compositing",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "Projection Mapping",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Interactive Touch Tables",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Skeletal Tracking",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "RFID &amp; NFC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Camera Portals",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "4D Effects",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Sensor-Triggered Tunnels",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Multi-Screen Leaderboards",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Product Configurators",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Live Compositing",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "marquee-group",
+          "k": [
+           {
+            "t": "p",
+            "h": "Projection Mapping",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Interactive Touch Tables",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Skeletal Tracking",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "RFID &amp; NFC",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Camera Portals",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "4D Effects",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Sensor-Triggered Tunnels",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Multi-Screen Leaderboards",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Product Configurators",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           },
+           {
+            "t": "p",
+            "h": "Live Compositing",
+            "c": "marquee-item"
+           },
+           {
+            "t": "p",
+            "h": "|",
+            "c": "sep"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogrp6mr16una",
+    "k": [
+     {
+      "t": "g",
+      "id": "i8wtv",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mogs31662lex7",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Immersive Storytelling That Engages",
+          "id": "i3g92",
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "i601f",
+          "k": [
+           {
+            "t": "p",
+            "h": "Immersive storytelling demands a distinct approach compared to traditional animation, inviting audiences to become active participants in the narrative. From character-driven tales to visually striking, ambient environments, we excel at weaving engaging narratives that mesmerize viewers, often integrating interactive technology with the help of Unreal Engine, Notch, TouchDesigner &amp; more.",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "This enables viewers to influence the storyline and deepen their connection with the experience. Our collaborative process begins by identifying the visual aesthetic, tone, and format through storyboards and moodboards. After concepts are honed, we leverage our vast toolkit &amp; rockstar creatives to deliver world-class animations once only achievable by the biggest studios and budgets.",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "i37ro",
+        "k": [
+         {
+          "t": "g",
+          "id": "iir4g",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_mogs1vb1e16af",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Experiences people reach out and touch",
+              "id": "ijf2e"
+             },
+             {
+              "t": "p",
+              "h": "Experts in large format, immersive &amp; 360 Animated Content and Storytelling",
+              "c": "sgb-component sgb-component-heading",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "We build interactive installations where audiences don't just watch -- they steer, tap, throw, move, and become part of the story. Projection mapping, touch tables, body tracking, and real-time visuals, engineered to feel like magic."
+             },
+             {
+              "t": "p",
+              "h": "CONTACT US AND LET US BRING YOUR VISION TO LIFE. NO PROJECT IS TOO BIG.",
+              "c": "sgb-component sgb-component-heading",
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "id": "ify7",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#io877\">Take A Look</a>",
+              "c": "sgb-component sgb-component-cta",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mogw3hup43ilt\">Capabilities</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"#irfgj\">Projects</a>",
+              "c": "sgb-component sgb-component-cta",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mq7oxh6ntzof2\">View Case Studies</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "table",
+          "rows": [
+           [
+            {
+             "h": "DISCIPLINE"
+            },
+            {
+             "h": "Interactive Design &amp; Programming"
+            }
+           ],
+           [
+            {
+             "h": "PLATFORMS"
+            },
+            {
+             "h": "Unreal · Touch Designer · Notch"
+            }
+           ],
+           [
+            {
+             "h": "BASED IN"
+            },
+            {
+             "h": "Las Vegas, Nevada"
+            }
+           ],
+           [
+            {
+             "h": "FEATURED TECH"
+            },
+            {
+             "h": "RFID · Skeletal Tracking · 4D FX"
+            }
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "c": "stats",
+    "k": [
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "50+",
+        "c": "number"
+       },
+       {
+        "t": "p",
+        "h": "INTERACTIVE INSTALLATIONS<br> SHIPPED TO DATE",
+        "c": "label"
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "8/8",
+        "c": "number"
+       },
+       {
+        "t": "p",
+        "h": "CORE INTERACTIVITY PLATFORMS<br> BUILT IN-HOUSE",
+        "c": "label"
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "1.2M",
+        "c": "number"
+       },
+       {
+        "t": "p",
+        "h": "GUEST INTERACTIONS TRACKED<br> ACROSS ACTIVATIONS",
+        "c": "label"
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "stat",
+      "k": [
+       {
+        "t": "p",
+        "h": "100%",
+        "c": "number"
+       },
+       {
+        "t": "p",
+        "h": "DESIGNED, BUILT &amp; DEPLOYED<br> UNDER ONE ROOF",
+        "c": "label"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogw3hup43ilt",
+    "k": [
+     {
+      "t": "g",
+      "id": "i9lll",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "The magic isn't one piece of tech. It's the combination.",
+        "id": "i56gg"
+       },
+       {
+        "t": "p",
+        "h": "Most installations you've seen are a single screen, a single projector, a single effect. Ours are three things working together -- and the result is always greater than the sum of the parts."
+       },
+       {
+        "t": "g",
+        "id": "izip2",
+        "k": [
+         {
+          "t": "g",
+          "id": "ik9aj",
+          "k": [
+           {
+            "t": "p",
+            "h": "A — Hybrid by design",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Layered, Not Stacked",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Projection + touchscreen + infographic. Body tracking + real-time visuals + physical props. We layer technologies so each experience feels unlike anything else on the floor."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "i4zxi",
+          "k": [
+           {
+            "t": "p",
+            "h": "B — Built to be played with",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Stop traffic, don't broadcast at it",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Projection + touchscreen + infographic. Body tracking + real-time visuals + physical props. We layer technologies so each experience feels unlike anything else on the floor."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "irodq",
+          "k": [
+           {
+            "t": "p",
+            "h": "C — Edutainment",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Teach, configure, capture -- at once",
+            "c": "sgb-component sgb-component-heading"
+           },
+           {
+            "t": "p",
+            "h": "Projection + touchscreen + infographic. Body tracking + real-time visuals + physical props. We layer technologies so each experience feels unlike anything else on the floor."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq7oxh6ntzof2",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mq7oxh6pthjoi",
+      "k": [
+       {
+        "t": "g",
+        "id": "iua57",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Eight platforms. Infinite permutations.",
+          "id": "if0bh"
+         },
+         {
+          "t": "p",
+          "h": "Each is a starting point, not a finished product. We mix, match, and customize to match your brand story, your audience, and your physical space."
+         },
+         {
+          "t": "g",
+          "c": "cap-list",
+          "k": [
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "01 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Interactive 3D Projection Mapping"
+               },
+               {
+                "t": "p",
+                "h": "Cutaway exploration Product showcase Self-guided touch",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Physical objects become living canvases. Tap a touchscreen, and the object in front of you transforms -- wireframes expose internal components, systems animate, cutaways tell the story. Detailed geometry tracked precisely, driven by custom interaction logic, shipped in a rolling enclosure that opens and closes for every show.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "02 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Product Configurators"
+               },
+               {
+                "t": "p",
+                "h": "Unreal Engine Millions of combos Data capture",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Real-time interfaces with millions of combinations. Users build, paint, spec, and save -- walking away with a branded digital or physical takeaway while you walk away with their data. We've done cars, liveries, apparel; Jeeps with Mopar parts is next.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "03 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Multi-Player Touch Tables"
+               },
+               {
+                "t": "p",
+                "h": "Up to 4 players Leaderboards RFID / NFC",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Four-screen Unreal Engine games networked with shared leaderboards. Modular scenarios you can swap or add to between campaigns. Add RFID pucks for physical-object interaction on the table surface -- placement and proximity drive behavior.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "04 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Choose-Your-Adventure Journeys"
+               },
+               {
+                "t": "p",
+                "h": "Branching narratives Player + audience screens QR takeaway",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Two-screen story experiences where one user plays and a crowd watches the outcome above. Scoring and consequences are fully tunable -- outcomes can skew brand-positive, teach via consequence, or reward only the bold.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "05 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Interactive Video Sliders"
+               },
+               {
+                "t": "p",
+                "h": "Encoder-synced video Modular / transportable Up to 8 ft",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "A monitor on a physical track becomes an X-ray you drag across a car, a product, or a scene. Touchpoints reveal video, graphics, or deeper content at key stops. Optional rear-facing secondary display and camera-behind-screen variants.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "06 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Motion &amp; Body Tracking"
+               },
+               {
+                "t": "p",
+                "h": "Depth cameras Laser pucks Infrared arrays",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Azure Kinect, skeletal tracking, laser pucks, and infrared let guests control projections with their bodies -- grow trees, trigger supernovas, paint walls, steer avatars. We pick the tracking method based on the space and the story.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "07 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "Camera Portals &amp; Live Composites"
+               },
+               {
+                "t": "p",
+                "h": "Real-time ingest Face / skeleton capture Generative backgrounds",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Open a door, get composited into the scene. Stand on a mark, see yourself on the moon. Real-time camera ingest merged with generated visuals -- the audience becomes the content, and the content is always new.",
+              "c": "body"
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "cap-",
+            "k": [
+             {
+              "t": "p",
+              "h": "08 / 08",
+              "c": "num"
+             },
+             {
+              "t": "g",
+              "c": "title",
+              "k": [
+               {
+                "t": "h",
+                "l": 3,
+                "h": "4D &amp; Environmental Effects"
+               },
+               {
+                "t": "p",
+                "h": "Wind / haze / rumble Auto photo capture Email &amp; SMS delivery",
+                "c": "tags"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Add 150 MPH wind, haze, rumble, scent, and temperature to digital visuals. We've paired steering-wheel sims with wind blasters and auto-capture cameras -- cheeks flapping, souvenir photo emailed, four experiences folded into one.",
+              "c": "body"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "ifi80k",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Built, shipped, and shown",
+          "id": "iyq9rw"
+         },
+         {
+          "t": "p",
+          "h": "Every installation below combines at least two interactive technologies. Tile through to see production details, technical stack, and measured guest engagement."
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8rcv9pzkoka",
+        "c": "cap-grid",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mq8rcva3oo5jd",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "01 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Interactive 3D Projection Mapping",
+            "id": "igxeb"
+           },
+           {
+            "t": "g",
+            "id": "i7c2f",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Cutaway exploration"
+             },
+             {
+              "t": "p",
+              "h": "Product showcase"
+             },
+             {
+              "t": "p",
+              "h": "Self-guided touch"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8rcvanvrffh",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "02 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Product Configurators",
+            "id": "iob4a"
+           },
+           {
+            "t": "g",
+            "id": "ivfd3",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Unreal Engine"
+             },
+             {
+              "t": "p",
+              "h": "Millions of combos"
+             },
+             {
+              "t": "p",
+              "h": "Data capture"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8rcvaxbkahl",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "03 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Multi-Player Touch Tables",
+            "id": "i0ttf"
+           },
+           {
+            "t": "g",
+            "id": "il5xe",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Up to 4 players"
+             },
+             {
+              "t": "p",
+              "h": "Leaderboards"
+             },
+             {
+              "t": "p",
+              "h": "RFID / NFC"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8rcvb6kxrm6",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "04 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Choose-Your-Adventure Journeys",
+            "id": "i7xe1"
+           },
+           {
+            "t": "g",
+            "id": "i4e5c",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Branching narratives"
+             },
+             {
+              "t": "p",
+              "h": "Player + audience screens"
+             },
+             {
+              "t": "p",
+              "h": "QR takeaway"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8rcvbeqvxf9",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "05 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Interactive Video Sliders",
+            "id": "iqgog"
+           },
+           {
+            "t": "g",
+            "id": "iv9gk",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Encoder-synced video"
+             },
+             {
+              "t": "p",
+              "h": "Modular / transportable"
+             },
+             {
+              "t": "p",
+              "h": "Up to 8 ft"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8rcvbm2euch",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "06 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Motion &amp; Body Tracking",
+            "id": "iya87"
+           },
+           {
+            "t": "g",
+            "id": "iu8jz",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Depth cameras"
+             },
+             {
+              "t": "p",
+              "h": "Laser pucks"
+             },
+             {
+              "t": "p",
+              "h": "Infrared arrays"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8rcvbtgtnfq",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "07 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Camera Portals &amp; Live Composites",
+            "id": "iu8ei"
+           },
+           {
+            "t": "g",
+            "id": "io2wt1",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Real-time ingest"
+             },
+             {
+              "t": "p",
+              "h": "Face / skeleton capture"
+             },
+             {
+              "t": "p",
+              "h": "Generative backgrounds"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8rcvc0bqhnp",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "08 / 08",
+            "c": "sgb-component num sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "4D &amp; Environmental Effects",
+            "id": "i670yr"
+           },
+           {
+            "t": "g",
+            "id": "i6tk8f",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Wind / haze / rumble"
+             },
+             {
+              "t": "p",
+              "h": "Auto photo capture"
+             },
+             {
+              "t": "p",
+              "h": "Email &amp; SMS delivery"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "ewrwrd",
+        "c": "cap-grid",
+        "k": [
+         {
+          "t": "g",
+          "id": "ingjj1",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "01 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Interactive 3D Projection Mapping",
+            "id": "iu5maj",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "ie3zuy",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Cutaway exploration",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Product showcase",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Self-guided touch",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "iw1gcs",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "02 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Product Configurators",
+            "id": "ihqelb",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "ijtkxw",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Unreal Engine",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Millions of combos",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Data capture",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "i1ikwz",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "03 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Multi-Player Touch Tables",
+            "id": "ijxk82",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "i5to7l",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Up to 4 players",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Leaderboards",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "RFID / NFC",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "i81bi6",
+          "c": "cap-card",
+          "k": [
+           {
+            "t": "p",
+            "h": "04 / 08",
+            "c": "sgb-component num sgb-component-heading",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Choose-Your-Adventure Journeys",
+            "id": "i2l5mf",
+            "x": 1
+           },
+           {
+            "t": "g",
+            "id": "ikwsgp",
+            "c": "spec",
+            "k": [
+             {
+              "t": "p",
+              "h": "Branching narratives",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "Player + audience screens",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "QR takeaway",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq8tqn6qeaufk",
+    "c": "s stack tech-stack-sec",
+    "k": [
+     {
+      "t": "g",
+      "id": "ikp0fl",
+      "k": [
+       {
+        "t": "h",
+        "l": 4,
+        "h": "Under the hood",
+        "id": "ihdiqi"
+       },
+       {
+        "t": "p",
+        "h": "We stay platform-agnostic so we can reach for whatever delivers the best guest experience. Here's what's currently in rotation on our bench."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "comp_mq8tqn6sunjzg",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mq8tqn6wgy4z9",
+        "c": "section-lead",
+        "k": [
+         {
+          "t": "p",
+          "h": "04 Tech Stack",
+          "c": "sgb-component kicker sgb-component-heading",
+          "x": 1
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn7apf8ye",
+          "c": "lead-body",
+          "k": [
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Under the hood.",
+            "id": "ilby6k",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "We stay platform-agnostic so we can reach for whatever delivers the best guest experience. Here's what's currently in rotation on our bench.",
+            "c": "sgb-component sub sgb-component-text",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8tqn7jjxuqj",
+        "c": "stack-grid",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mq8tqn7njrvce",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Real-Time Engines",
+            "id": "i29b4k"
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Unreal EngineConfigurators, games, cinematic visuals"
+             },
+             {
+              "h": "Touch DesignerGenerative visuals, signal routing"
+             },
+             {
+              "h": "NotchReal-time VFX &amp; tracking integration"
+             },
+             {
+              "h": "ResolumeLive camera effects &amp; comping"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn7vsxt6m",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Projection Tools",
+            "id": "isqu1a"
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "VertexHigh-fidelity object tracking"
+             },
+             {
+              "h": "MadMapperSurface mapping &amp; playback"
+             },
+             {
+              "h": "OSC PilotCustom interaction triggers"
+             },
+             {
+              "h": "DisguiseShow control &amp; media servers"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn83t2fhj",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Sensing &amp; Tracking",
+            "id": "iq0mjp"
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Azure KinectSkeletal &amp; depth tracking"
+             },
+             {
+              "h": "Infrared arraysCostume &amp; object tracking"
+             },
+             {
+              "h": "Laser pucksAny surface becomes touch"
+             },
+             {
+              "h": "RFID / NFCPersistent guest profiles"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8tqn8bmaedi",
+          "c": "stack-card",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "// Capture &amp; Delivery",
+            "id": "icufcf"
+           },
+           {
+            "t": "ul",
+            "k": [
+             {
+              "h": "Wired &amp; optical encodersPhysical-to-digital sync"
+             },
+             {
+              "h": "Kiosk printersAutomated physical takeaways"
+             },
+             {
+              "h": "QR + digital lockersEmail / text delivery"
+             },
+             {
+              "h": "Privacy auto-switchSafe data entry on the floor"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "iqb6q8",
+    "k": [
+     {
+      "t": "h",
+      "l": 3,
+      "h": "From brief to booth four stages",
+      "id": "iosael"
+     },
+     {
+      "t": "p",
+      "h": "The same workflow whether you're launching a flagship activation or a single interactive kiosk."
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq8xaaeu35366",
+    "c": "s process-sec",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mq8xaaeyhdaeq",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mq8xaafafrg78",
+        "c": "section-lead",
+        "k": [
+         {
+          "t": "p",
+          "h": "05 Process",
+          "c": "sgb-component kicker sgb-component-heading",
+          "x": 1
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "From brief to booth —<br>four stages.",
+          "id": "ick7n9",
+          "x": 1,
+          "c": "lead-body"
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "The same workflow whether you're launching a flagship activation or a single interactive kiosk.",
+        "x": 1,
+        "c": "sub-"
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8xaag5hntkk",
+        "c": "process-grid",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mq8xaag995b0n",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "01 / Concept",
+            "c": "sgb-component n sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Start with the feeling",
+            "id": "i3i3jb"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Start with the feeling.",
+            "id": "ivoqel",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "We start with the story you want your audience to leave with, then work backwards to the technology that delivers it. No tech for tech's sake."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8xaaglr6yl8",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "02 / Prototype",
+            "c": "sgb-component n sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Prove it in the shop.",
+            "id": "itg3zw",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Prove it in the shop",
+            "id": "ihaf0s"
+           },
+           {
+            "t": "p",
+            "h": "Rapid proof-of-concept in-house. You see the interaction working before we commit to a full build -- not after."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8xaagyh5eg4",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "03 / Build",
+            "c": "sgb-component n sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "One roof, one team.",
+            "id": "in8gya",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "One roof, one team",
+            "id": "io4c6r"
+           },
+           {
+            "t": "p",
+            "h": "Fabrication, software, content, and show control all under one roof -- so the pieces actually fit together when they meet on stage."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8xaah9ssdl6",
+          "c": "process-step",
+          "k": [
+           {
+            "t": "p",
+            "h": "04 / Deploy",
+            "c": "sgb-component n sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 4,
+            "h": "Powered on. Supported.",
+            "id": "i3j7uj",
+            "x": 1
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Powered on. Supported",
+            "id": "iw32q7"
+           },
+           {
+            "t": "p",
+            "h": "On-site or fully remote. Pre-configured machines ship ready to power on. We're there when the lights go up, on-call the whole run."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "i20i8d42343",
+    "c": "cap-grid",
+    "k": [
+     {
+      "t": "g",
+      "id": "i0rpjg",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "01 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Interactive 3D Projection Mapping",
+        "id": "ijocui",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "it0wqi",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Cutaway exploration",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Product showcase",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Self-guided touch",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "isrxmj",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "02 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Product Configurators",
+        "id": "ii2ie5",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "iljs2j",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Unreal Engine",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Millions of combos",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Data capture",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "i3r7v1",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "03 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Multi-Player Touch Tables",
+        "id": "iyhx7h",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "i3h5w4",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Up to 4 players",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Leaderboards",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "RFID / NFC",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "ijuvdu",
+      "c": "cap-card",
+      "k": [
+       {
+        "t": "p",
+        "h": "04 / 08",
+        "c": "sgb-component num sgb-component-heading",
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Choose-Your-Adventure Journeys",
+        "id": "iret4i",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "iej8vj",
+        "c": "spec",
+        "k": [
+         {
+          "t": "p",
+          "h": "Branching narratives",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "Player + audience screens",
+          "x": 1
+         },
+         {
+          "t": "p",
+          "h": "QR takeaway",
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_mq8ydkj3kqlgg",
+    "c": "s takeaways-sec",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mq8ylxatgok36",
+      "k": [
+       {
+        "t": "h",
+        "l": 4,
+        "h": "Every interaction can be a lead",
+        "id": "ipqxdi"
+       },
+       {
+        "t": "p",
+        "h": "Brands don't just want engagement -- they want the data. We design capture into the experience, not bolted on top."
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8ylxb0nbeu4",
+        "c": "section-lead",
+        "k": [
+         {
+          "t": "p",
+          "h": "06 Takeaways &amp; Data",
+          "c": "sgb-component kicker sgb-component-heading",
+          "x": 1
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Every interaction<br>can be a lead.",
+          "id": "i18lzw",
+          "x": 1,
+          "c": "lead-body"
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "p",
+        "h": "Brands don't just want engagement — they want the data. We design capture into the experience, not bolted on top.",
+        "x": 1,
+        "c": "sub-"
+       },
+       {
+        "t": "g",
+        "id": "comp_mq8ylxcl6h8p5",
+        "c": "takeaway",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mq8ylxcskwfsp",
+          "c": "tk-block tk-block-first",
+          "k": [
+           {
+            "t": "p",
+            "h": "A — Digital Takeaways",
+            "c": "sgb-component kicker sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Scan, enter ID, walk away with a personalized result",
+            "id": "i744da"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Scan, enter ID, walk away with a personalized result.",
+            "id": "iyq1ij",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "A universal QR and randomly generated ID pulls up each guest's configuration, score, or image. Fully branded, delivered clean, trackable end-to-end. Works great for leaderboard reveals and post-show CRM triggers."
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_mq8ylxdjmpswk",
+          "c": "tk-block",
+          "k": [
+           {
+            "t": "p",
+            "h": "B — Physical Takeaways",
+            "c": "sgb-component kicker sgb-component-heading"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Automated kiosk printers deliver in seconds",
+            "id": "ialvyz"
+           },
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Automated kiosk printers deliver in seconds.",
+            "id": "i3ymiw",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "Trigger a print on a configurator save, a photo capture, or a quiz result. Add email or SMS capture as the trigger, and you've converted a moment of delight into a named lead. No human required."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_6b31babd8133d",
+    "c": "section",
+    "k": [
+     {
+      "t": "g",
+      "c": "lf-evt",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Interactive Projection Mapping by Event Type"
+       },
+       {
+        "t": "p",
+        "h": "Planning a specific kind of event? Each guide below covers how we approach it."
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/interactive-projection-mapping-brand-activations\">Brand Activations</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-concerts-music-festivals\">Concerts &amp; Music Festivals</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-corporate-events-keynotes\">Corporate Events &amp; Keynotes</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-galas-award-shows\">Galas &amp; Award Shows</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-holiday-new-years-eve-shows\">Holiday &amp; New Year's Eve Shows</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-museum-gallery-exhibits\">Museum &amp; Gallery Exhibits</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-nightlife-club-installations\">Nightlife &amp; Club Installations</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-product-launches\">Product Launches</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-retail-storefront-displays\">Retail &amp; Storefront Displays</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-sporting-events-fan-zones\">Sporting Events &amp; Fan Zones</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-trade-shows-conventions\">Trade Shows &amp; Conventions</a>"
+         },
+         {
+          "h": "<a href=\"/interactive-projection-mapping-weddings-private-events\">Weddings &amp; Private Events</a>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "c": "napkin-cta",
+    "k": [
+     {
+      "t": "g",
+      "c": "cta-inner",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Got an idea on a napkin? <br> We've probably prototyped it."
+       },
+       {
+        "t": "g",
+        "c": "cta-",
+        "k": [
+         {
+          "t": "p",
+          "h": "Tell us what you want your audience to feel. We'll tell you which combination of screens, sensors, and surfaces gets them there."
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\"> Start a project ↗ </a> <a href=\"/services/tradeshow-technologies\"> Tradeshow Tech </a>",
+          "c": "cta-btns"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/programming-and-interactivity",
+ "path": "/services/programming-and-interactivity",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/programming-and-interactivity"
+}

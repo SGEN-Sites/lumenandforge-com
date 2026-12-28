@@ -1,0 +1,1122 @@
+{
+ "title": "Immersive Experience Services in Las Vegas | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Explore turnkey immersive services from Lumen and Forge: projection domes, building and object projection mapping, interactive installs and custom content."
+  ],
+  [
+   "og:title",
+   "Immersive Experience Services in Las Vegas | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Explore turnkey immersive services from Lumen and Forge: projection domes, building and object projection mapping, interactive installs and custom content."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Experience Services in Las Vegas | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Explore turnkey immersive services from Lumen and Forge: projection domes, building and object projection mapping, interactive installs and custom content."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"@id\":\"https://lumenandforge.com/services#list\",\"name\":\"Services\",\"url\":\"https://lumenandforge.com/services\",\"numberOfItems\":6,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/dome-projection#service\",\"name\":\"Dome Projection Systems\",\"url\":\"https://lumenandforge.com/services/dome-projection\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/event-and-project-design#service\",\"name\":\"Event and Project Design\",\"url\":\"https://lumenandforge.com/services/event-and-project-design\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/animation-visual-storytelling#service\",\"name\":\"Animation \\u0026 Visual Storytelling\",\"url\":\"https://lumenandforge.com/services/animation-visual-storytelling\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping#service\",\"name\":\"Projection Mapping\",\"url\":\"https://lumenandforge.com/services/projection-mapping\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/programming-and-interactivity#service\",\"name\":\"Programming \\u0026 Interactivity\",\"url\":\"https://lumenandforge.com/services/programming-and-interactivity\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}},{\"@type\":\"ListItem\",\"position\":6,\"item\":{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/tradeshow-technologies#service\",\"name\":\"Tradeshow Technology\",\"url\":\"https://lumenandforge.com/services/tradeshow-technologies\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-services page_id-12",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mogfekkpk0xez",
+    "k": [
+     {
+      "t": "g",
+      "id": "ia64",
+      "k": [
+       {
+        "t": "ol",
+        "k": [
+         {
+          "h": "<a href=\"/\">Home</a>"
+         },
+         {
+          "h": "/Services"
+         }
+        ],
+        "c": "sg-breadcrumb"
+       },
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Services",
+        "id": "ilbl"
+       },
+       {
+        "t": "p",
+        "h": "View our range of services"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_msh2lah4a76pt",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_msh2lah5wjbyy",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_msh2lah6igdj1",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_msh2lah7mrhg3",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/dome-projection-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31babadf2e4",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Dome Projection Systems",
+              "id": "ipmoc"
+             },
+             {
+              "t": "p",
+              "h": "Our geodesic and inflatable domes feature ultra-high resolution spherical screens, live-playback systems, and fully portable components, built to deploy anywhere, at any scale."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/dome-projection\">Dome Projection</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_msh2lahavuea4",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/event-project-design-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31babadf2eb",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Event and Project Design",
+              "id": "ix6pz"
+             },
+             {
+              "t": "p",
+              "h": "From early-stage renders to full event architecture, we design the entire experience, not just the visuals."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/event-and-project-design\">Event Design</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "comp_msh2lahckr1aj",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_msh2lahesu7nq",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/animation-visual-storytelling-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31babadf2f5",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Animation &amp; Visual Storytelling",
+              "id": "ilykd"
+             },
+             {
+              "t": "p",
+              "h": "Our in-house animation team creates custom 3D content built specifically for immersive formats, content designed not just to fill a screen, but to transform a space."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/animation-visual-storytelling\">Animation</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "comp_msh2lahgjfzcb",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/projection-mapping-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31babadf2fb",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Projection Mapping",
+              "id": "i091e"
+             },
+             {
+              "t": "p",
+              "h": "We turn any surface into a canvas. Buildings, stages, vehicles, sculptures: we use advanced 3D mapping techniques to make the physical world reshape itself in real time."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "ie12i",
+        "k": [
+         {
+          "t": "g",
+          "id": "icbbj",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/programming-interactivity_sq-v2.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31babadf302",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Programming &amp; Interactivity",
+              "id": "i3mea"
+             },
+             {
+              "t": "p",
+              "h": "We engineer the technology that powers interaction, from custom software to sensors and real-time control, turning audiences into participants instead of spectators."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/programming-and-interactivity\">Interactivity</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "i6dtk",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/tradeshow-technology-sq.webp",
+          "k": [
+           {
+            "t": "g",
+            "id": "comp_6b31babadf307",
+            "k": [
+             {
+              "t": "h",
+              "l": 2,
+              "h": "Tradeshow Technology",
+              "id": "i1imh"
+             },
+             {
+              "t": "p",
+              "h": "We turn booths into destinations, combining touch, motion, and display tech that stops foot traffic and keeps attention long after the pitch ends."
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/tradeshow-technologies\">Tradeshow Tech</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogfujfgin82l",
+    "k": [
+     {
+      "t": "g",
+      "id": "iesx2",
+      "k": [
+       {
+        "t": "g",
+        "id": "sg-card-items-comp_moggtgzkhn04r",
+        "c": "sg-card-items sg-layoutGrid layout-grid itemsPerRow-2",
+        "k": [
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/dome-projections.png",
+            "alt": "Dome Projections",
+            "w": 366,
+            "h": 358,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Dome Projection",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/dome-projection\">Dome Projection</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/event-and-project-design.png",
+            "alt": "Event And Project Design",
+            "w": 352,
+            "h": 268,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Event and Project Design",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/event-and-project-design\">Event Design</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/animation-and-visual.png",
+            "alt": "Animation And Visual",
+            "w": 398,
+            "h": 276,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Animation &amp; Visual Storytelling",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/animation-visual-storytelling\">Animation</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/projection-mapping.png",
+            "alt": "Projection Mapping",
+            "w": 332,
+            "h": 253,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Projection Mapping",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "sg-card-items-comp_mqohseclzj8mo",
+        "c": "sg-card-items sg-layoutGrid layout-grid itemsPerRow-2",
+        "k": [
+         {
+          "t": "g",
+          "c": "inner style_2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/image-4.webp",
+            "alt": "Projection Dome Services",
+            "w": 1196,
+            "h": 670,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Dome Projection",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/dome-projection\">Dome Projection</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/154a41a6ccde3a8fa6f833804bd0e1304ca49c2c.webp",
+            "alt": "Architectural sketch of a modern house on a notepad beside colored pencils",
+            "w": 1024,
+            "h": 1024,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Event and Project Design",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/event-and-project-design\">Event Design</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/84aee4a1e0e47422c77079afe2c93541fd2d56a8.webp",
+            "alt": "Hand sketching storyboard panels with a pencil",
+            "w": 1024,
+            "h": 1024,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Animation &amp; Visual Storytelling",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/animation-visual-storytelling\">Animation</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/tower.webp",
+            "alt": "Projection Mapping Services tower",
+            "w": 930,
+            "h": 628,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Projection Mapping",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/05/54d73cadbbc3d7a0a4386eb2f748c92c2e5ac354.png",
+            "alt": "Row of iMacs on a white desk with a person working at the end",
+            "w": 1024,
+            "h": 1024,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Programming &amp; Interactivity",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/programming-and-interactivity\">Interactivity</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "inner style_2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/5b5c5cf0339343d7561f00356270da5e74df0c1f.webp",
+            "alt": "Modern white trade show booth with digital displays and visitors",
+            "w": 1024,
+            "h": 1024,
+            "x": 1,
+            "c": "thumbnail"
+           },
+           {
+            "t": "g",
+            "c": "info",
+            "k": [
+             {
+              "t": "p",
+              "h": "Tradeshow Technology",
+              "c": "title",
+              "x": 1
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/tradeshow-technologies\">Tradeshow Tech</a>",
+              "c": "ctas",
+              "x": 1
+             }
+            ],
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_6b31babadf313",
+    "c": "section",
+    "k": [
+     {
+      "t": "sec",
+      "c": "lf-events",
+      "k": [
+       {
+        "t": "g",
+        "c": "lf-events__inner",
+        "k": [
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Events We Produce",
+          "id": "lf-events-h"
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/3d-projection-mapping-corporate-events-keynotes\">Corporate Events &amp; Keynotes</a>"
+           },
+           {
+            "h": "<a href=\"/3d-projection-mapping-trade-shows-conventions\">Trade Shows &amp; Conventions</a>"
+           },
+           {
+            "h": "<a href=\"/interactive-projection-mapping-product-launches\">Product Launches</a>"
+           },
+           {
+            "h": "<a href=\"/interactive-projection-mapping-sporting-events-fan-zones\">Sports &amp; Fan Zones</a>"
+           },
+           {
+            "h": "<a href=\"/360-dome-projection-corporate-events-keynotes\">360° Dome: Corporate Events</a>"
+           },
+           {
+            "h": "<a href=\"/360-dome-projection-weddings-private-events\">360° Dome: Weddings &amp; Private Events</a>"
+           },
+           {
+            "h": "<a href=\"/360-dome-projection-sporting-events-fan-zones\">360° Dome: Sporting Events</a>"
+           },
+           {
+            "h": "<a href=\"/360-dome-projection-brand-activations\">360° Dome: Brand Activations</a>"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services",
+ "path": "/services",
+ "status": 200,
+ "final": "https://lumenandforge.com/services"
+}

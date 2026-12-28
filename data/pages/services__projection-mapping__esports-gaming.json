@@ -1,0 +1,835 @@
+{
+ "title": "Esports Projection Mapping for Games | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Esports projection mapping for tournament stages, game launches and fan zones, with live gameplay on the venue and interactive games for the crowd."
+  ],
+  [
+   "og:title",
+   "Esports Projection Mapping for Games | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/esports-gaming"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Esports projection mapping for tournament stages, game launches and fan zones, with live gameplay on the venue and interactive games for the crowd."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Esports Projection Mapping for Games | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Esports projection mapping for tournament stages, game launches and fan zones, with live gameplay on the venue and interactive games for the crowd."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/esports-gaming",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/esports-gaming#service\",\"name\":\"Esports Projection Mapping for Games\",\"serviceType\":\"Esports projection mapping\",\"description\":\"Esports projection mapping for tournament stages, game launches and fan zones, with live gameplay on the venue and interactive games for the crowd.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/esports-gaming\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/esports-gaming#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/esports-gaming\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can the crowd actually play on the projection?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. At the Tropicana, the content featured a video game that athletes and celebrities on hand could play as a multiplayer game, projected across the building.\"}},{\"@type\":\"Question\",\"name\":\"Can the projection be part of the stream?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, and it should be planned that way. The Tropicana record attempt was live-streamed to viewers around the world, and stage content is designed to read on camera as well as in the room.\"}},{\"@type\":\"Question\",\"name\":\"Do you create the game content or use ours?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Both. Our animation team builds game art, real-time 3D graphics and Unreal Engine experiences, and we can also take your existing game assets and fit them to the venue.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/esports-gaming#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Esports \\u0026 Game Launches\",\"item\":\"https://lumenandforge.com/services/projection-mapping/esports-gaming\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-esports-gaming page_id-375",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf74h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/pinnacle-1st-vertical00_00_37_11still010-2.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Esports Projection Mapping for Tournament Stages and Game Launches",
+        "id": "lf74h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Esports Projection Mapping for Tournament Stages and Game Launches",
+        "id": "lf74h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf74h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf74-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf74-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf74-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf74b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Esports fans spend their lives in front of screens, so one more screen on stage won’t impress them. What does is a venue that behaves like the game itself: walls that react to every kill, a facade the crowd can play on, and a player walkout that looks like a level loading in."
+         },
+         {
+          "t": "p",
+          "h": "We produce projection for tournament organizers, game publishers, teams and the sponsor agencies behind them, from the main stage to the launch party and the fan zone outside. If you have a title, a bracket or a launch date, <a href=\"/contact-us\">tell us about your event</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana_projection_mapping_video_snap_2_11.webp",
+        "alt": "Projector tower on scaffolding for the Tropicana world record show",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf74-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What esports projection mapping does on and off the stage",
+        "id": "lf74b48"
+       },
+       {
+        "t": "g",
+        "id": "lf74b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Esports projection mapping takes game art and live gameplay off the monitor and maps them onto the stage, the room or the building, so the whole venue plays the match. The part that matters most is the feed. At the Tropicana, our in-house creative designers were entrusted with executing the gaming imagery and live-feeding the content so that the game could be played in real time."
+         },
+         {
+          "t": "p",
+          "h": "The content also has to work as game art at a much larger size. Video game visuals, also known as game art production, real time 3D graphics, and simulation graphics design, focus on clarity, performance, and real-time rendering constraints. We build for those constraints, so the projected game stays readable to the back row and to the broadcast camera."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf74-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we build for tournaments and launches",
+        "id": "lf74b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Live gameplay at venue scale.</strong> Game feeds are warped to fit the real surface, the way our custom server adapted the content feed to the forced perspective of a casino tower."
+         },
+         {
+          "h": "<strong>Stage moments on cue.</strong> Activations can be timed to gates, player entrances, halftime beats, or sponsor callouts for maximum impact, which maps neatly onto team walkouts, round breaks and finals."
+         },
+         {
+          "h": "<strong>Playable fan games.</strong> Four-screen Unreal Engine games networked with shared leaderboards give the crowd something to compete in between matches."
+         },
+         {
+          "h": "<strong>Crowd-watched play.</strong> Two-screen story experiences let one user play while a crowd watches the outcome above."
+         },
+         {
+          "h": "<strong>Micro-video games.</strong> We use Unreal Engine to make \"micro-video games\" where your audience can manipulate the visuals through their movement or touch."
+         },
+         {
+          "h": "<strong>Scores that follow the fan home.</strong> A universal QR and randomly generated ID pulls up each guest's score, which works for leaderboard reveals and post-show CRM triggers."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf74-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Tournament stages, game launches and fan zones",
+        "id": "lf74b72"
+       },
+       {
+        "t": "g",
+        "id": "lf74b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Tournament stages.</strong> The stage is where projection meets the broadcast. For sports venues we design content that reads instantly on camera, and mapped content is modular, allowing you to swap messaging by team, city, or sponsor without rebuilding physical structures. Scenic set extension is covered in more depth on <a href=\"/services/projection-mapping/theater-stage\">stage projection mapping</a>, and arena-scale work on <a href=\"/services/projection-mapping/stadiums-arenas\">stadium projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Game launches.</strong> A launch has to introduce a world, so the projection becomes that world for a night. A building facade, a club or a convention hall can carry the game's environments, characters and key art, with playable moments built in."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Fan zones and entrances.</strong> Fans remember how they arrived. We can take a static projection tunnel and embed motion sensors so timeline events fire as guests walk past."
+         },
+         {
+          "t": "p",
+          "h": "Visuals that respond to a live camera or a game engine are on <a href=\"/services/projection-mapping/real-time\">real-time projection mapping</a>, audio-reactive shows on <a href=\"/services/projection-mapping/music-synced\">music synced projection mapping</a>, and touch and motion play on <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a>. Film and series adaptations of games are covered on <a href=\"/services/projection-mapping/film-premieres\">film premiere projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf74-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Gaming projects we have delivered",
+        "id": "lf74b84"
+       },
+       {
+        "t": "g",
+        "id": "lf74b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/tropicana-world-record\">The world's largest video game screen at the Tropicana</a>, Las Vegas, 2022. We worked with a Los Angeles creative agency that specializes in content and events for the gaming industry. The display was recorded as 47,397 square feet, beat the previous record by over 8,000 square feet and was live-streamed to tens of thousands of viewers around the globe. Thirty-eight Barco projectors and a few spares, fifty units in total, were blended, warped and mapped, and athletes and celebrities on hand played the game as a multiplayer match."
+           },
+           {
+            "h": "<a href=\"/projects/360-projection-space-league-of-legends\">A 360° nightclub for the League of Legends All Stars afterparty</a>, Mansion 54, Las Vegas. For MasterCard's League of Legends All Stars afterparty, a panoramic 360 projection display encased the main hall with custom visuals. Two additional 4K projectors were installed for an entrance tunnel built from two 8ft x 18ft projection screens, a wormhole into an alternate reality."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf74q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions organizers ask about esports projection",
+        "id": "lf74q96"
+       },
+       {
+        "t": "g",
+        "id": "lf74q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf74q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the crowd actually play on the projection?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf74q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. At the Tropicana, the content featured a video game that athletes and celebrities on hand could play as a multiplayer game, projected across the building.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the projection be part of the stream?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf74q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes, and it should be planned that way. The Tropicana record attempt was live-streamed to viewers around the world, and stage content is designed to read on camera as well as in the room.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do you create the game content or use ours?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf74q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Both. Our animation team builds game art, real-time 3D graphics and Unreal Engine experiences, and we can also take your existing game assets and fit them to the venue.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf74q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf74q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf74-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf74b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your tournament or launch",
+        "id": "lf74b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the venue, the dates, the title and how the event will be streamed. We will come back with where projection belongs on the stage, in the fan zone and at the entrance, and what each should show. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/esports-gaming",
+ "path": "/services/projection-mapping/esports-gaming",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/esports-gaming"
+}

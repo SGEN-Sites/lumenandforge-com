@@ -1,0 +1,858 @@
+{
+ "title": "Projection Mapping Auto Calibration | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Projection mapping auto calibration and maintenance from Lumen and Forge keeps long-running installs aligned as heat, vibration and movement cause drift."
+  ],
+  [
+   "og:title",
+   "Projection Mapping Auto Calibration | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Projection mapping auto calibration and maintenance from Lumen and Forge keeps long-running installs aligned as heat, vibration and movement cause drift."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Projection Mapping Auto Calibration | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Projection mapping auto calibration and maintenance from Lumen and Forge keeps long-running installs aligned as heat, vibration and movement cause drift."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance#service\",\"name\":\"Projection Mapping Auto Calibration\",\"serviceType\":\"Projection mapping auto calibration\",\"description\":\"Projection mapping auto calibration and maintenance from Lumen and Forge keeps long-running installs aligned as heat, vibration and movement cause drift.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Why does a mapped projection drift?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Heat, vibration and space usage can nudge alignment. In permanent installs, routine maintenance and minor structural movement can also affect projector positioning.\"}},{\"@type\":\"Question\",\"name\":\"Does auto calibration replace manual work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not entirely. We run auto-alignment where appropriate, then finish with manual mesh tweaks.\"}},{\"@type\":\"Question\",\"name\":\"How quickly can you respond?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the plan, since response times differ by tier. On-call support requires 72-hour scheduling in advance.\"}},{\"@type\":\"Question\",\"name\":\"What should we plan for at install time?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For long-running installs, implement camera-based auto-calibration to maintain alignment over time, and build it into operations rather than adding it as an afterthought. Build in time and tools for quick touch-ups too.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Auto-Calibration \\u0026 Maintenance\",\"item\":\"https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-auto-calibration-maintenance page_id-331",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf27h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot_immersive_dining_project_1.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Projection Mapping Auto Calibration and Maintenance",
+        "id": "lf27h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Projection Mapping Auto Calibration and Maintenance",
+        "id": "lf27h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf27h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf27-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf27-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf27-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf27b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "In a permanent installation, even small changes in projector position can throw off an otherwise seamless image. Projection mapping auto calibration helps maintain alignment as heat, vibration and other environmental factors affect the setup over time."
+         },
+         {
+          "t": "p",
+          "h": "We build long-running systems to stay aligned, with calibration designed into the install and support after opening night. If you are planning one, <a href=\"/contact-us\">tell us about the installation and how long it will run</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami_largest_dome_interior_test_and_calibration_patterns.webp",
+        "alt": "Test and calibration patterns projected inside the Miami projection dome",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf27-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How projection mapping auto calibration keeps a show aligned",
+        "id": "lf27b48"
+       },
+       {
+        "t": "g",
+        "id": "lf27b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection mapping auto calibration ensures long term accuracy and consistent visual alignment, even as environmental conditions shift. It is especially valuable for permanent and semi-permanent installations, where vibration, thermal drift, routine maintenance or minor structural movement can affect projector positioning."
+         },
+         {
+          "t": "p",
+          "h": "For long-term installations, we employ camera-based auto-alignment that continuously adjusts brightness and color so the system stays locked in. It corrects drift without constant manual recalibration, which is what turns a one-time event into a reliable, long-term installation."
+         },
+         {
+          "t": "p",
+          "h": "The system is only as good as the model behind it. Auto-alignment systems and media servers solve faster and more accurately when their internal model matches reality, so we position the hardware, run auto-alignment where appropriate and finish with manual mesh tweaks."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf27-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we take care of",
+        "id": "lf27b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Calibration built into the system.</strong> By integrating automated calibration workflows directly into the system, we reduce manual labor, accelerate resets and maintain a consistently precise presentation."
+         },
+         {
+          "h": "<strong>Scheduled calibration.</strong> We calibrate systems on a regular schedule, including white point, color balance and gamma, so a white from one unit matches a white from the next."
+         },
+         {
+          "h": "<strong>Checks before doors.</strong> A daily verification pass before doors, with a quick alignment and edge check, focus confirmation and blend validation, catches drift or configuration changes early so the show opens in a known-good state."
+         },
+         {
+          "h": "<strong>On-site alignment and operator support.</strong> We handle the full pipeline, from media server programming and color calibration to on-site alignment and operator support."
+         },
+         {
+          "h": "<strong>Ongoing tech support.</strong> Our tech support plans are monthly, with included hours and response times that vary by tier, and an Enterprise option with dedicated engineers, custom SLAs and 24/7 support. The tiers are listed on our <a href=\"/tech-support\">tech support plans page</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf27-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Hardware choices that reduce upkeep",
+        "id": "lf27b72"
+       },
+       {
+        "t": "g",
+        "id": "lf27b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "The hardware chosen at the start affects how much upkeep a system needs later."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Laser light sources</strong> are the low-maintenance choice. Typical laser light engines last 20,000 to 40,000 hours with minimal maintenance and virtually no color drift, while lamp systems degrade quickly and require periodic bulb swaps or recalibration."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Sealed optics</strong> help in long-running exhibits. Sealed or filter-free optical blocks reduce dust-related maintenance in long-running exhibits."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Remote monitoring</strong> suits systems that never switch off. Continuous operation points you toward laser light sources, sealed optics and robust remote monitoring."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Sturdy mounting</strong> keeps the image steady. We rely on sturdy mounting systems and plan for fast recalibration procedures to keep the image consistent from rehearsal through final performance."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf27-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Calibrated systems we have delivered",
+        "id": "lf27b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/the-xpot\">The X Pot</a>: Our team was involved in every aspect of building this immersive restaurant, from fabrication, electrical and installation to tech support. We continue to provide on-going tech support and regularly updated audiovisual content."
+         },
+         {
+          "h": "<a href=\"/projects/dodgers-world-series-hollywood-sign-projection\">Dodgers World Series Hollywood Sign</a>: Using two Panasonic projectors, we turned the sign's \"D\" into a blue tribute, with precise color calibration for the signature Dodger blue and remote monitoring systems for the overnight display."
+         },
+         {
+          "h": "<a href=\"/projects/dreambox360-5d-immersive-entertainment\">DREAMBOX360</a>: At this 5D venue on The LINQ Promenade, opened in 2024, eight ceiling-mounted Optoma 4K projectors are calibrated for seamless, shadowless 360-degree projections."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf27q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about calibration and maintenance",
+        "id": "lf27q96"
+       },
+       {
+        "t": "g",
+        "id": "lf27q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf27q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Why does a mapped projection drift?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf27q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "Heat, vibration and space usage can nudge alignment. In permanent installs, routine maintenance and minor structural movement can also affect projector positioning.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does auto calibration replace manual work?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf27q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Not entirely. We run auto-alignment where appropriate, then finish with manual mesh tweaks.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How quickly can you respond?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf27q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the plan, since response times differ by tier. On-call support requires 72-hour scheduling in advance.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What should we plan for at install time?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf27q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "For long-running installs, implement camera-based auto-calibration to maintain alignment over time, and build it into operations rather than adding it as an afterthought. Build in time and tools for quick touch-ups too.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf27q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf27q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf27-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf27b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan calibration and support for your install",
+        "id": "lf27b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us what the system is projecting onto, how many projectors it uses, how long it will run and how often it is switched on. We will come back with how we would keep it aligned and which support fits. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance",
+ "path": "/services/projection-mapping/auto-calibration-maintenance",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/auto-calibration-maintenance"
+}

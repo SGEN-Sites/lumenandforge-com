@@ -1,0 +1,1181 @@
+{
+ "title": "How Video Games Are Made: A Guide From Idea to Launch",
+ "meta": [
+  [
+   "description",
+   "Dive into the process of video game development from idea to launch, including design, coding, animation, testing, and final production."
+  ],
+  [
+   "og:title",
+   "How Video Games Are Made: A Guide From Idea to Launch"
+  ],
+  [
+   "og:type",
+   "article"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/how-video-games-are-made"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Dive into the process of video game development from idea to launch, including design, coding, animation, testing, and final production."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/full/playing-lightsaber-768x512.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/full/playing-lightsaber-768x512.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "How Video Games Are Made: A Guide From Idea to Launch"
+  ],
+  [
+   "twitter:description",
+   "Dive into the process of video game development from idea to launch, including design, coding, animation, testing, and final production."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/full/playing-lightsaber-768x512.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/how-video-games-are-made",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"How Video Games are Made\",\"url\":\"https://lumenandforge.com/how-video-games-are-made\",\"mainEntityOfPage\":\"https://lumenandforge.com/how-video-games-are-made\",\"datePublished\":\"2023-03-03\",\"dateModified\":\"2026-10-11T23:28:13-07:00\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/full/playing-lightsaber-768x512.webp\",\"description\":\"Dive into the process of video game development from idea to launch, including design, coding, animation, testing, and final production.\",\"author\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://lumenandforge.com/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Video Games are Made\",\"item\":\"https://lumenandforge.com/how-video-games-are-made\"}]},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/how-video-games-are-made#video-777474252\",\"name\":\"Motion Capture Process for Video Game Development | Lumen and Forge\",\"description\":\"Take a behind-the-scenes look at the motion capture process for video game development. Join us as we set up an impromptu motion capture studio for an upcoming project with MELT Interactive, and get a glimpse of the technology that brings virtual characters to life. --- Lumen and Forge is a multi-disciplined company with expertise in immersive tech integrations. We forge unforgettable experiences and activations for our clients that transport audiences into awe-inspiring, extreme, and otherworldly encounters. We cover virtually everything to do with immersive and augmented experiences. Although we are proud of our flexibility, one of our key specialties is 360 dome projection, which is at the forefront of VR/AR. Headquartered in Las Vegas, Nevada, we work with companies across North America.\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1560100000-324ed5a4a1a5a6f6d6fc8385fe284ebc8981be0476c7d2ef47bd8f446fd9e90e-d_1280?region=us\",\"uploadDate\":\"2022-12-02\",\"duration\":\"PT46S\",\"embedUrl\":\"https://player.vimeo.com/video/777474252\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "sgposts-blog_single post_id-110",
+ "main": {
+  "t": "sec",
+  "id": "comp_cwj1vx0v99",
+  "c": "lf-blog-single sgposts-blog_single sg-section sg-section-post-single",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_cyvh1h87wq",
+    "c": "-lg-8 sg-post-body",
+    "k": [
+     {
+      "t": "p",
+      "h": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a> / How Video Games are Made",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "h",
+      "l": 1,
+      "h": "How Video Games are Made",
+      "c": "sg-post-title"
+     },
+     {
+      "t": "p",
+      "h": "March 03, 2023",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/playing-lightsaber-768x512.webp",
+      "alt": "Playing Lightsaber",
+      "w": 768,
+      "h": 512,
+      "x": 1,
+      "c": "sg-post-hero lf-hero-collapsed"
+     },
+     {
+      "t": "g",
+      "id": "comp_mq0p7mzte6itz",
+      "c": "sg-post-content",
+      "k": [
+       {
+        "t": "g",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/lumen-and-forge-office-shots-emil-creating-content.webp",
+          "alt": "Lumen and Forge artist editing a 3D character scene across several monitors in the studio office",
+          "w": 1080,
+          "h": 720
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/playing-lightsaber-768x512.webp",
+          "alt": "Player in a VR headset and Kith hoodie swinging a lightsaber in a rhythm game projected on the surrounding walls",
+          "w": 768,
+          "h": 512
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/kid-playing-nintendo-switch.webp",
+          "alt": "Child sitting on a bed playing a Nintendo Switch with a Joy-Con grip, wearing a retro gamepad T-shirt",
+          "w": 1080,
+          "h": 720
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Imagine creating a vast digital world with vividly colored landscapes, complex characters, and intricate interactive elements. Step into the realm of video game development. Have you ever asked yourself: how are games made? Gaming has been around since William Higinbotham created Tennis for Two in 1958. They’ve come a long way since then, to say the very least. The pace of technological advancement is exponential. Take <a href=\"/services/animation-visual-storytelling\">virtual reality (VR)</a> gaming, for example. Not more than a decade ago, VR games were still science-fiction for most. Today, nearly 200 million people own headsets, which is expected to grow as they get cheaper each year."
+       },
+       {
+        "t": "p",
+        "h": "Lumen and Forge's in-house team offers <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> made for domes, projection mapping and other immersive screens."
+       },
+       {
+        "t": "p",
+        "h": "So what exactly does it take to make a video game? First, the amount of work required to create a game varies immensely. For this article, we’ll be discussing the build process behind studio-made games. As you can imagine, crafting these virtual creations is no easy feat. Building a video game consumes thousands of hours, requires experts from many fields, and abundant computing power. From concept to publishing, learn how a studio or indie developer navigates the complexities of how video games are made."
+       },
+       {
+        "t": "g",
+        "k": [
+         {
+          "t": "g",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/first-video-game-tennis-for-two.webp",
+            "alt": "Recreation of Tennis for Two, the first video game from 1958, on a vintage Hameg oscilloscope wired to a circuit board",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "p",
+            "h": "The first video game ever made was in 1958 and called Tennis for Two"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/office-shot-watermark.webp",
+            "alt": "Artists at multi-monitor workstations in the Lumen and Forge video game content production office under purple light",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "p",
+            "h": "Video Game Content Production Office by Lumen &amp; Forge"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "The Video Game Development Process: How Are Games Made?"
+       },
+       {
+        "t": "p",
+        "h": "First of all, <a href=\"/how-video-games-are-made\">creating a video game</a> is no small feat. It requires a lot of planning, designing, and hard work. But, whether you’re an indie game developer or part of a huge team working at a triple-A studio, the process follows three simple steps: pre-production, production, and post-production. Let’s look at each stage more in-depth."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Pre-Production Phase: Making a Video Game Make Sense"
+       },
+       {
+        "t": "p",
+        "h": "The pre-production stage of the developmental cycle is critical to defining the aspects of a game. During this process, creators must determine and define the elements that go into their project. From outlining objectives and storyboarding to developmental tasks such as mapping out timelines or figuring out a budget, pre-production is the stage during which game ideas transform from dreams into achievable plans."
+       },
+       {
+        "t": "p",
+        "h": "All games begin with an idea. This can come from a story wanting to be told, an exciting game mechanic, or new technology like VR or AR. This is called the concept. The concept will be hashed out in a detailed (and incredibly long) game design document in professional studios. Essentially, this document details the game’s vision and serves as the guidelines team members will follow. Nonetheless, the game design document isn’t set in stone. It is almost guaranteed during the game’s development that changes will need to be made- a game mechanic isn’t functioning, or the hardware or software isn’t working, amongst other issues. Due to the likelihood of change, well-known video game designer Mark Cenry proposed a new planning method. The “macro game design” is a one to two-page document with high-level descriptions that can be expanded upon. Whether the detailed game design document is chosen or the high-level macro method is, the plan should always include the following:"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Game Concept"
+         },
+         {
+          "h": "Core Game Mechanics"
+         },
+         {
+          "h": "Gameplay Features"
+         },
+         {
+          "h": "Gameplay Breakdown"
+         },
+         {
+          "h": "Project Scope Breakdown"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Production Phase: How Video Games are Made"
+       },
+       {
+        "t": "p",
+        "h": "Production of a game is the longest stage and is where video game content production occurs. It includes the content, assets, and co-creation. A production phase is a balancing act between creativity and time management. It’s an exciting time when artists, developers, and programmers work to implement content and complete various tasks for the game’s development. In any creative industry, staying on time while being creative and having fun is challenging. There are five categories in the pre-production phase which we will dive into."
+       },
+       {
+        "t": "g",
+        "k": [
+         {
+          "t": "g",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/story-board-video-game-2.webp",
+            "alt": "Video game storyboard with sketched, numbered shots, action and SFX notes, and an 'Are you the next legend?' poster panel",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "p",
+            "h": "A look at how a storyboard is used in video game development (Photo by Lumen &amp; Forge)"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/chris-doing-stuff1.webp",
+            "alt": "Developer working in a game editor across a curved ultrawide and several monitors at an RGB-lit workstation",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "p",
+            "h": "Video Game Content Production Office by Lumen &amp; Forge"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Vertical Slice: A Glimpse into the Game"
+       },
+       {
+        "t": "p",
+        "h": "How big will your event be? This should be the first consideration. Small events, like private parties, workshops, or small corporate meetings, demand a more intimate setting and only require a small dome. Medium-sized events, including product launches, art exhibitions, or corporate seminars, need a bit more breathing room that will provide ample space without leaving guests walking long distances. Larger-scale events, like concerts, festivals, or trade shows require the biggest domes that can house stages, seating areas, and separate sections."
+       },
+       {
+        "t": "iframe",
+        "src": "https://player.vimeo.com/video/777474252"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Pre-alpha: Bringing the Game to Life"
+       },
+       {
+        "t": "p",
+        "h": "The pre-alpha stage is where the majority of the content for the game is designed. This stage is incredibly exciting; artists create art and characters, animators bring them to life through movement, designers lay out the map and levels, and programmers bring it all together through coding and scripting. Many of the most vital gameplay elements are worked on, and not-so-important elements are cut. Why are certain elements cut from games? Some concepts may not translate well in-game, or some elements may not add much value. It’s essential to cut out the less important elements to ensure no time or resources are wasted."
+       },
+       {
+        "t": "iframe",
+        "src": "https://player.vimeo.com/video/804036107"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Alpha: Squashing Bugs"
+       },
+       {
+        "t": "p",
+        "h": "In the alpha stage, the game is playable from start to finish. There may still be missing components and art assets; however, these will be finished and polished in this stage. Extensive testing is conducted as the release date approaches. If any feature needs to be dropped before the final push, it is done in alpha. Testers will meticulously go through each game mechanic and function to test and record “bugs,” another term for glitches or flaws."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Beta: Testing, more testing, and fixing!"
+       },
+       {
+        "t": "p",
+        "h": "Testing, testing, and fixing! The beta stage is focused on fixing bugs, eliminating as many as possible before launch. The bugs are usually ranked by priority from high to low so that at least by launch, the game-breaking ones are addressed rather than focusing on the ones that are difficult to reproduce. At this point, the game is considered complete."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Gold: It’s Showtime"
+       },
+       {
+        "t": "p",
+        "h": "It’s time to celebrate because all the hard work has paid off! The finished game is then sent to be played by the publishing outlet. In the past, the project would end here; however, it’s commonplace nowadays for the game development process to continue. Bonus content, patch fixes, and DLCs are all reasons to continue working on the game. And alas- once the gold stage is reached, you officially launch the game!"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Post-production: It’s Not Game Over Yet"
+       },
+       {
+        "t": "p",
+        "h": "You might think that once the game is launched at the gold stage, it’s “game over,” but that’s not true for most modern games. Post-production of a video game includes adding features or necessary updates to increase retention and customer satisfaction. Despite vigorous testing in the production phase, not all bugs will be identified. Instead of tens of people testing the game, now thousands, even hundreds of thousands of people are. Bugs that were hard to replicate now have multiple instances, or new ones are found. For example, take the controversial Cyberpunk 2077. The game’s 2020 release stirred up quite the discussion online when players encountered countless errors, notable missing features, and bugs during gameplay. Developers began releasing patch updates for the game to fix the issues all the way up to 2022."
+       },
+       {
+        "t": "g",
+        "k": [
+         {
+          "t": "g",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/cyberpunk-bug.webp",
+            "alt": "Cyberpunk 2077 bug with one character glitched onto another's back outside an Auto Parts Car Service garage",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "p",
+            "h": "A look at how a storyboard is used in video game development (Photo by Lumen &amp; Forge)"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/testing-video-game-2.webp",
+            "alt": "Game tester at a backlit keyboard with a laptop and monitor in a dim, warm-lit room while testing a video game",
+            "w": 1080,
+            "h": 720
+           },
+           {
+            "t": "p",
+            "h": "Video Game Content Production Office by Lumen &amp; Forge"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Downloadable Content (DLCs): Expanding the Game’s Lifespan"
+       },
+       {
+        "t": "p",
+        "h": "Modern technology has also allowed developers to create additional downloadable content for video games after release. To keep the game exciting and remain relevant to players, additional content, levels, items, and modes and additional content can be added. The popular and loved game, The Witcher 3, added two expansion packs that deepened the player’s connection to the story. The Blood and Wine expansion pack brought players to a new location, more characters to interact with, and more monsters. DLCs keep things exciting, fresh, and challenging for players, ultimately expanding the game’s lifespan."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/story-board-video-game-2.webp",
+        "alt": "Video game storyboard with sketched, numbered shots, action and SFX notes, and an 'Are you the next legend?' poster panel",
+        "w": 1080,
+        "h": 720
+       },
+       {
+        "t": "p",
+        "h": "DLCs with keep players playing by expanding the game and adding additional content"
+       },
+       {
+        "t": "p",
+        "h": "Crafting a video game requires tremendous amounts of skill, dedication, and planning. From the ideation and pre-production phases to the development and post-production phases, there is much to consider surrounding how video games are made. It’s no wonder it takes so long for new games to hit the market – it’s an ambitious process that requires masterful coordination and creativity."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-post-footer",
+      "c": "lf-post-footer",
+      "k": [
+       {
+        "t": "g",
+        "id": "ivknm",
+        "c": "lf-foot-bar",
+        "k": [
+         {
+          "t": "g",
+          "id": "lf-share-cluster",
+          "c": "lf-share-cluster",
+          "k": [
+           {
+            "t": "p",
+            "h": "Share this",
+            "c": "sgb-share__label"
+           }
+          ]
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/blog#iycur\">Content Creation</a>"
+           }
+          ],
+          "c": "lf-post-cats"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/blog\">More Posts</a>",
+        "c": "sgb-component lf-foot-nav sgb-component-text"
+       },
+       {
+        "t": "g",
+        "c": "sgen--posts archived-posts sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-weddings-private-events",
+            "aria": "View article 360° Dome Projection for Weddings and Private Events"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/wedding-mapping-source-arnold-brower-photography.webp",
+            "alt": "Wedding Mapping Source Arnold Brower Photography",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-weddings-private-events",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Weddings and Private Events"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "360° Dome Projection for Weddings and Private Events When you're planning a wedding or high-end private event, the challenge isn't just...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-museum-gallery-exhibits",
+            "aria": "View article 3D Projection Mapping for Museum & Gallery Exhibits"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/klimt-immersive-experience-art-event.webp",
+            "alt": "Klimt Immersive Experience Art Event",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-museum-gallery-exhibits",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Museum &amp; Gallery Exhibits"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Museum &amp; Gallery Exhibits Museums and galleries face a constant challenge: how to make static...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-trade-shows-conventions",
+            "aria": "View article 3D Projection Mapping for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain-trade-show-technology-antminer-closeup-1.webp",
+            "alt": "Bitmain Trade Show Technology Antminer Closeup 1",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Trade Shows &amp; Conventions In the crowded hall of a trade show or convention, every booth fights for a...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-trade-shows-conventions",
+            "aria": "View article 360° Dome Projection for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain_convention_trade_show_technology_360_photobooth.webp",
+            "alt": "Bitmain Convention Trade Show Technology 360 Photobooth",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 360° Dome Projection Transforms Trade Show Booths and Convention Floors Trade shows and conventions are a battlefield of noise—rows of...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-galas-award-shows",
+            "aria": "View article Interactive Projection Mapping for Galas & Award Shows"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/urban_seed_gala_projection_mapping_on_topiary.webp",
+            "alt": "Urban Seed Gala Projection Mapping On Topiary",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-galas-award-shows",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Galas &amp; Award Shows"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Galas &amp; Award Shows Galas and award shows are built on moments of recognition, but the real challenge is...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-brand-activations",
+            "aria": "View article Interactive Projection Mapping for Brand Activations That Work"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/xpot-immersive-dining-project-61.webp",
+            "alt": "Xpot Immersive Dining Project 61",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-brand-activations",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Brand Activations That Work"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Brand Activations: Creating Memorable Experiences Brand activations live or die on one thing: whether people...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/how-video-games-are-made",
+ "path": "/how-video-games-are-made",
+ "status": 200,
+ "final": "https://lumenandforge.com/how-video-games-are-made"
+}

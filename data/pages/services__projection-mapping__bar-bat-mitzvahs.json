@@ -1,0 +1,832 @@
+{
+ "title": "Bar Mitzvah Projection Mapping for Parties | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Bar mitzvah projection mapping from Lumen and Forge turns a ballroom or tent into a personal story, with name reveals, photo montages and a dance floor."
+  ],
+  [
+   "og:title",
+   "Bar Mitzvah Projection Mapping for Parties | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Bar mitzvah projection mapping from Lumen and Forge turns a ballroom or tent into a personal story, with name reveals, photo montages and a dance floor."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Bar Mitzvah Projection Mapping for Parties | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Bar mitzvah projection mapping from Lumen and Forge turns a ballroom or tent into a personal story, with name reveals, photo montages and a dance floor."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs#service\",\"name\":\"Bar Mitzvah Projection Mapping for Parties\",\"serviceType\":\"Bar mitzvah projection mapping\",\"description\":\"Bar mitzvah projection mapping from Lumen and Forge turns a ballroom or tent into a personal story, with name reveals, photo montages and a dance floor.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead should we book?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Start the conversation at least 8 to 12 weeks before the event. That allows time for content creation, which is the most labor-intensive phase.\"}},{\"@type\":\"Question\",\"name\":\"What do you need from the family?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Photos, the guest of honor\\u0027s name as it should appear, the colors and any theme. We will build the montage and the reveal around them.\"}},{\"@type\":\"Question\",\"name\":\"Will it work in our venue?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most likely. High ceilings and blank walls are ideal, but textured walls and lower ceilings can work with short-throw lenses. We assess the room early.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Bar \\u0026 Bat Mitzvahs\",\"item\":\"https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-bar-bat-mitzvahs page_id-389",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf88h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/chabad_of_summerlin_synagogue_chanukah_celebration_projection_mapping_drone_presents.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Bar Mitzvah Projection Mapping for Parties and Name Reveals",
+        "id": "lf88h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Bar Mitzvah Projection Mapping for Parties and Name Reveals",
+        "id": "lf88h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf88h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf88-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf88-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf88-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf88b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "The doors open, the lights drop and the guest of honor's name writes itself across the wall in light. For a bar or bat mitzvah, that moment sets the tone for the whole party, and projection can carry it from the entrance to the last song."
+         },
+         {
+          "t": "p",
+          "h": "We design and build projection experiences for bar and bat mitzvah parties, from the name reveal and photo montage to the dance floor. If you are planning a celebration, <a href=\"/contact-us\">tell us about the venue and the date</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/big_sur_private_event_dome_immersive_decor.webp",
+        "alt": "Mirror ball and projected patterns inside a party dome at a private Big Sur event",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf88-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What bar mitzvah projection mapping does for the party",
+        "id": "lf88b48"
+       },
+       {
+        "t": "g",
+        "id": "lf88b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection turns the room itself into the decor. Custom content can feature a monogram, the family's colors, photo montages or thematic animations, so the walls show who the evening is for rather than a generic pattern."
+         },
+         {
+          "t": "p",
+          "h": "The room can also change with the evening. Visuals can shift from a soft pattern during dinner to a high-energy light show for dancing, and a plain white tent can become a forest, a cityscape or an art installation. A ballroom with high ceilings and blank walls is ideal, while short-throw lenses can help accommodate lower ceilings and textured surfaces."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf88-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we create for a mitzvah celebration",
+        "id": "lf88b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Name reveals.</strong> A guest's name can be mapped onto a wall and triggered by their arrival. The guest of honor's name could also be part of the opening reveal."
+         },
+         {
+          "h": "<strong>Photo montages.</strong> Childhood photos and family moments can become part of a custom projection montage, creating a personal visual backdrop during the candle lighting or a speech."
+         },
+         {
+          "h": "<strong>Themes that fill the room.</strong> A backdrop can shift from a forest to a city skyline as the night goes on, or follow a theme the guest of honor chooses."
+         },
+         {
+          "h": "<strong>Dance floors that respond.</strong> Interactive dance floors can use pressure-sensitive pads to trigger light patterns, so footsteps leave trails of light."
+         },
+         {
+          "h": "<strong>On-site operators.</strong> Our team stays on-site throughout the event to manage the show, from the first toast to the last dance."
+         },
+         {
+          "h": "<strong>Building mapping.</strong> We scan the venue's architecture so the visuals align with its beams, columns and curves."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf88-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Ballrooms, tents and synagogue celebrations",
+        "id": "lf88b72"
+       },
+       {
+        "t": "g",
+        "id": "lf88b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Ballrooms</strong> give the most control: indoors, with lighting that can be managed and plenty of wall space. A full-room show can move from the entrance reveal to dinner to the dance floor without changing physical decorations."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Tents</strong> are a blank canvas. A plain white tent can turn into a forest, a cityscape or an abstract art installation. Covered spaces and dusk-to-dark conditions help outdoor projections read clearly."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Synagogues and community buildings</strong> can be part of the celebration too, with projection on the building itself for guests arriving in the evening."
+         },
+         {
+          "t": "p",
+          "h": "Faith celebrations such as Chanukah have their own religious and cultural events page. Quinceañeras and sweet 16s have their own page, and other birthday parties are covered on our birthday page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf88-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Celebrations we have delivered",
+        "id": "lf88b84"
+       },
+       {
+        "t": "g",
+        "id": "lf88b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not published a bar or bat mitzvah project. Our closest published work is a Chanukah celebration on a Las Vegas synagogue."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/chabad-of-summerlin-chanukah\">Chabad of Summerlin Chanukah</a>: We projection mapped visuals across the Chabad of Summerlin synagogue in Las Vegas for an outdoor Chanukah celebration. Two 4K projectors at opposite sides of the building were edge-blended to reduce shadows. We also used MadMapper to program the shape of the building, so the visuals followed its curves and corners."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf88q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about mitzvah projection",
+        "id": "lf88q96"
+       },
+       {
+        "t": "g",
+        "id": "lf88q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf88q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead should we book?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf88q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Start the conversation at least 8 to 12 weeks before the event. That allows time for content creation, which is the most labor-intensive phase.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What do you need from the family?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf88q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Photos, the guest of honor's name as it should appear, the colors and any theme. We will build the montage and the reveal around them.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will it work in our venue?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf88q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Most likely. High ceilings and blank walls are ideal, but textured walls and lower ceilings can work with short-throw lenses. We assess the room early.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf88q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf88q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf88-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf88b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your bar or bat mitzvah",
+        "id": "lf88b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the date, the venue, the number of guests and the moments you want to make bigger. We will come back with the reveal, the content and the setup we would use. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs",
+ "path": "/services/projection-mapping/bar-bat-mitzvahs",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/bar-bat-mitzvahs"
+}

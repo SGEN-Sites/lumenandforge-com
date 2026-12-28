@@ -1,0 +1,842 @@
+{
+ "title": "Court Projection Mapping and Ice Shows | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Court projection mapping from Lumen and Forge turns basketball courts and ice rinks into pre-game canvases, with content mapped to the playing surface."
+  ],
+  [
+   "og:title",
+   "Court Projection Mapping and Ice Shows | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/court-ice-floor"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Court projection mapping from Lumen and Forge turns basketball courts and ice rinks into pre-game canvases, with content mapped to the playing surface."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Court Projection Mapping and Ice Shows | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Court projection mapping from Lumen and Forge turns basketball courts and ice rinks into pre-game canvases, with content mapped to the playing surface."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/court-ice-floor",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/court-ice-floor#service\",\"name\":\"Court Projection Mapping and Ice Shows\",\"serviceType\":\"Court projection mapping\",\"description\":\"Court projection mapping from Lumen and Forge turns basketball courts and ice rinks into pre-game canvases, with content mapped to the playing surface.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/court-ice-floor\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/court-ice-floor#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/court-ice-floor\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead should we plan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A typical custom projection mapping project takes 4 to 6 weeks from concept to execution.\"}},{\"@type\":\"Question\",\"name\":\"Does the arena need to be dark?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Darker helps. In dark, controlled rooms, higher native contrast helps imagery appear dimensional and improves shadow detail.\"}},{\"@type\":\"Question\",\"name\":\"Will players or crew cast shadows on the image?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on where the projectors sit, which is why placement is planned around the people who will be on the surface.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/court-ice-floor#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Court \\u0026 Ice Floor Projection\",\"item\":\"https://lumenandforge.com/services/projection-mapping/court-ice-floor\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-court-ice-floor page_id-334",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf30h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/guests_nike_air_jordan_nba_projection_show_salt_lake_city.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Court Projection Mapping for Basketball Courts and Ice Rinks",
+        "id": "lf30h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Court Projection Mapping for Basketball Courts and Ice Rinks",
+        "id": "lf30h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf30h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf30-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf30-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf30-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf30b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Before tip-off or puck drop, the biggest blank surface in the building is the one the players are about to use. With the house lights down, a court or a sheet of ice can become part of the pregame show: team colors running end to end, a logo building at center court, or a line of light tracing the boundary."
+         },
+         {
+          "t": "p",
+          "h": "Projection can transform walls, floors and even entire buildings at sports events. But the playing surface is where every fan is already looking. If you are planning a pre-game show, <a href=\"/contact-us\">tell us about the venue and the surface</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/wild_child_outdoor_colorful_playground.webp",
+        "alt": "Colorful outdoor play space at the Wild Child Lumens Gallery",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf30-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How court projection mapping works on a playing surface",
+        "id": "lf30b48"
+       },
+       {
+        "t": "g",
+        "id": "lf30b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "To a projector, a court or rink is a floor like any other, provided the surface is stable and within the projector's range. We can project onto almost any non-transparent surface, including floors, as long as the conditions support a clear image."
+         },
+         {
+          "t": "p",
+          "h": "Light is the deciding factor. Too much ambient light or a highly reflective surface can wash out the image, so we assess the room lighting and surface color before determining the required projector brightness."
+         },
+         {
+          "t": "p",
+          "h": "Placement comes next. A space with people moving in every direction affects how bright the image needs to be, how shadows are managed and where equipment can go. Specialty optics can help reduce shadow risks and keep hardware out of the audience footprint."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf30-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle",
+        "id": "lf30b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Survey and mapping.</strong> We measure every surface, note ambient light conditions and map the geometry, then align the projection and calibrate until the image sits exactly where it should."
+         },
+         {
+          "h": "<strong>Blending across the surface.</strong> Where several projectors share the surface, a graduated dimming curve in each overlap keeps brightness even, and we calibrate white point, color balance and gamma so the units match."
+         },
+         {
+          "h": "<strong>Content for the team.</strong> We match the team's colors, typography and motion style, and we design for the specific surface."
+         },
+         {
+          "h": "<strong>Stats and crowd moments.</strong> Projection can display player stats, highlight key plays or carry custom messages for the crowd."
+         },
+         {
+          "h": "<strong>Sound and light in sync.</strong> The visuals are synchronized with the audio system and any stage lighting."
+         },
+         {
+          "h": "<strong>Test runs.</strong> We recommend a test run at least a week before the event to confirm alignment and brightness."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf30-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Courts, rinks and the light around them",
+        "id": "lf30b72"
+       },
+       {
+        "t": "g",
+        "id": "lf30b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Basketball courts</strong> are watched from every side, so logos and text need to read from more than one stand."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Ice rinks</strong> bring their own lighting and surface color, which is exactly what the survey checks before the projector spec is set."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Overhead light</strong> matters on both. Whatever the surface, we avoid placing the projection near direct sunlight or bright overhead lights."
+         },
+         {
+          "t": "p",
+          "h": "Shows across concourses, plazas and fan zones are covered on our stadium and arena page, and interactive floors for lobbies and dance floors on our floor projection page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf30-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Related projects we have delivered",
+        "id": "lf30b84"
+       },
+       {
+        "t": "g",
+        "id": "lf30b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "These are the closest published projects to a court show: a court on a building, an interactive floor and a ceiling-mounted array."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/nike-building-projection\">Nike Air Jordan at the 2023 NBA All-Star Game</a>: Building-scale projection turned the facade of the Radisson Hotel outside the Vivint Arena into a dynamic court, with an image over 40,000 sq ft."
+           },
+           {
+            "h": "<a href=\"/projects/interactive-museum-wild-child\">Wild Child Lumens Gallery</a>: Four projectors and three motion-sensing cameras created reactive visuals, including a magical terrarium where footsteps sprouted plants, in a gallery that ran for four months in 2019."
+           },
+           {
+            "h": "<a href=\"/projects/dreambox360-5d-immersive-entertainment\">DREAMBOX360</a>: Eight ceiling-mounted Optoma 4K projectors are calibrated for seamless, shadowless 360-degree projections."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf30q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about court and rink shows",
+        "id": "lf30q96"
+       },
+       {
+        "t": "g",
+        "id": "lf30q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf30q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead should we plan?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf30q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "A typical custom projection mapping project takes 4 to 6 weeks from concept to execution.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does the arena need to be dark?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf30q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Darker helps. In dark, controlled rooms, higher native contrast helps imagery appear dimensional and improves shadow detail.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will players or crew cast shadows on the image?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf30q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on where the projectors sit, which is why placement is planned around the people who will be on the surface.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf30q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf30q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf30-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf30b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your court or rink show",
+        "id": "lf30b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the venue, whether it is a court or a rink, the event date and what the show should say about the team. We will come back with how we would map the surface and light it. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/court-ice-floor",
+ "path": "/services/projection-mapping/court-ice-floor",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/court-ice-floor"
+}

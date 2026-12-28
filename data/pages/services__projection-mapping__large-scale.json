@@ -1,0 +1,841 @@
+{
+ "title": "Large Scale Projection Mapping Services | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Large scale projection mapping for towers, stadiums and convention halls, with many projectors blended into one canvas built to read from far away."
+  ],
+  [
+   "og:title",
+   "Large Scale Projection Mapping Services | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/large-scale"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Large scale projection mapping for towers, stadiums and convention halls, with many projectors blended into one canvas built to read from far away."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Large Scale Projection Mapping Services | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Large scale projection mapping for towers, stadiums and convention halls, with many projectors blended into one canvas built to read from far away."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/large-scale",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/large-scale#service\",\"name\":\"Large Scale Projection Mapping\",\"serviceType\":\"Large scale projection mapping\",\"description\":\"Large scale projection mapping for towers, stadiums and convention halls, with many projectors blended into one canvas built to read from far away.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/large-scale\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/large-scale#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/large-scale\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How many projectors will our show need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the surface size, the throw distance and the light around it, which is why we measure first and build a lumen budget. Our published shows range from 18 projectors in a convention hall to 61 across two faces of the Stratosphere.\"}},{\"@type\":\"Question\",\"name\":\"Which projectors do you use?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We frequently deploy Panasonic projectors with ET-DLE lenses, Barco bodies with FLD and FLD Plus lenses, and Christie installation lenses for large venues.\"}},{\"@type\":\"Question\",\"name\":\"What should we send to start?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Share your floor plan or site plan, the surface dimensions and your creative brief. From there we run the lumen calculations, recommend lenses and a projector family, and build a previsualization.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/large-scale#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Large Scale Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/large-scale\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-large-scale page_id-325",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf21h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/nike-best-shots-edited-9.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Large Scale Projection Mapping for Towers, Stadiums and Halls",
+        "id": "lf21h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Large Scale Projection Mapping for Towers, Stadiums and Halls",
+        "id": "lf21h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf21h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf21-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf21-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf21-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf21b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Some canvases are too big for one projector, or even ten. A hotel tower, a casino facade or a convention hall wrapped wall to wall needs an array of projectors that behaves like a single image, with no seam anyone in the crowd can find."
+         },
+         {
+          "t": "p",
+          "h": "That is the work we do for brand takeovers and civic-scale spectacles. If your surface is measured in tens of thousands of square feet, <a href=\"/contact-us\">send us the site and the date</a> and we will start with the numbers."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana_projection_mapping_02_2022_1_1_1__3_.webp",
+        "alt": "The Tropicana tower covered in a projected video game during the 2022 world record",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf21-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What large scale projection mapping takes",
+        "id": "lf21b48"
+       },
+       {
+        "t": "g",
+        "id": "lf21b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Large scale projection mapping divides one huge surface into zones, gives each zone a projector, and blends the edges so the whole structure plays as one animated surface. It exists because a single projector has limits in image size, brightness and resolution. Every unit we add extends coverage, adds pixels and raises light output."
+         },
+         {
+          "t": "p",
+          "h": "The defining technical point is distance. Stadiums, high rises, civic buildings and large facades demand precise planning around throw distance, lens selection, surface material, ambient light and viewing zones. So the content is written for distance too, using the architecture for depth and story beats that still read from far away."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf21-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Our part in a multi-projector show",
+        "id": "lf21b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Measurements before anything else.</strong> We capture throw distances, target image sizes, rigging positions and sightlines, then calculate the throw ratios and narrow the lens options."
+         },
+         {
+          "h": "<strong>A lumen budget.</strong> We build lumen budgets that account for lens position, overlaps and ambient light, and we keep projector models and lens families consistent across the array so color and brightness match."
+         },
+         {
+          "h": "<strong>Overlap and stacking.</strong> Overlap zones are often 15 to 33 percent of each image. Where a show needs more light rather than more size, we stack projectors on top of each other, and on large shows we often blend and stack at once."
+         },
+         {
+          "h": "<strong>Rigging and alignment.</strong> Solid rigging systems, laser alignment tools and fine-grain warping software let us join images with pixel-perfect accuracy. Our guide to <a href=\"/blending-multiple-projectors-creating-seamless-large-scale-visuals\">blending multiple projectors</a> explains the method in full."
+         },
+         {
+          "h": "<strong>Content sized for the canvas.</strong> Our content team designs with blend zones, aspect ratios and resolution scaling in mind, so no key moment lands in a seam. More projectors mean more pixels, so storage, playback and render times are planned with it."
+         },
+         {
+          "h": "<strong>A recalibration plan.</strong> Heat, vibration and space usage can nudge alignment, so we build in time and tools for quick touch-ups or automated recalibration."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf21-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How the plan changes from tower to arena to hall",
+        "id": "lf21b72"
+       },
+       {
+        "t": "g",
+        "id": "lf21b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Towers and high rises.</strong> Height pushes the projectors away from the surface and up onto scaffolding. Outdoor work also needs weather-proofing and high-lumen projectors to cut through city glow. Single-building shows have their own page on <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>, and the open-air conditions are covered on <a href=\"/services/projection-mapping/outdoor\">outdoor projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Stadiums and arenas.</strong> Stadium interiors are split into zones in the same way as a facade, with each edge blended into the next. Pregame and halftime shows are covered on <a href=\"/services/projection-mapping/stadiums-arenas\">stadium projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Convention halls and indoor venues.</strong> Indoors the distances shrink, but the canvas can still run around a whole room. Here the challenge is matching brightness and color across many units on curved and flat walls at once."
+         },
+         {
+          "t": "p",
+          "h": "Civic icons and statues sit on <a href=\"/services/projection-mapping/landmarks-monuments\">landmark projection mapping</a>, river spans on <a href=\"/services/projection-mapping/bridges\">bridge projection mapping</a> and natural rock faces on <a href=\"/services/projection-mapping/mountains-cliffs\">mountain projection mapping</a>. For shows that move from city to city, see <a href=\"/services/projection-mapping/mobile-touring\">mobile projection mapping</a>; for citywide light trails, see <a href=\"/services/projection-mapping/light-festivals\">light festival projection mapping</a>; and for depth illusions at any size, see <a href=\"/services/projection-mapping/3d-projection-mapping\">3D projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf21-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Large shows we have engineered",
+        "id": "lf21b84"
+       },
+       {
+        "t": "g",
+        "id": "lf21b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/tropicana-world-record\">Tropicana world record</a>, Las Vegas. In 2022, thirty-eight Barco projectors and a few spares, fifty units in all, were blended, warped and mapped into one display. It was recorded as 47,397 square feet and live-streamed to tens of thousands of viewers around the globe."
+           },
+           {
+            "h": "<a href=\"/projects/nike-building-projection\">Nike Air Jordan at the NBA All-Star Game</a>, Salt Lake City. Over 20 32k 4k Barco projectors, aligned to the shape of the Radisson Hotel, created an image over 40,000 sqft. To hold the aspect ratio on the building's unusual orientation, our team mounted the projectors on 40ft of scaffolding."
+           },
+           {
+            "h": "<a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Don Julio on the Stratosphere</a>, Las Vegas. We projected on the south and east faces of the 1,149-foot tower, from one site 1000 ft away and another at 650ft. Two large scaffolding rigs carried custom weatherproof enclosures, and the show could be seen from the outskirts of Las Vegas."
+           },
+           {
+            "h": "<a href=\"/projects/toyota-convention-projection-mapping\">Toyota Dealer Meeting at Mandalay Bay</a>, Las Vegas. Six Panasonic PT-RQ22KU 4K projectors covered the curved front wall while twelve Barco UDX-4K32 projectors powered the surrounding walls, with edge-blending and color calibration across all surfaces."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf21q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What clients ask about big-canvas shows",
+        "id": "lf21q96"
+       },
+       {
+        "t": "g",
+        "id": "lf21q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf21q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How many projectors will our show need?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf21q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the surface size, the throw distance and the light around it, which is why we measure first and build a lumen budget. Our published shows range from 18 projectors in a convention hall to 61 across two faces of the Stratosphere.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Which projectors do you use?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf21q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "We frequently deploy Panasonic projectors with ET-DLE lenses, Barco bodies with FLD and FLD Plus lenses, and Christie installation lenses for large venues.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What should we send to start?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf21q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Share your floor plan or site plan, the surface dimensions and your creative brief. From there we run the lumen calculations, recommend lenses and a projector family, and build a previsualization.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf21q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf21q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf21-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf21b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Start planning your large scale show",
+        "id": "lf21b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the structure, the date, and where the audience will gather. We will come back with the throw distances, projector count and rigging the show needs. To see every surface we work on, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> today."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/large-scale",
+ "path": "/services/projection-mapping/large-scale",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/large-scale"
+}

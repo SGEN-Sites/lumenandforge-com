@@ -1,0 +1,847 @@
+{
+ "title": "Building Projection Mapping Services | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Expert building projection mapping for towers, hotels and venues. We’re the Las Vegas team behind the Tropicana world record and Nike’s NBA All-Star facade."
+  ],
+  [
+   "og:title",
+   "Building Projection Mapping Services | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/building-projection"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Expert building projection mapping for towers, hotels and venues. We’re the Las Vegas team behind the Tropicana world record and Nike’s NBA All-Star facade."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Building Projection Mapping Services | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Expert building projection mapping for towers, hotels and venues. We’re the Las Vegas team behind the Tropicana world record and Nike’s NBA All-Star facade."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/building-projection",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/building-projection#service\",\"name\":\"Building Projection Mapping\",\"serviceType\":\"Building projection mapping\",\"description\":\"Expert building projection mapping for towers, hotels and venues. We’re the Las Vegas team behind the Tropicana world record and Nike’s NBA All-Star facade.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/building-projection\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/building-projection#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/building-projection\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do we need permission to project onto a building?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Projecting onto private property needs the owner\\u0027s consent, and many cities and municipalities have specific regulations governing outdoor advertising, including projection mapping. Our guide to projection mapping and the law explains what to plan for. On the McLaren x Mastercard show at the Stratosphere, our setup required coordination with local authorities to secure and section off a dedicated area.\"}},{\"@type\":\"Question\",\"name\":\"How far away do the projectors go?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the building and the lens. Long throw lenses, above about 2.0:1, are used for rooftops and across-street installations. Our guide to choosing a projector explains throw ratios in more detail.\"}},{\"@type\":\"Question\",\"name\":\"Can the show run in bad weather?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Outdoor shows are planned for it. For the Nike show in Salt Lake City, we custom-manufactured four weather enclosures equipped with climate control technology to protect the equipment.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/building-projection#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Building Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/building-projection\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-building-projection page_id-308",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf4h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/09/img_0569.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Building Projection Mapping for Towers, Hotels and Venues",
+        "id": "lf4h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Building Projection Mapping for Towers, Hotels and Venues",
+        "id": "lf4h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf4h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf4-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf4-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf4-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf4b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A building facade is a screen no one on the street can miss. We turn towers, hotel facades and venue exteriors into moving canvases for brand launches, celebrations and public shows, with content built to fit every ledge, window and column."
+         },
+         {
+          "t": "p",
+          "h": "Lumen &amp; Forge is a Las Vegas-based creative technology and immersive experience company, and we take facade shows from first idea to the last night on site. If you have a building and a date in mind, <a href=\"/contact-us\">tell us about your facade project</a> and we will scope it with you."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tropicana_scaffold_projectors_full__1_.webp",
+        "alt": "Projectors mounted on scaffolding for the Tropicana world record projection in Las Vegas",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf4-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How building projection mapping fits your facade",
+        "id": "lf4b48"
+       },
+       {
+        "t": "g",
+        "id": "lf4b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Building projection mapping is not a picture thrown at a wall. The content is drawn to the exact shape of the structure, so light lands on the architecture instead of spilling across it: a window frame can glow, a column can crack open, a whole tower can turn into a product."
+         },
+         {
+          "t": "p",
+          "h": "That fit starts with measurement. Complex methods such as photogrammetry can be used to create an accurate 3D rendering of the projection surface before content production begins. Our designers then animate on that model, so the show is built for the real building rather than a flat rectangle, and the alignment on the night is a matter of calibration, not guesswork."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf4-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on a facade show",
+        "id": "lf4b60"
+       },
+       {
+        "t": "g",
+        "id": "lf4b62",
+        "k": [
+         {
+          "t": "p",
+          "h": "Lumen &amp; Forge covers the full lifecycle of an immersive project: creative concepting and event design, 3D animation and custom content production, technical engineering, hardware procurement, and live-event execution. On a building, that means:"
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong>Survey and scan.</strong> Common capture methods include tripod laser scanning, mobile or handheld LiDAR, photogrammetry from calibrated photos, and drone-based scanning for facades and rooftops."
+           },
+           {
+            "h": "<strong>Projection design.</strong> Large facades demand precise planning around throw distance, lens selection, surface material, ambient light, and viewing zones."
+           },
+           {
+            "h": "<strong>Custom content.</strong> Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team builds the show on the scanned model of your building."
+           },
+           {
+            "h": "<strong>Blending and brightness.</strong> Edge blending lets several projectors behave as one image, and we plan the overlap zones, often 15 to 33 percent of each image."
+           },
+           {
+            "h": "<strong>Weather and rigging.</strong> For outdoor shows we build what the site needs, from scaffold towers to climate-controlled projector enclosures."
+           },
+           {
+            "h": "<strong>Crew on the night.</strong> Our in-house team spans creative directors, animators, projection engineers, and on-site technicians."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf4-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Towers, hotels and venue exteriors",
+        "id": "lf4b72"
+       },
+       {
+        "t": "g",
+        "id": "lf4b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "The building sets the plan. A tall tower viewed from across a city needs long-throw lenses and a lot of light: outdoors and on buildings, it is common to use multiple 20,000 to 50,000 lumen projectors and often stacked for brightness. A hotel facade brings its own limits. On the Radisson Hotel in Salt Lake City, the unique orientation of the building made the aspect ratio a challenge, so our team mounted the projectors on 40ft of scaffolding."
+         },
+         {
+          "t": "p",
+          "h": "Smaller buildings follow the same method at a different scale. At the Chabad of Summerlin, our technicians set up two 4K projectors at opposite sides of the synagogue and edge-blended them to reduce shadow on the building."
+         },
+         {
+          "t": "p",
+          "h": "Some buildings have their own pages. Monuments and civic icons are covered on <a href=\"/services/projection-mapping/landmarks-monuments\">landmark projection mapping</a>, and heritage sites on <a href=\"/services/projection-mapping/historic-buildings\">historic building projection</a>. For ornate columns and arches, see <a href=\"/services/projection-mapping/3d-architectural-mapping\">3D architectural mapping</a>, and for multi-projector, city-scale shows, see <a href=\"/services/projection-mapping/large-scale\">large scale projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf4-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Building projects we have delivered",
+        "id": "lf4b84"
+       },
+       {
+        "t": "g",
+        "id": "lf4b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/tropicana-world-record\">Tropicana world record</a>.</strong> In 2022 we projected a live multiplayer video game across the Tropicana, recorded as 47,397 square feet and beating the previous world record by over 8,000 square feet."
+           },
+           {
+            "h": "<strong><a href=\"/projects/nike-building-projection\">Nike Air Jordan at the 2023 NBA All-Star Game</a>, Salt Lake City.</strong> With Elite Media Inc., we covered the Radisson Hotel outside the Vivint Arena with a display of over 40,000 square feet and four climate-controlled weather enclosures."
+           },
+           {
+            "h": "<strong><a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Don Julio 1942 on the Stratosphere</a>, Las Vegas.</strong> In February 2024, during Super Bowl week, we projected onto the south and east faces of the tower with 63 high-powered projectors of 30,000 lumens each, for 4 nights from 7 pm to 2 am."
+           },
+           {
+            "h": "<strong><a href=\"/projects/texas-tech-100th-anniversary-celebration\">Texas Tech centennial</a>.</strong> For the university's 100th anniversary in February 2023, seven 4K Barco projectors on custom truss turned the Administration Building into a 5-minute show built from archival media and new motion graphics."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf4q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Building projection FAQ",
+        "id": "lf4q96"
+       },
+       {
+        "t": "g",
+        "id": "lf4q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf4q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need permission to project onto a building?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf4q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Projecting onto private property needs the owner's consent, and many cities and municipalities have specific regulations governing outdoor advertising, including projection mapping. Our guide to <a href=\"/guerrilla-projection-mapping-and-the-law-what-advertisers-should-know\">projection mapping and the law</a> explains what to plan for. On the McLaren x Mastercard show at the Stratosphere, our setup required coordination with local authorities to secure and section off a dedicated area.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far away do the projectors go?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf4q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the building and the lens. Long throw lenses, above about 2.0:1, are used for rooftops and across-street installations. Our guide to <a href=\"/how-to-choose-the-right-projector-for-your-immersive-installation\">choosing a projector</a> explains throw ratios in more detail.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the show run in bad weather?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf4q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Outdoor shows are planned for it. For the Nike show in Salt Lake City, we custom-manufactured four weather enclosures equipped with climate control technology to protect the equipment.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf4q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf4q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf4-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf4b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your building show with us",
+        "id": "lf4b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the address of the building, your show dates, and who you want to reach, and we will come back with a plan for surveying, projection and content. You can also browse our other <a href=\"/services/projection-mapping\">projection mapping services</a>, or go straight to <a href=\"/contact-us\">contact us</a> to book a call."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/building-projection",
+ "path": "/services/projection-mapping/building-projection",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/building-projection"
+}

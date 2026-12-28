@@ -1,0 +1,5149 @@
+{
+ "title": "Event Design & 3D Rendering Services | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Photorealistic 3D event renderings, video renders and CAD drawings that turn concepts into build-ready layouts, built in Cinema 4D, Octane and AutoCAD."
+  ],
+  [
+   "og:title",
+   "Event Design & 3D Rendering Services | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/event-and-project-design"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Photorealistic 3D event renderings, video renders and CAD drawings that turn concepts into build-ready layouts, built in Cinema 4D, Octane and AutoCAD."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Event Design & 3D Rendering Services | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Photorealistic 3D event renderings, video renders and CAD drawings that turn concepts into build-ready layouts, built in Cinema 4D, Octane and AutoCAD."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/event-and-project-design",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/event-and-project-design#service\",\"name\":\"Event And Project Design\",\"serviceType\":\"Event and project design\",\"description\":\"From early-stage renders to full event architecture, we design the entire experience, not just the visuals.\",\"url\":\"https://lumenandforge.com/services/event-and-project-design\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"United States\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/event-and-project-design#faq\",\"url\":\"https://lumenandforge.com/services/event-and-project-design\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is photorealistic 3D rendering, and why do I need it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Photorealistic rendering converts a 3D model into an image so lifelike it could pass for a photograph of something that doesn\\u0027t exist yet. We use industry-standard tools like Cinema 4D, Unreal Engine and Octane Render to produce visuals that convey the exact look and feel of your event or product design. This is invaluable when you need to sell a concept to clients, donors, or stakeholders before a single piece of hardware is ordered. Instead of asking people to imagine your vision, you show it to them. It\\u0027s the fastest way to turn a pitch into an approval.\"}},{\"@type\":\"Question\",\"name\":\"What\\u0027s the difference between a still render and a 3D video render?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A still render captures a single moment of your design, while a video render brings the entire experience to life movement, scale, lighting transitions, and the surrounding environment. Video renders are built from accurately calculated dimensions, so what you see is true to scale and true to what gets delivered. They\\u0027re a powerful tool for websites, promotional materials, social media, and sponsor pitches, generating a genuine \\u0022wow\\u0022 factor. Video renders can run anywhere from a few seconds to a full advertisement-length piece. If your project moves, your visuals should too.\"}},{\"@type\":\"Question\",\"name\":\"What is event pre-visualization (previz)?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Previz lets you see your show before it\\u0027s built. We create rapid 3D prototypes of staging, projection, lighting, and audience sightlines so you can validate creative direction early and get every stakeholder aligned on what\\u0027s actually being delivered. It catches scale issues, timing problems, and technical conflicts before load-in when fixing them is cheap instead of catastrophic. You\\u0027ll receive annotated renders, lux studies, and short animations that guide production and speed up approvals. Whether it\\u0027s a ballroom keynote or a stadium spectacle, previz turns assumptions into certainty.\"}},{\"@type\":\"Question\",\"name\":\"How does previz save me money?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The most expensive problems in live production are the ones discovered on site. Previz surfaces scale conflicts, sightline issues, rigging collisions, and timing problems while they\\u0027re still just pixels long before trucks roll and crews clock in. Early visualization also means design changes happen during planning rather than during load-in, when every revision costs labor hours and rental days. When paired with budgetary previsualization, you can see exactly how each creative decision affects cost before you commit. The result is fewer change orders, cleaner installs, and a budget that holds.\"}},{\"@type\":\"Question\",\"name\":\"What is budgetary previsualization?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It\\u0027s knowing what your creative vision actually costs before you commit to it. We tie early visuals and system concepts to real-world pricing fixture counts, projector specs, playback systems, scenic scope, labor days, and logistics. We typically present multiple tiers (good / better / best) so you can decide where to invest and where to scale back. This prevents the painful moment when the approved look turns out to be undeliverable within budget. You receive a preliminary bill of materials and labor outline mapped directly to the current design, so creative and finance stay on the same page from day one.\"}},{\"@type\":\"Question\",\"name\":\"What are \\u0022layouts for approval,\\u0022 and who uses them?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"These are clear, decision-ready drawings that show exactly how your event is arranged stage position, rigging, screens, front-of-house placement, audience zones, safety clearances, and access paths, all with dimensions and notes. Venues use them to confirm feasibility, clients use them to sign off on the design, and permitting teams use them to issue approvals faster. Once approved, the layout becomes the baseline coordination document for every vendor on site. No ambiguity, no guesswork, no surprises on load-in day.\"}},{\"@type\":\"Question\",\"name\":\"What goes into your technical drawings?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Our technical documentation translates concepts into buildable reality. Drawings include ground plans, elevations, sections, rigging plots, power distribution, projector placement, cabling diagrams, and equipment layouts complete with dimensions, materials, attachment methods, and fabrication notes. We work in Rhino, AutoCAD, and Solidworks, and we can convert conceptual 3D renders directly into technical drawings for the approval phase. These documents function as a shared language across creative, engineering, and field crews, dramatically reducing errors. And when things change, we update the record so everyone stays aligned.\"}},{\"@type\":\"Question\",\"name\":\"What is tech spec planning?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tech spec planning translates creative intent into measurable requirements: brightness targets, resolution, throw distances, power loads, network architecture, signal flow, redundancy, and control protocols. Detailed specs identify failure points early and build in backups where they matter most. They also make vendor quotes dramatically more accurate rentals and bids come back clean when the requirements are explicit. The result is a technical plan that protects quality, schedule, and your reputation. It\\u0027s the difference between hoping a show works and knowing it will.\"}},{\"@type\":\"Question\",\"name\":\"Why would I need venue logistics consulting?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Because the hidden complexity of a venue is where events go sideways. We map dock access, truck routes, storage, rigging schedules, power tie-ins, cable paths, crew calls, union rules, curfews, and emergency egress. Poor logistics planning leads to delays, surprise labor costs, and last-minute redesigns we\\u0027ve learned these lessons across hundreds of installs so you don\\u0027t have to. You get a load-in/load-out plan that keeps the build efficient, safe, and predictable. The best logistics work is the kind no one notices, because nothing goes wrong.\"}},{\"@type\":\"Question\",\"name\":\"What is project visualization for products?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Project visualization combines the latest rendering technology with computer graphics so you can see your product before it\\u0027s produced. This minimizes prototype iterations, saving significant development time and money. The 3D model becomes the foundation for every future stage of manufacturing, so accurate visualization early means lower production costs and fewer errors later. It\\u0027s the same principle as event previz, applied to product development: resolve problems in pixels, not in physical materials.\"}},{\"@type\":\"Question\",\"name\":\"How early in my planning process should I engage Lumen \\u0026 Forge?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"As early as possible ideally before the budget is locked. The earlier we visualize the concept, the more options you have to refine creative direction, test feasibility, and align spend with vision. Engaging us at the concept stage means previz, budgetary tiers, and tech specs evolve together instead of being retrofitted under deadline pressure. That said, we regularly join projects mid-stream to rescue timelines, validate designs, or produce approval drawings fast. Whenever you bring us in, our job is the same: turn uncertainty into a plan you can build.\"}},{\"@type\":\"Question\",\"name\":\"What do I actually receive when I hire you for rendering or previz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Deliverables are tailored to your project, but typically include photorealistic still renders, video renders or animations, annotated previz studies, dimensioned layouts for approval, technical drawing packages, and for budgetary previz a preliminary BOM and labor outline. Everything is produced from accurately calculated dimensions, so what you approve is what gets built. Files are delivered in formats your venue, vendors, and marketing team can actually use. And because we maintain the documentation as the design evolves, you always have a current source of truth.\"}}]},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/services/event-and-project-design#video-1049144530\",\"name\":\"3D Video Renders\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1973424368-10e4b5da32c56e658ac32fe7d7b8613d980ee5bdf662c84211d0443b84b58283-d_1280?region=us\",\"uploadDate\":\"2025-01-21\",\"duration\":\"PT20S\",\"embedUrl\":\"https://player.vimeo.com/video/1049144530\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/services/event-and-project-design#video-1049144605\",\"name\":\"Render Compositing\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1973424481-42e333964f3c624f7ce2112b85ea7e2751ef6a839b2db80f8610c9d12d70957a-d_960?region=us\",\"uploadDate\":\"2025-01-21\",\"duration\":\"PT20S\",\"embedUrl\":\"https://player.vimeo.com/video/1049144605\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/services/event-and-project-design#video-1049144598\",\"name\":\"Product Visualization\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1973424466-8212213a61fa189e675f1c546334fbaa3c8d8bac4e2a728449229a31bccb18d9-d_1280?region=us\",\"uploadDate\":\"2025-01-21\",\"duration\":\"PT28S\",\"embedUrl\":\"https://player.vimeo.com/video/1049144598\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Event And Project Design\",\"item\":\"https://lumenandforge.com/services/event-and-project-design\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-event-and-project-design page_id-15",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "comp_mody7muf755bx",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/event-project-design-services.png",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mody7mugfo3yv",
+      "k": [
+       {
+        "t": "ol",
+        "k": [
+         {
+          "h": "<a href=\"/\">Home</a>"
+         },
+         {
+          "h": "/<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "/Event And Project Design"
+         }
+        ],
+        "c": "sg-breadcrumb"
+       },
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Event And Project Design",
+        "id": "ijh9o7"
+       },
+       {
+        "t": "g",
+        "id": "iepux",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#izx2g\">Capabilities</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#ixfej\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#ighjh\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogwj0bfvj5kd",
+    "k": [
+     {
+      "t": "g",
+      "id": "i3dqm",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Our Event &amp; Project Design Services",
+        "id": "i7z5l"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "First step in Turn-Key starts here",
+        "id": "i2k1u"
+       },
+       {
+        "t": "p",
+        "h": "From large scale event design to project design renderings, Lumen &amp; Forge excels at creating synergy between creativity and technical application.<br>Lumen &amp; Forge provides comprehensive Event &amp; Project Design services using industry leading CAD, 3D Modeling and Rendering tools—transforming initial concepts into build-ready layouts.<br>This critical first step in any creative technology project involves a collaborative process, working with both existing and to-be created spaces to precisely integrate advanced technology. By modeling and designing spaces for accurate estimating, fabrication, and development, stakeholders can visualize the final product through photorealistic renderings and animations—ensuring alignment, setting clear expectations, and enabling an iterative design process."
+       },
+       {
+        "t": "p",
+        "h": "Contact us and let us bring your vision to life. No project is too big.",
+        "c": "sgb-component sgb-component-heading"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"#sgp_2\">Book a Call</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Our Studio",
+        "id": "i3wbm"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Understanding the Rendering Process",
+        "id": "iesey"
+       },
+       {
+        "t": "p",
+        "h": "3D rendering transforms concepts into photorealistic visuals by combining precise modeling, detailed texturing, and advanced lighting techniques. The process typically starts with creating a virtual 3D model, followed by adding materials and lighting to simulate real-world conditions. High-powered software then calculates how light interacts with these elements, producing lifelike images or animations. This iterative workflow allows for adjustments and refinements, ensuring the final output accurately reflects the intended design and storytelling vision."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mogsidt403yr2",
+    "k": [
+     {
+      "t": "g",
+      "id": "io877",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Take A Closer Look",
+        "id": "i0kz1",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "comp_mogsnszqdhh3p",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/rectangle-940.png",
+        "k": [
+         {
+          "t": "g",
+          "id": "comp_mogss9mxj639w",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "A Deeper Look Into Animation &amp; Visual Story Telling",
+            "id": "i9kic",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#\">Watch the Film</a>",
+            "c": "sgb-component sgb-component-cta",
+            "x": 1
+           }
+          ],
+          "x": 1
+         },
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/animation-png-1.png",
+          "alt": "Iridescent 3D render crystal geometric shapes",
+          "w": 1142,
+          "h": 712,
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "takeACloserLook",
+        "c": "take-a-closer-look",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/event-design-1-1-1.webp",
+          "alt": "Event and Project Design",
+          "w": 770,
+          "h": 656,
+          "x": 1
+         },
+         {
+          "t": "g",
+          "c": "contentStyles",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "A Deeper Look Into Event &amp; Project Design",
+            "id": "takeACloserLookContent",
+            "x": 1
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#\">Watch the Film</a>",
+            "x": 1
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   },
+   {
+    "t": "sec",
+    "id": "comp_mohv7k81q9mxc",
+    "k": [
+     {
+      "t": "g",
+      "id": "izx2g",
+      "k": [
+       {
+        "t": "h",
+        "l": 4,
+        "h": "Design &amp; 3D Rendering Capabilities",
+        "id": "i9sgj"
+       },
+       {
+        "t": "p",
+        "h": "Lumen and Forge’s immersive domes can take audiences anywhere in the universe. Available in both geodesic and inflatable options, our dome venues are equipped with state-of-the-art projection systems and rock solid infrastructure. Each projection dome is tailored for unique occasions, ensuring a versatile platform for any event’s demands."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "carouselTrackz",
+    "c": "airbnb-carousel-trackz",
+    "k": [
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/evet_1_1.webp",
+          "alt": "Photorealistic Images",
+          "w": 1080,
+          "h": 608,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Photorealistic Images",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Photorealistic Images"
+         },
+         {
+          "t": "p",
+          "h": "3D image rendering is one of the most popular uses for 3D modeling and computer graphics. It allows you to create photorealistic images that are sure to impress clients and/or donors."
+         },
+         {
+          "t": "p",
+          "h": "3D image rendering uses software such as Cinema 4D and Octane Render to convert information from a 3D model into a photorealistic image render."
+         },
+         {
+          "t": "p",
+          "h": "There are many photorealistic renderings created for different reasons, but they all have one thing in common -- they create a vision of something that doesn’t exist yet. This is incredibly valuable when you’re creating an event design and looking to convey the look and feel without having to build or hire model makers to do it."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/1049144530?mute=1&loop=1&background=1&autoplay=1&playsinline=1&muted=1",
+          "title": "3D Video Renders",
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "3D Video Renders",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "3D Video Renders"
+         },
+         {
+          "t": "p",
+          "h": "Adding video to your website, promotional material, social media postings and other mediums is a novel approach to generate a “WOW” factor for your project. This video would dynamically highlight the aesthetic, scale and functionality of a project while showcasing its surrounding environment. Our video renders are done from accurately calculated dimensions, allowing us to produce video that is accurate and true to scale."
+         },
+         {
+          "t": "p",
+          "h": "As 3D animation using CAD software becomes more common, video is now being used as a way to market architectural projects and upcoming events. In lieu of video animation, enthusiasts are turning to video renderings to bring video to life. A video rendering can be a video of any length, from a few seconds to a full video advertisement."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/evet_1_5.webp",
+          "alt": "Technical Drawing",
+          "w": 1080,
+          "h": 608,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Technical Drawing",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Technical Drawing"
+         },
+         {
+          "t": "p",
+          "h": "At Lumen and Forge, we also create detailed technical drawings for your product or event design. Because if you want to sell your concept, the most important factor is the details. We make technical 3D drawings so we can show clients exactly what they will get, and also use them for planning and approval purposes."
+         },
+         {
+          "t": "p",
+          "h": "These technical diagrams consist of CAD drawings like building layouts, cabling diagrams, technical schematics, material lists, winch deck layouts and technical drawings in general. For added accuracy, we can take our conceptual 3D renders and turn them into technical drawings that can be used at the approval phase. We use software such as Rhino, AutoCAD and Solidworks to create schematic drawings that enable you to meticulously plan the logistics of your project."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/1049144605?mute=1&loop=1&background=1&autoplay=1&playsinline=1&muted=1",
+          "title": "Render Compositing",
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Render Compositing",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Render Compositing"
+         },
+         {
+          "t": "p",
+          "h": "Adding video to your website, promotional material, social media postings and other mediums is a novel approach to generate a “WOW” factor for your project. This video would dynamically highlight the aesthetic, scale and functionality of a project while showcasing its surrounding environment. Our video renders are done from accurately calculated dimensions, allowing us to produce video that is accurate and true to scale."
+         },
+         {
+          "t": "p",
+          "h": "As 3D animation using CAD software becomes more common, video is now being used as a way to market architectural projects and upcoming events. In lieu of video animation, enthusiasts are turning to video renderings to bring video to life. A video rendering can be a video of any length, from a few seconds to a full video advertisement."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/5a84cbf1ca20115df840c31211a80597d9a9da50.webp",
+          "alt": "Event Design",
+          "w": 1080,
+          "h": 608,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Event Design",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Event Design"
+         },
+         {
+          "t": "p",
+          "h": "Visualizing your event is the first step toward making it come to life. And with Lumen and Forge’s 3D event rendering services, that process has never been easier or more accessible. Our visualizations and renderings let you see the big picture (literally), putting your event design on display before anything else -- which means you can make the necessary changes in the early stages of the process, saving you time and money later."
+         },
+         {
+          "t": "p",
+          "h": "With event design, our 3D artists capture the vision behind your event and develop it into a concept illustration or presentation model. The event renderings are then used by designers, marketers and project managers alike as a tool to convey the look and feel of what the event will be like."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/1049144598?mute=1&loop=1&background=1&autoplay=1&playsinline=1&muted=1",
+          "title": "Project Visualization",
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Project Visualization",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Project Visualization"
+         },
+         {
+          "t": "p",
+          "h": "Project visualization is an exciting new application for 3D modeling. It combines the latest rendering technology with computer graphics to help you see your product before it’s produced, saving development time and money by minimizing prototype iterations. The 3D model serves as the basis for all future stages of manufacturing, so proper visualization results in lower production costs and fewer errors."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/screenshot123.png",
+          "alt": "Event Pre-Visualization",
+          "w": 1156,
+          "h": 649,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Event Pre-Visualization",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Event Pre-Visualization"
+         },
+         {
+          "t": "p",
+          "h": "See your show before it’s built. We create rapid 3D prototypes of staging, projection, lighting, and audience sightlines so you can validate creative direction early and align stakeholders on what actually gets delivered. Our previz catches scale issues, timing problems, and technical conflicts before load-in; saving time, budget, and stress."
+         },
+         {
+          "t": "p",
+          "h": "You’ll receive annotated renders, lux studies, and short animations that guide production and speed approvals. Whether it’s a ballroom keynote or a stadium spectacle, previz turns assumptions into certainty."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/wings-front-gobo-w_-all-fixtures.jpg",
+          "alt": "Layouts for Approval",
+          "w": 1920,
+          "h": 1080,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Layouts for Approval",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Layouts for Approval"
+         },
+         {
+          "t": "p",
+          "h": "Clear, decision-ready drawings that show exactly how your event is arranged. We document stage position, rigging, screens, FOH placement, audience zones, safety clearances, and access paths with dimensions and notes that eliminate guesswork."
+         },
+         {
+          "t": "p",
+          "h": "Our layouts get you faster approvals from venues, clients, and permitting teams and they become the baseline coordination document for every vendor on site. No ambiguity, no surprises."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/budget-previz.png",
+          "alt": "Budgetary Previsualization",
+          "w": 1793,
+          "h": 1002,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Budgetary Previsualization",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Budgetary Previsualization"
+         },
+         {
+          "t": "p",
+          "h": "Know what your creative vision actually costs before you commit. We tie early visuals and system concepts to real-world pricing fixture counts, projector specs, playback systems, scenic scope, labor days, and logistics. We offer multiple tiers (good/better/best) so you can choose where to invest and where to scale back."
+         },
+         {
+          "t": "p",
+          "h": "This approach prevents the painful moment when the approved look can’t be delivered within budget. You get a preliminary BOM and labor outline mapped directly to the current design."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/tech-spec2.webp",
+          "alt": "Tech Spec Planning",
+          "w": 1519,
+          "h": 1237,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Tech Spec Planning",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Tech Spec Planning"
+         },
+         {
+          "t": "p",
+          "h": "We translate creative intent into measurable requirements: brightness targets, resolution, throw distances, power loads, network architecture, signal flow, redundancy, and control protocols. Detailed specs reduce risk by identifying failure points early and building in backups where they matter."
+         },
+         {
+          "t": "p",
+          "h": "They also improve vendor accuracy quotes and rentals come back clean when the requirements are explicit. The result is a technical plan that protects quality, schedule, and your reputation."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/img_5581.webp",
+          "alt": "Venue Logistic Consulting",
+          "w": 2048,
+          "h": 1536,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Venue Logistic Consulting",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Venue Logistic Consulting"
+         },
+         {
+          "t": "p",
+          "h": "We map the hidden complexity: dock access, truck routes, storage, rigging schedules, power tie-ins, cable paths, crew calls, union rules, curfews, and emergency egress. Good logistics planning prevents delays, added labor costs, and last-minute redesigns."
+         },
+         {
+          "t": "p",
+          "h": "We’ve learned these lessons on hundreds of installs so you don’t have to. You get a load-in/load-out plan that keeps the build efficient, safe, and predictable."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "card-containerz",
+      "k": [
+       {
+        "t": "g",
+        "c": "airbnb-carousel-cardz",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/master-plan-v1-11202025_page-0001.jpg",
+          "alt": "Design and Technical Drawing",
+          "w": 2048,
+          "h": 1366,
+          "c": "card-mediaz"
+         },
+         {
+          "t": "h",
+          "l": 3,
+          "h": "Design and Technical Drawing",
+          "c": "card-contentz"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "slide-contentz",
+        "k": [
+         {
+          "t": "h",
+          "l": 4,
+          "h": "Design and Technical Drawing"
+         },
+         {
+          "t": "p",
+          "h": "Precision documentation that translates concepts into buildable reality. Our drawings include ground plans, elevations, sections, rigging plots, power distribution, projector placement, and equipment layouts with dimensions, materials, attachment methods, and fabrication notes."
+         },
+         {
+          "t": "p",
+          "h": "They function as a shared language across creative, engineering, and field crews, reducing errors and protecting scope. When things change, we update the record so everyone stays aligned. Strong drawings = fewer change orders and cleaner installs."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "i29ia",
+    "k": [
+     {
+      "t": "g",
+      "id": "ixfej",
+      "k": [
+       {
+        "t": "h",
+        "l": 4,
+        "h": "Featured Projects",
+        "id": "ix5sm"
+       },
+       {
+        "t": "p",
+        "h": "Lumen and Forge’s immersive domes can take audiences anywhere in the universe. Available in both geodesic and inflatable options, our dome venues are equipped with state-of-the-art projection systems and rock solid infrastructure. Each projection dome is tailored for unique occasions, ensuring a versatile platform for any event’s demands."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "comp_mp6l9znzyvb2v",
+    "k": [
+     {
+      "t": "g",
+      "id": "EVT_pk3Track",
+      "c": "EVT_pk3-track",
+      "k": [
+       {
+        "t": "link",
+        "href": "/projects/nike-building-projection",
+        "aria": "Nike Building Projection (NBA All-Star) - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/building_projection_advertisement_nike_beyond_air_jordan_slc.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nike Building Projection (NBA All-Star)"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "aria": "Toyota Convention Projection Mapping - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Toyota Convention Projection Mapping"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "aria": "The X Pot - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The X Pot"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "The Venetian Holiday Show - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Venetian Holiday Show"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "US Marines Luxury Home - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "US Marines Luxury Home"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Samuel Adams Air & Après - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Samuel Adams Air &amp; Après"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/las-vegas-new-years-eve-at-area-15",
+        "aria": "Las Vegas NYE at Area 15 - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/new-years-in-las-vegas-area-15-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Las Vegas NYE at Area 15"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/chabad-of-summerlin-chanukah",
+        "aria": "Chabad of Summerlin Chanukah - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Chabad of Summerlin Chanukah"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/picnic-in-the-alley-outdoor-projection-space",
+        "aria": "Picnic in the Alley - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bartender_wall_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Picnic in the Alley"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "aria": "League of Legends 360° Nightclub - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "League of Legends 360° Nightclub"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "Nat Geo \"Beneath the Blue\" - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nat Geo \"Beneath the Blue\""
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Wild Child Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toro-verde-interactive-museum",
+        "aria": "Toro Verde Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro-verde-puerto-rico-adventure-park-3d-projection-mapping-doorways-shiny-floor-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Toro Verde Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "aria": "Dreambox360 5D Entertainment - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Dreambox360 5D Entertainment"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "aria": "Renaissance Esmeralda Resort - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/aquatech-aug-trade-show-technology-11.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Renaissance Esmeralda Resort"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "aria": "360° Journey – Dominican Republic/Times Square - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dominican-republic-pop-up-dome-times-square-tourism-event-v2-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "360° Journey – Dominican Republic/Times Square"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott x Air Jordan – ComplexCon - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Travis Scott x Air Jordan – ComplexCon"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-dome-capital-one-venture",
+        "aria": "Capital One Venture Dome - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/event-domes-capital-one-venture2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Capital One Venture Dome"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep 4D Immersive Theater - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Jeep 4D Immersive Theater"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/big-sur-360-projection-event",
+        "aria": "Big Sur 360 Projection Event - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/big-sur-private-event-dome-immersive-projection-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Big Sur 360 Projection Event"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "aria": "The Dome, Miami - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Dome, Miami"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "Bitmain WDMS Crypto Conference - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Bitmain WDMS Crypto Conference"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/resorts-world-rooftop-domes",
+        "aria": "Resorts World Rooftop Domes - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/resorts-world-igloo-domes-rooftop-domes-las-vegas-lumenforge1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Resorts World Rooftop Domes"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/experiential-branding-dome-hp-toronto",
+        "aria": "HP \"Digital Detox\" – Toronto - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/hp_dome_toronto_inside_dome_guests.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "HP \"Digital Detox\" – Toronto"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-dining-experience-urban-seed",
+        "aria": "Immersive Dining – Urban Seed Gala - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban-seed-gala-hero-1920x960-min.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Immersive Dining – Urban Seed Gala"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/nike-building-projection",
+        "aria": "Nike Building Projection (NBA All-Star) - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/building_projection_advertisement_nike_beyond_air_jordan_slc.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nike Building Projection (NBA All-Star)"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "aria": "Toyota Convention Projection Mapping - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Toyota Convention Projection Mapping"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "aria": "The X Pot - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The X Pot"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "The Venetian Holiday Show - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Venetian Holiday Show"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "US Marines Luxury Home - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "US Marines Luxury Home"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Samuel Adams Air & Après - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Samuel Adams Air &amp; Après"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/las-vegas-new-years-eve-at-area-15",
+        "aria": "Las Vegas NYE at Area 15 - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/new-years-in-las-vegas-area-15-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Las Vegas NYE at Area 15"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/chabad-of-summerlin-chanukah",
+        "aria": "Chabad of Summerlin Chanukah - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Chabad of Summerlin Chanukah"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/picnic-in-the-alley-outdoor-projection-space",
+        "aria": "Picnic in the Alley - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bartender_wall_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Picnic in the Alley"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "aria": "League of Legends 360° Nightclub - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "League of Legends 360° Nightclub"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "Nat Geo \"Beneath the Blue\" - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nat Geo \"Beneath the Blue\""
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Wild Child Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toro-verde-interactive-museum",
+        "aria": "Toro Verde Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro-verde-puerto-rico-adventure-park-3d-projection-mapping-doorways-shiny-floor-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Toro Verde Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "aria": "Dreambox360 5D Entertainment - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Dreambox360 5D Entertainment"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "aria": "Renaissance Esmeralda Resort - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/aquatech-aug-trade-show-technology-11.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Renaissance Esmeralda Resort"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "aria": "360° Journey – Dominican Republic/Times Square - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dominican-republic-pop-up-dome-times-square-tourism-event-v2-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "360° Journey – Dominican Republic/Times Square"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott x Air Jordan – ComplexCon - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Travis Scott x Air Jordan – ComplexCon"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-dome-capital-one-venture",
+        "aria": "Capital One Venture Dome - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/event-domes-capital-one-venture2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Capital One Venture Dome"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep 4D Immersive Theater - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Jeep 4D Immersive Theater"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/big-sur-360-projection-event",
+        "aria": "Big Sur 360 Projection Event - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/big-sur-private-event-dome-immersive-projection-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Big Sur 360 Projection Event"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "aria": "The Dome, Miami - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Dome, Miami"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "Bitmain WDMS Crypto Conference - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Bitmain WDMS Crypto Conference"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/resorts-world-rooftop-domes",
+        "aria": "Resorts World Rooftop Domes - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/resorts-world-igloo-domes-rooftop-domes-las-vegas-lumenforge1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Resorts World Rooftop Domes"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/experiential-branding-dome-hp-toronto",
+        "aria": "HP \"Digital Detox\" – Toronto - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/hp_dome_toronto_inside_dome_guests.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "HP \"Digital Detox\" – Toronto"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-dining-experience-urban-seed",
+        "aria": "Immersive Dining – Urban Seed Gala - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban-seed-gala-hero-1920x960-min.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Immersive Dining – Urban Seed Gala"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/nike-building-projection",
+        "aria": "Nike Building Projection (NBA All-Star) - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/07/building_projection_advertisement_nike_beyond_air_jordan_slc.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nike Building Projection (NBA All-Star)"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "aria": "Toyota Convention Projection Mapping - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Toyota Convention Projection Mapping"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "aria": "The X Pot - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The X Pot"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "The Venetian Holiday Show - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Venetian Holiday Show"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "US Marines Luxury Home - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "US Marines Luxury Home"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Samuel Adams Air & Après - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Samuel Adams Air &amp; Après"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/las-vegas-new-years-eve-at-area-15",
+        "aria": "Las Vegas NYE at Area 15 - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/new-years-in-las-vegas-area-15-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Las Vegas NYE at Area 15"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/chabad-of-summerlin-chanukah",
+        "aria": "Chabad of Summerlin Chanukah - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Chabad of Summerlin Chanukah"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/picnic-in-the-alley-outdoor-projection-space",
+        "aria": "Picnic in the Alley - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bartender_wall_projection.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Picnic in the Alley"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "aria": "League of Legends 360° Nightclub - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "League of Legends 360° Nightclub"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "Nat Geo \"Beneath the Blue\" - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Nat Geo \"Beneath the Blue\""
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Wild Child Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toro-verde-interactive-museum",
+        "aria": "Toro Verde Interactive Museum - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro-verde-puerto-rico-adventure-park-3d-projection-mapping-doorways-shiny-floor-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Toro Verde Interactive Museum"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "aria": "Dreambox360 5D Entertainment - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Dreambox360 5D Entertainment"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "aria": "Renaissance Esmeralda Resort - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/aquatech-aug-trade-show-technology-11.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Renaissance Esmeralda Resort"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "aria": "360° Journey – Dominican Republic/Times Square - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/dominican-republic-pop-up-dome-times-square-tourism-event-v2-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "360° Journey – Dominican Republic/Times Square"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott x Air Jordan – ComplexCon - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Travis Scott x Air Jordan – ComplexCon"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-dome-capital-one-venture",
+        "aria": "Capital One Venture Dome - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/event-domes-capital-one-venture2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Capital One Venture Dome"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep 4D Immersive Theater - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Jeep 4D Immersive Theater"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/big-sur-360-projection-event",
+        "aria": "Big Sur 360 Projection Event - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/big-sur-private-event-dome-immersive-projection-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Big Sur 360 Projection Event"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "aria": "The Dome, Miami - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "The Dome, Miami"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "Bitmain WDMS Crypto Conference - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Bitmain WDMS Crypto Conference"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/resorts-world-rooftop-domes",
+        "aria": "Resorts World Rooftop Domes - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/resorts-world-igloo-domes-rooftop-domes-las-vegas-lumenforge1.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Resorts World Rooftop Domes"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/experiential-branding-dome-hp-toronto",
+        "aria": "HP \"Digital Detox\" – Toronto - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/hp_dome_toronto_inside_dome_guests.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "HP \"Digital Detox\" – Toronto"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-dining-experience-urban-seed",
+        "aria": "Immersive Dining – Urban Seed Gala - View Project",
+        "k": [
+         {
+          "t": "g",
+          "c": "EVT_pk3-bg",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban-seed-gala-hero-1920x960-min.webp",
+          "k": []
+         },
+         {
+          "t": "g",
+          "c": "EVT_pk3-bar",
+          "k": [
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT_pk3-cta"
+           },
+           {
+            "t": "h",
+            "l": 2,
+            "h": "Immersive Dining – Urban Seed Gala"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "EVT2_carouselTrack",
+      "c": "EVT2_carousel-track",
+      "k": [
+       {
+        "t": "link",
+        "href": "/projects/nike-building-projection",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/building_projection_advertisement_nike_beyond_air_jordan_slc.webp",
+          "alt": "Nike Building Projection (NBA All-Star)"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Nike Building Projection (NBA All-Star)",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_1.webp",
+          "alt": "Toyota Convention Projection Mapping"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Toyota Convention Projection Mapping",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "alt": "The X Pot"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The X Pot",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "alt": "The Venetian Holiday Show"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Venetian Holiday Show",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "alt": "US Marines Luxury Home"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "US Marines Luxury Home",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "alt": "Samuel Adams Air & Après"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Samuel Adams Air &amp; Après",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/las-vegas-new-years-eve-at-area-15",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/new-years-in-las-vegas-area-15-2.webp",
+          "alt": "Las Vegas NYE at Area 15"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Las Vegas NYE at Area 15",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/chabad-of-summerlin-chanukah",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+          "alt": "Chabad of Summerlin Chanukah"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Chabad of Summerlin Chanukah",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/picnic-in-the-alley-outdoor-projection-space",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bartender_wall_projection.webp",
+          "alt": "Picnic in the Alley"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Picnic in the Alley",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "alt": "League of Legends 360° Nightclub"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "League of Legends 360° Nightclub",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "alt": "Nat Geo \"Beneath the Blue\""
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Nat Geo \"Beneath the Blue\"",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "alt": "Wild Child Interactive Museum"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Wild Child Interactive Museum",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toro-verde-interactive-museum",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro-verde-puerto-rico-adventure-park-3d-projection-mapping-doorways-shiny-floor-1.webp",
+          "alt": "Toro Verde Interactive Museum"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Toro Verde Interactive Museum",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "alt": "Dreambox360 5D Entertainment"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Dreambox360 5D Entertainment",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/aquatech-aug-trade-show-technology-11.webp",
+          "alt": "Renaissance Esmeralda Resort"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Renaissance Esmeralda Resort",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dominican-republic-pop-up-dome-times-square-tourism-event-v2-1.webp",
+          "alt": "360° Journey – Dominican Republic/Times Square"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "360° Journey – Dominican Republic/Times Square",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "alt": "Travis Scott x Air Jordan – ComplexCon"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Travis Scott x Air Jordan – ComplexCon",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-dome-capital-one-venture",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/event-domes-capital-one-venture2.webp",
+          "alt": "Capital One Venture Dome"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Capital One Venture Dome",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "alt": "Jeep 4D Immersive Theater"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Jeep 4D Immersive Theater",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/big-sur-360-projection-event",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/big-sur-private-event-dome-immersive-projection-1.webp",
+          "alt": "Big Sur 360 Projection Event"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Big Sur 360 Projection Event",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "alt": "The Dome, Miami"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Dome, Miami",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "alt": "Bitmain WDMS Crypto Conference"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Bitmain WDMS Crypto Conference",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/resorts-world-rooftop-domes",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/resorts-world-igloo-domes-rooftop-domes-las-vegas-lumenforge1.webp",
+          "alt": "Resorts World Rooftop Domes"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Resorts World Rooftop Domes",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/experiential-branding-dome-hp-toronto",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/hp_dome_toronto_inside_dome_guests.webp",
+          "alt": "HP \"Digital Detox\" – Toronto"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "HP \"Digital Detox\" – Toronto",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-dining-experience-urban-seed",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban-seed-gala-hero-1920x960-min.webp",
+          "alt": "Immersive Dining – Urban Seed Gala"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Immersive Dining – Urban Seed Gala",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/nike-building-projection",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/building_projection_advertisement_nike_beyond_air_jordan_slc.webp",
+          "alt": "Nike Building Projection (NBA All-Star)"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Nike Building Projection (NBA All-Star)",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_1.webp",
+          "alt": "Toyota Convention Projection Mapping"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Toyota Convention Projection Mapping",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-xpot",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/xpot-immersive-dining-project-1-1.webp",
+          "alt": "The X Pot"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The X Pot",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/the-venetian-holiday-show",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/venetian-christmas-holiday-projection-show-st-marks-square-2.webp",
+          "alt": "The Venetian Holiday Show"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Venetian Holiday Show",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/marine_ball_home_projection.webp",
+          "alt": "US Marines Luxury Home"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "US Marines Luxury Home",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/samuel_adams_air_apres_logo_wall_break_projection_trampoline.webp",
+          "alt": "Samuel Adams Air & Après"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Samuel Adams Air &amp; Après",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/las-vegas-new-years-eve-at-area-15",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/new-years-in-las-vegas-area-15-2.webp",
+          "alt": "Las Vegas NYE at Area 15"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Las Vegas NYE at Area 15",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/chabad-of-summerlin-chanukah",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_of_summerlin_chanukah_celebration_projection_mapping_blue_sparkles.webp",
+          "alt": "Chabad of Summerlin Chanukah"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Chabad of Summerlin Chanukah",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/picnic-in-the-alley-outdoor-projection-space",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bartender_wall_projection.webp",
+          "alt": "Picnic in the Alley"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Picnic in the Alley",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-space-league-of-legends",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/league_of_legends_entertainment_dancers_360_projection_dj.webp",
+          "alt": "League of Legends 360° Nightclub"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "League of Legends 360° Nightclub",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "alt": "Nat Geo \"Beneath the Blue\""
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Nat Geo \"Beneath the Blue\"",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/interactive-museum-wild-child",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/wildchild-interactive-museum-12-1080x607-1.webp",
+          "alt": "Wild Child Interactive Museum"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Wild Child Interactive Museum",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/toro-verde-interactive-museum",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro-verde-puerto-rico-adventure-park-3d-projection-mapping-doorways-shiny-floor-1.webp",
+          "alt": "Toro Verde Interactive Museum"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Toro Verde Interactive Museum",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/dreambox360-5d-immersive-entertainment",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_arctic_ghost_ship_3d_animation__2_.webp",
+          "alt": "Dreambox360 5D Entertainment"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Dreambox360 5D Entertainment",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/aquatech-aug-trade-show-technology-11.webp",
+          "alt": "Renaissance Esmeralda Resort"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Renaissance Esmeralda Resort",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dominican-republic-pop-up-dome-times-square-tourism-event-v2-1.webp",
+          "alt": "360° Journey – Dominican Republic/Times Square"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "360° Journey – Dominican Republic/Times Square",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/travis_scott_cactus_jack_domes_t_rex_cactuscon_event_las_vegas_jumpman_jordan_nike_collaboration_outpost.webp",
+          "alt": "Travis Scott x Air Jordan – ComplexCon"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Travis Scott x Air Jordan – ComplexCon",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/360-projection-dome-capital-one-venture",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/event-domes-capital-one-venture2.webp",
+          "alt": "Capital One Venture Dome"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Capital One Venture Dome",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/simulation-jeep-dome3-1080x720-2.webp",
+          "alt": "Jeep 4D Immersive Theater"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Jeep 4D Immersive Theater",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/big-sur-360-projection-event",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/big-sur-private-event-dome-immersive-projection-1.webp",
+          "alt": "Big Sur 360 Projection Event"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Big Sur 360 Projection Event",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/worlds-largest-projection-dome-miami",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/miami-largest-dome-interior-visuals-immersive-projection-mapping-1-1.webp",
+          "alt": "The Dome, Miami"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "The Dome, Miami",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_trade_show_technology_antminer_projection_closeup__2_.webp",
+          "alt": "Bitmain WDMS Crypto Conference"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Bitmain WDMS Crypto Conference",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/resorts-world-rooftop-domes",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/resorts-world-igloo-domes-rooftop-domes-las-vegas-lumenforge1.webp",
+          "alt": "Resorts World Rooftop Domes"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Resorts World Rooftop Domes",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/experiential-branding-dome-hp-toronto",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/hp_dome_toronto_inside_dome_guests.webp",
+          "alt": "HP \"Digital Detox\" – Toronto"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "HP \"Digital Detox\" – Toronto",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "link",
+        "href": "/projects/immersive-dining-experience-urban-seed",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban-seed-gala-hero-1920x960-min.webp",
+          "alt": "Immersive Dining – Urban Seed Gala"
+         },
+         {
+          "t": "g",
+          "c": "EVT2_overlay",
+          "k": [
+           {
+            "t": "p",
+            "h": "Immersive Dining – Urban Seed Gala",
+            "c": "EVT2_title"
+           },
+           {
+            "t": "p",
+            "h": "View Project",
+            "c": "EVT2_btn"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "<a href=\"/projects\">See All Projects</a>",
+    "c": "sgb-component sgb-component-cta",
+    "x": 1
+   },
+   {
+    "t": "p",
+    "h": "<a href=\"/projects\">See All Projects</a>",
+    "c": "sgb-component sgb-component-cta"
+   },
+   {
+    "t": "sec",
+    "id": "comp_modw4enn0bvom",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "ighjh",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Event and Project Design FAQ",
+        "id": "ixl0j"
+       },
+       {
+        "t": "g",
+        "id": "iqjav",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-iggr2",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is photorealistic 3D rendering, and why do I need it?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Photorealistic rendering converts a 3D model into an image so lifelike it could pass for a photograph of something that doesn't exist yet. We use industry-standard tools like Cinema 4D, Unreal Engine and Octane Render to produce visuals that convey the exact look and feel of your event or product design. This is invaluable when you need to sell a concept to clients, donors, or stakeholders before a single piece of hardware is ordered. Instead of asking people to imagine your vision, you show it to them. It's the fastest way to turn a pitch into an approval.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What's the difference between a still render and a 3D video render?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A still render captures a single moment of your design, while a video render brings the entire experience to life movement, scale, lighting transitions, and the surrounding environment. Video renders are built from accurately calculated dimensions, so what you see is true to scale and true to what gets delivered. They're a powerful tool for websites, promotional materials, social media, and sponsor pitches, generating a genuine \"wow\" factor. Video renders can run anywhere from a few seconds to a full advertisement-length piece. If your project moves, your visuals should too.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is event pre-visualization (previz)?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Previz lets you see your show before it's built. We create rapid 3D prototypes of staging, projection, lighting, and audience sightlines so you can validate creative direction early and get every stakeholder aligned on what's actually being delivered. It catches scale issues, timing problems, and technical conflicts before load-in when fixing them is cheap instead of catastrophic. You'll receive annotated renders, lux studies, and short animations that guide production and speed up approvals. Whether it's a ballroom keynote or a stadium spectacle, previz turns assumptions into certainty.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How does previz save me money?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "The most expensive problems in live production are the ones discovered on site. Previz surfaces scale conflicts, sightline issues, rigging collisions, and timing problems while they're still just pixels long before trucks roll and crews clock in. Early visualization also means design changes happen during planning rather than during load-in, when every revision costs labor hours and rental days. When paired with budgetary previsualization, you can see exactly how each creative decision affects cost before you commit. The result is fewer change orders, cleaner installs, and a budget that holds.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is budgetary previsualization?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-4",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It's knowing what your creative vision actually costs before you commit to it. We tie early visuals and system concepts to real-world pricing fixture counts, projector specs, playback systems, scenic scope, labor days, and logistics. We typically present multiple tiers (good / better / best) so you can decide where to invest and where to scale back. This prevents the painful moment when the approved look turns out to be undeliverable within budget. You receive a preliminary bill of materials and labor outline mapped directly to the current design, so creative and finance stay on the same page from day one.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What are \"layouts for approval,\" and who uses them?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-5",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "These are clear, decision-ready drawings that show exactly how your event is arranged stage position, rigging, screens, front-of-house placement, audience zones, safety clearances, and access paths, all with dimensions and notes. Venues use them to confirm feasibility, clients use them to sign off on the design, and permitting teams use them to issue approvals faster. Once approved, the layout becomes the baseline coordination document for every vendor on site. No ambiguity, no guesswork, no surprises on load-in day.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What goes into your technical drawings?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-6",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Our technical documentation translates concepts into buildable reality. Drawings include ground plans, elevations, sections, rigging plots, power distribution, projector placement, cabling diagrams, and equipment layouts complete with dimensions, materials, attachment methods, and fabrication notes. We work in Rhino, AutoCAD, and Solidworks, and we can convert conceptual 3D renders directly into technical drawings for the approval phase. These documents function as a shared language across creative, engineering, and field crews, dramatically reducing errors. And when things change, we update the record so everyone stays aligned.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is tech spec planning?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-7",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Tech spec planning translates creative intent into measurable requirements: brightness targets, resolution, throw distances, power loads, network architecture, signal flow, redundancy, and control protocols. Detailed specs identify failure points early and build in backups where they matter most. They also make vendor quotes dramatically more accurate rentals and bids come back clean when the requirements are explicit. The result is a technical plan that protects quality, schedule, and your reputation. It's the difference between hoping a show works and knowing it will.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Why would I need venue logistics consulting?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-8",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Because the hidden complexity of a venue is where events go sideways. We map dock access, truck routes, storage, rigging schedules, power tie-ins, cable paths, crew calls, union rules, curfews, and emergency egress. Poor logistics planning leads to delays, surprise labor costs, and last-minute redesigns we've learned these lessons across hundreds of installs so you don't have to. You get a load-in/load-out plan that keeps the build efficient, safe, and predictable. The best logistics work is the kind no one notices, because nothing goes wrong.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What is project visualization for products?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-9",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Project visualization combines the latest rendering technology with computer graphics so you can see your product before it's produced. This minimizes prototype iterations, saving significant development time and money. The 3D model becomes the foundation for every future stage of manufacturing, so accurate visualization early means lower production costs and fewer errors later. It's the same principle as event previz, applied to product development: resolve problems in pixels, not in physical materials.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How early in my planning process should I engage Lumen &amp; Forge?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-10",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "As early as possible ideally before the budget is locked. The earlier we visualize the concept, the more options you have to refine creative direction, test feasibility, and align spend with vision. Engaging us at the concept stage means previz, budgetary tiers, and tech specs evolve together instead of being retrofitted under deadline pressure. That said, we regularly join projects mid-stream to rescue timelines, validate designs, or produce approval drawings fast. Whenever you bring us in, our job is the same: turn uncertainty into a plan you can build.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What do I actually receive when I hire you for rendering or previz?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-iggr2-11",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Deliverables are tailored to your project, but typically include photorealistic still renders, video renders or animations, annotated previz studies, dimensioned layouts for approval, technical drawing packages, and for budgetary previz a preliminary BOM and labor outline. Everything is produced from accurately calculated dimensions, so what you approve is what gets built. Files are delivered in formats your venue, vendors, and marketing team can actually use. And because we maintain the documentation as the design evolves, you always have a current source of truth.",
+                "c": "sg-accordion-body",
+                "x": 1
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "iie3w",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Do you have more questions?",
+            "id": "i8sui"
+           },
+           {
+            "t": "p",
+            "h": "Didn't find what you were looking for? Our team is happy to walk you through your project and answer anything else."
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/event-and-project-design",
+ "path": "/services/event-and-project-design",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/event-and-project-design"
+}

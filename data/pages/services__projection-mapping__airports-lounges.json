@@ -1,0 +1,865 @@
+{
+ "title": "Immersive Airport Experience Design | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "An immersive airport experience for terminals, transit halls and airline lounges, with projection planned for bright spaces and travelers on the move."
+  ],
+  [
+   "og:title",
+   "Immersive Airport Experience Design | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/airports-lounges"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "An immersive airport experience for terminals, transit halls and airline lounges, with projection planned for bright spaces and travelers on the move."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Airport Experience Design | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "An immersive airport experience for terminals, transit halls and airline lounges, with projection planned for bright spaces and travelers on the move."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/airports-lounges",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/airports-lounges#service\",\"name\":\"Immersive Airport Experience Design\",\"serviceType\":\"Immersive airport experience\",\"description\":\"An immersive airport experience for terminals, transit halls and airline lounges, with projection planned for bright spaces and travelers on the move.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/airports-lounges\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/airports-lounges#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/airports-lounges\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can projection work in a terminal full of daylight?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the surface and the output. Daylight halls need high-lumen projectors and careful placement, and LED\\u0027s superior contrast ratio makes it ideal for viewing in environments with lots of ambient light. We look at both before recommending either.\"}},{\"@type\":\"Question\",\"name\":\"Can it run all day, every day?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, with the right equipment. If your show runs daily or operates for extended periods, laser projection dramatically reduces operational headaches.\"}},{\"@type\":\"Question\",\"name\":\"How is it maintained without closing the area?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For LED walls in permanent retail and lobby installations, fine-pitch LED with front-service modules allows maintenance without removing the wall or disrupting surrounding architecture.\"}},{\"@type\":\"Question\",\"name\":\"Can you build a temporary activation instead?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Our domes have traveled to multiple locations, as the Capital One Venture dome did, and a pop-up can test an idea before a permanent build.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/airports-lounges#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Immersive Airport \\u0026 Lounge Experiences\",\"item\":\"https://lumenandforge.com/services/projection-mapping/airports-lounges\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-airports-lounges page_id-368",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf67h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/nyc-23-5-of-19-topaz-denoise-exposure-faceai-sharpen-color.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "An Immersive Airport Experience for Terminals, Transit and Lounges",
+        "id": "lf67h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "An Immersive Airport Experience for Terminals, Transit and Lounges",
+        "id": "lf67h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf67h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf67-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf67-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf67-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf67b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "An airport is the first and last room of every trip. Travelers move through it tired or excited, early or late, and for many it offers their first impression of a city, an airline, or a brand."
+         },
+         {
+          "t": "p",
+          "h": "We design projection and immersive environments that give those spaces something worth looking up for, from a feature wall in a terminal to a full room in an airline lounge. If you are planning a space for travelers, <a href=\"/contact-us\">tell us about the building and the people who move through it</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/pop_up_mob_times_square_new_york_event_dancers_performers.webp",
+        "alt": "Dancers and performers at the Dominican Republic dome event in Times Square",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf67-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What an immersive airport experience has to work around",
+        "id": "lf67b48"
+       },
+       {
+        "t": "g",
+        "id": "lf67b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "An immersive airport experience is built for people in motion. Most travelers see it for seconds on the way to a gate, a few stay for an hour in a lounge, and almost nobody arrives at the angle a designer would choose."
+         },
+         {
+          "t": "p",
+          "h": "That shapes the work. Our LED guidance makes a point that applies to projection too: content should be reviewed from expected audience positions, not just head-on, especially in concourses where viewers approach from multiple directions. Scenes need to be read in a glance and still reward a longer look, and they have to sit alongside signage and wayfinding rather than compete with it."
+         },
+         {
+          "t": "p",
+          "h": "Terminals are also bright, busy buildings that never fully close. For LED walls in transitional spaces such as atriums or concourses, brightness should be matched carefully to ambient light levels while also considering fan noise, heat output, and HVAC impact. We plan for that from the first site visit."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf67-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a terminal or lounge",
+        "id": "lf67b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Content built for the space.</strong> Our team designs and animates scenes to the exact walls, ceilings and columns of the area, from a city welcome to a destination story."
+         },
+         {
+          "h": "<strong>Brightness for daylight halls.</strong> Large rooms or spaces with moderate ambient light often need 10,000 to 20,000 lumens per projector, so we size the system to the hall you have."
+         },
+         {
+          "h": "<strong>Equipment for long hours.</strong> Continuous operation points you toward laser light sources, sealed optics, and robust remote monitoring, which is how we specify systems that run all day."
+         },
+         {
+          "h": "<strong>Interactive moments.</strong> The interactive projection uses sensors to track users' movements and projects imagery onto surfaces, altering color and sound, for a corridor or play area that responds to the people passing."
+         },
+         {
+          "h": "<strong>Long-term alignment.</strong> Auto-calibration technology corrects for drift from vibration, thermal changes or structural movement, keeping a permanent or semi-permanent install aligned without constant manual recalibration."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf67-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Terminals, transit halls and airline lounges",
+        "id": "lf67b72"
+       },
+       {
+        "t": "g",
+        "id": "lf67b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Terminals and arrival halls.</strong> Arrival is the moment to say where travelers have landed. A mapped wall or ceiling can introduce a city, a region or a season, and change with the time of day. Feature walls are covered on <a href=\"/services/projection-mapping/projection-murals\">projection murals</a> and overhead work on <a href=\"/services/projection-mapping/ceilings\">ceiling projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Transit halls and connectors.</strong> Walkways, tunnels and station halls suit content that moves with people, and touch and motion pieces are covered on <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a>. Destination campaigns for a city or country have their own page on <a href=\"/services/projection-mapping/tourism\">tourism and destination shows</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Airline and premium lounges.</strong> A lounge is where travelers stay long enough to notice the room. At trade shows we design themed lounge zones with dome architecture, ambient projections, immersive soundscapes, and optional food or beverage elements, and the same thinking applies to a lounge that wants a calmer, more memorable space. Fully wrapped rooms are covered on <a href=\"/services/projection-mapping/immersive-rooms\">immersive projection rooms</a>, and reception spaces on <a href=\"/services/projection-mapping/corporate-lobbies\">immersive lobbies and briefing centers</a>."
+         },
+         {
+          "t": "p",
+          "h": "For the wider guest journey, see <a href=\"/services/projection-mapping/customer-experience\">immersive customer experience</a>, and for fixed systems, <a href=\"/services/projection-mapping/permanent-installations\">permanent projection installations</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf67-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Travel-themed work that shows how we build it",
+        "id": "lf67b84"
+       },
+       {
+        "t": "g",
+        "id": "lf67b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not listed an airport or lounge project on this site yet. These projects show how we build environments about travel and place."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/360-degree-journey-dominican-republic-times-square\">Dominican Republic in Times Square</a>, New York. In Times Square, we constructed a 30ft steel geodesic dome a 30ft steel geodesic dome that served as a portal, inviting visitors to step inside and explore the wonders of the Dominican Republic. Inside, 8 Optoma projectors, each delivering 9,800 lumens, carried the country's landscapes, with sights, sounds, and scents."
+           },
+           {
+            "h": "<a href=\"/projects/360-projection-dome-capital-one-venture\">Capital One Venture dome</a>, Denver. Over six months in the winter of 2018-2019, our 44ft geodesic dome traveled to four locations with four 25K lumen projectors and our custom Domemaster server, bringing Capital One's vision of adventure and travel to life."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf67q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Airport experience FAQ",
+        "id": "lf67q96"
+       },
+       {
+        "t": "g",
+        "id": "lf67q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf67q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can projection work in a terminal full of daylight?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf67q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the surface and the output. Daylight halls need high-lumen projectors and careful placement, and LED's superior contrast ratio makes it ideal for viewing in environments with lots of ambient light. We look at both before recommending either.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can it run all day, every day?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf67q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes, with the right equipment. If your show runs daily or operates for extended periods, laser projection dramatically reduces operational headaches.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How is it maintained without closing the area?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf67q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "For LED walls in permanent retail and lobby installations, fine-pitch LED with front-service modules allows maintenance without removing the wall or disrupting surrounding architecture.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can you build a temporary activation instead?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf67q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Our domes have traveled to multiple locations, as the Capital One Venture dome did, and a pop-up can test an idea before a permanent build.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf67q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf67q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf67-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf67b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your airport experience",
+        "id": "lf67b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the terminal, hall or lounge, photos or plans, the hours it runs and what you want travelers to remember. We will come back with a concept, a projector plan and a schedule that works around operations. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">talk to our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/airports-lounges",
+ "path": "/services/projection-mapping/airports-lounges",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/airports-lounges"
+}

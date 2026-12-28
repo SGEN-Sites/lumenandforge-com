@@ -1,0 +1,768 @@
+{
+ "title": "Outdoor Projection Mapping in Las Vegas | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Projection mapping turned an Arts District alley into an immersive fundraiser venue for Dress for Success Southern Nevada, covering walls and greenery."
+  ],
+  [
+   "og:title",
+   "Outdoor Projection Mapping in Las Vegas | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Projection mapping turned an Arts District alley into an immersive fundraiser venue for Dress for Success Southern Nevada, covering walls and greenery."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Outdoor Projection Mapping in Las Vegas | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Projection mapping turned an Arts District alley into an immersive fundraiser venue for Dress for Success Southern Nevada, covering walls and greenery."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space#project\",\"name\":\"Picnic In The Alley - Charity Event\",\"description\":\"Projection mapping turned an Arts District alley into an immersive fundraiser venue for Dress for Success Southern Nevada, covering walls and greenery.\",\"url\":\"https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_three_girls.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping#service\",\"name\":\"Projection Mapping Services\"}],\"video\":{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space#video-366322315\",\"name\":\"Projection Mapping | Picnic In The Alley Las Vegas | Lumen and Forge\",\"description\":\"The Lumen and Forge team projection mapped a slue of surfaces to illuminate and support Dress for Success\\u0027s fundraiser, Picnic In The Alley. Picnic In The Alley is a culinary event designed to celebrate food, the women behind the food and the women who tie it all together. From the design to the makeup artist and production, Picnic In The Alley is 100% curated by a team of amazing women. L\\u0026F installed 13 projectors powered by four media servers to cover thousands of square feet of walls and trees to bring movement, color, and levity in the environment.\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/822327652-dcf1495aefe06884e4b3eec0a0edcaa284bf85558b0103ea691e4abb598ad57f-d_1280?region=us\",\"uploadDate\":\"2019-10-14\",\"duration\":\"PT1M10S\",\"embedUrl\":\"https://player.vimeo.com/video/366322315\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Picnic In The Alley - Charity Event\",\"item\":\"https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-picnic-in-the-alley-outdoor-projection-space page_id-136",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "https://player.vimeo.com/video/1047645930?autoplay=1&muted=1&loop=1&background=1",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/1047645930?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/picnicalley-desktop.png",
+      "alt": "Picnicalley Desktop",
+      "w": 458,
+      "h": 288
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/big-sur-360-projection-event\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/us-marines-luxury-home-projection-mapping-event\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mo84xq9tmds13",
+      "k": [
+       {
+        "t": "g",
+        "id": "iwjen5",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/projects\">Projects</a>"
+           },
+           {
+            "h": "/Picnic In The Alley - Charity Event"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Picnic In The Alley - Charity Event",
+          "id": "ijh9o7"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Projection Mapping Meets Purpose: A Picnic With Community Impact"
+         },
+         {
+          "t": "p",
+          "h": "The Lumen &amp; Forge team projection mapped a slew of surfaces to illuminate and support Dress for Success’ fundraiser, Picnic In The Alley. The event raised funds for Dress for Success, a non-profit organization providing support, career development and professional attire to empower local women of the Las Vegas valley."
+         },
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/366322315?autoplay=0&playsinline=1&muted=1",
+          "title": "Embedded vimeo video",
+          "c": "lf-vimeo-embed__inner"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Behind The Illumination",
+          "id": "igebs"
+         },
+         {
+          "t": "g",
+          "id": "im3ob",
+          "k": [
+           {
+            "t": "p",
+            "h": "L&amp;F installed 13 projectors powered by four media servers to cover thousands of square feet of walls and foliage to bring movement, color, and levity in the environment."
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"https://picnicinthealley.com/\">Picnic In The Alley</a> is described as a Boutique Epicurean event curated by a team of amazing women wanting to celebrate food, the women behind the food, and the women who tie it all together. The <a href=\"https://www.dressforsuccesssouthernnevada.org/\">Dress for Success</a> charitable organization was founded in 2009 and has become the local affiliate of the international non-profit that empowers women to achieve economic independence by enabling them to build a career and become self-sufficient. The organization assists local women in the Las Vegas valley looking to get back on their feet by providing professional attire, a network of support, and career development tools to help them thrive in work and life."
+           },
+           {
+            "t": "p",
+            "h": "Special thanks to our key partners at <a href=\"https://www.secretburger.com/\">Secret Burger</a>, <a href=\"https://semlv.com/\">Special Event Management Las Vegas</a> and <a href=\"https://www.fergusonsdowntown.com/\">Ferguson’s Downtown</a>."
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mpz283yetidr4",
+        "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_three_girls.webp",
+          "aria": "Open image via popup 1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_three_girls.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Events Three Girls",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection_faces_close_up__1_.webp",
+          "aria": "Open image via popup 2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection_faces_close_up__1_.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Wall Projection Faces Close Up",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_lighting_crowd.webp",
+          "aria": "Open image via popup 3",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_lighting_crowd.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Lighting Crowd",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_stage_music.webp",
+          "aria": "Open image via popup 4",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_stage_music.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Events Stage Music",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_fergusons_downtown_las_vegas_art_district_event.webp",
+          "aria": "Open image via popup 5",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_fergusons_downtown_las_vegas_art_district_event.webp",
+            "alt": "Picnic In The Alley Fergusons Downtown Las Vegas Art District Event",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection.webp",
+          "aria": "Open image via popup 6",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Wall Projection",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_two_girls_laughing.webp",
+          "aria": "Open image via popup 7",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_events_two_girls_laughing.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Events Two Girls Laughing",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bar_drink_menu.webp",
+          "aria": "Open image via popup 8",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bar_drink_menu.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Bar Drink Menu",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_tree_projection_mapping.webp",
+          "aria": "Open image via popup 9",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_tree_projection_mapping.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Tree Projection Mapping",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bartender_wall_projection.webp",
+          "aria": "Open image via popup 10",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_bartender_wall_projection.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Bartender Wall Projection",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection_cherry_feeding.webp",
+          "aria": "Open image via popup 11",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection_cherry_feeding.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Wall Projection Cherry Feeding",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection_faces.webp",
+          "aria": "Open image via popup 12",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/picnic_in_the_alley_ferguson_las_vegas_art_district_event_wall_projection_faces.webp",
+            "alt": "Picnic In The Alley Ferguson Las Vegas Art District Event Wall Projection Faces",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space",
+ "path": "/projects/picnic-in-the-alley-outdoor-projection-space",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/picnic-in-the-alley-outdoor-projection-space"
+}

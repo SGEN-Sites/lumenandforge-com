@@ -1,0 +1,859 @@
+{
+ "title": "National Geographic Underwater Exhibit | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "From space design and 8K content to curating artists, see how Lumen and Forge created a 360° projection-mapped ocean world for Nat Geo at D23 in Anaheim."
+  ],
+  [
+   "og:title",
+   "National Geographic Underwater Exhibit | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/projects/immersive-exhibit-nat-geo"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "From space design and 8K content to curating artists, see how Lumen and Forge created a 360° projection-mapped ocean world for Nat Geo at D23 in Anaheim."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "National Geographic Underwater Exhibit | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "From space design and 8K content to curating artists, see how Lumen and Forge created a 360° projection-mapped ocean world for Nat Geo at D23 in Anaheim."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/projects/immersive-exhibit-nat-geo",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"@id\":\"https://lumenandforge.com/projects/immersive-exhibit-nat-geo#project\",\"name\":\"National Geographic Exhibit at Disney\\u0027s D23 Conference\",\"description\":\"From space design and 8K content to curating artists, see how Lumen and Forge created a 360° projection-mapped ocean world for Nat Geo at D23 in Anaheim.\",\"url\":\"https://lumenandforge.com/projects/immersive-exhibit-nat-geo\",\"mainEntityOfPage\":\"https://lumenandforge.com/projects/immersive-exhibit-nat-geo\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/18_nat_geo_project_beneath_the_blue_1080x607_1-1.webp\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"about\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping#service\",\"name\":\"Projection Mapping Services\"}],\"video\":[{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/projects/immersive-exhibit-nat-geo#video-859090561\",\"name\":\"L\\u0026F | National Geographic | Underwater Immersive Exhibit | Highlights\",\"description\":\"Guests got to explore the ocean\\u0027s depths like never before during our immersive underwater event! Lumen and Forge collaborated with National Geographic to create an incredible experience that took audiences on a journey beneath the waves. Watch how our cutting-edge projection mapping brought the marine world to life. Guests were swept away by the music and soundscape of our talented creative team.\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1716814079-c03af78dd469b97f12f97404078a298754bc800f30be460392325655185555f1-d_1280?region=us\",\"uploadDate\":\"2023-08-29\",\"duration\":\"PT1M12S\",\"embedUrl\":\"https://player.vimeo.com/video/859090561\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"VideoObject\",\"@id\":\"https://lumenandforge.com/projects/immersive-exhibit-nat-geo#video-855467806\",\"name\":\"L\\u0026F | National Geographic | Underwater Immersive Exhibit | BTS\",\"description\":\"Guests got to explore the ocean\\u0027s depths like never before during our immersive underwater event! Lumen and Forge collaborated with National Geographic to create an incredible experience that took audiences on a journey beneath the waves. Watch how our cutting-edge projection mapping brought the marine world to life. Guests were swept away by the music and soundscape of our talented creative team.\",\"thumbnailUrl\":\"https://i.vimeocdn.com/video/1716799709-b12ef3cc7b4bdb7a6a1bc5044ae6f47f193ce117923fb053096254055244363f-d_1280?region=us\",\"uploadDate\":\"2023-08-17\",\"duration\":\"PT1M31S\",\"embedUrl\":\"https://player.vimeo.com/video/855467806\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Projects\",\"item\":\"https://lumenandforge.com/projects\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"National Geographic Exhibit at Disney\\u0027s D23 Conference\",\"item\":\"https://lumenandforge.com/projects/immersive-exhibit-nat-geo\"}]}"
+ ],
+ "bodyClass": "site-body page-type--page page-immersive-exhibit-nat-geo page_id-83",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mogtu5pu2rz4n",
+    "vb": "https://player.vimeo.com/video/701430309?autoplay=1&muted=1&loop=1&background=1",
+    "k": [
+     {
+      "t": "iframe",
+      "src": "https://player.vimeo.com/video/701430309?autoplay=1&muted=1&loop=1&background=1",
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/07/natgeo-desktop.png",
+      "alt": "Natgeo Desktop",
+      "w": 458,
+      "h": 288
+     },
+     {
+      "t": "g",
+      "id": "comp_mogtx29agt6rk",
+      "k": [
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/worlds-largest-projection-dome-miami\">Previous Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/samuel-adams-air-and-apres\">Next Project</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "comp_mo84xq9tmds13",
+      "k": [
+       {
+        "t": "g",
+        "id": "iwjen5",
+        "k": [
+         {
+          "t": "ol",
+          "k": [
+           {
+            "h": "<a href=\"/\">Home</a>"
+           },
+           {
+            "h": "/<a href=\"/projects\">Projects</a>"
+           },
+           {
+            "h": "/National Geographic Exhibit at Disney's D23 Conference"
+           }
+          ],
+          "c": "sg-breadcrumb"
+         },
+         {
+          "t": "h",
+          "l": 1,
+          "h": "National Geographic Exhibit at Disney's D23 Conference",
+          "id": "ijh9o7"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Beneath The Blue - An Underwater Immersive Experience"
+         },
+         {
+          "t": "g",
+          "id": "iwvok",
+          "k": [
+           {
+            "t": "p",
+            "h": "The National Geographic Beneath the Blue exhibition wowed visitors at the D23 Expo in Anaheim, California. Upon entering the room, dazzling visuals and amplified soundscapes transported guests to an oceanic world. The 360 immersive exhibit featured sculptures crafted from reclaimed ocean plastics, emphasizing a message of sustainability."
+           },
+           {
+            "t": "p",
+            "h": "Lumen &amp; Forge teamed up with <a href=\"https://inspiramarketing.com/\" target=\"_blank\">Inspira Marketing</a> to create a virtual deep-sea world immersive exhibit. The goal was to create a virtual underwater world, bringing attention to environmental issues such as ocean pollution and wildlife endangerment."
+           },
+           {
+            "t": "p",
+            "h": "National Geographic tasked us with everything from structure design and <a href=\"/services/animation-visual-storytelling\">content production</a> to curating the show's featured artists. Inside the space, stunning <a href=\"/services/projection-mapping\">projection mapped visuals</a> accompanied immersive soundscapes in order to recreate the multi-sensory experience of being underwater."
+           }
+          ]
+         },
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/859090561?title=0&byline=0&portrait=0"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "How We Brought Nat Geo's Vision To Life",
+          "id": "igebs"
+         },
+         {
+          "t": "g",
+          "id": "im3ob",
+          "k": [
+           {
+            "t": "p",
+            "h": "Starting out, we worked with Inspira’s creative team to render a number of concepts for the design of the exhibition space itself. When we finally settled on the layout, we had to follow meticulous planning rules outlined by trade-show heavyweight, <a href=\"https://www.freeman.com/\">Freeman</a>. Once we had the logistics of the space laid out, we worked closely with Nat Geo to create content and score the piece. Content production involved compiling and editing 8K spherical live action content, as well as compositing CG rendered animals and other objects to make the scene more dynamic and interesting."
+           },
+           {
+            "t": "p",
+            "h": "Although the room was relatively small, we utilized sixteen 6K lumen projectors as well as two Domemaster servers. Each server managed a playback system with eight projectors each, calibrated so that the floor and walls were separately controlled by each server. The walls were double shot with two projectors on each, angled in such a way so as to greatly reduce shadowing."
+           },
+           {
+            "t": "p",
+            "h": "<em><strong>Stunning projection mapped visuals and pristine soundscapes recreated the multi-sensory experience of being underwater.</strong></em>"
+           },
+           {
+            "t": "p",
+            "h": "Lumen &amp; Forge teamed up with <a href=\"https://inspiramarketing.com/\">Inspira Marketing</a> to create a virtual deep-sea world immersive exhibit. The goal was to create a virtual underwater world, bringing attention to environmental issues such as ocean pollution and wildlife endangerment."
+           },
+           {
+            "t": "p",
+            "h": "National Geographic tasked us with everything from structure design and <a href=\"/services/animation-visual-storytelling\">content production</a> to curating the show’s featured artists. Inside the space, stunning <a href=\"/services/projection-mapping\">projection mapped visuals</a> accompanied immersive soundscapes in order to recreate the multi-sensory experience of being underwater."
+           }
+          ]
+         },
+         {
+          "t": "iframe",
+          "src": "https://player.vimeo.com/video/855467806?title=0&byline=0&portrait=0"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Contributing Artists",
+          "id": "im5a7"
+         },
+         {
+          "t": "p",
+          "h": "To highlight a message of sustainability and the important issues surrounding ocean conversation, we enlisted local artists to create sculpture elements made from reclaimed materials. The Beneath the Blue immersive exhibit featured these sculptures as foreground for our 360 visuals."
+         },
+         {
+          "t": "g",
+          "id": "gallery-items-comp_mq6024ln0vfho",
+          "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-2",
+          "k": [
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/artists_at_work_nat_geo_1-1.webp",
+            "aria": "Open image via popup 1",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/artists_at_work_nat_geo_1-1.webp",
+              "alt": "Artist welding a reclaimed-material sculpture for the Beneath the Blue exhibit",
+              "w": 960,
+              "h": 768,
+              "c": "thumb"
+             }
+            ],
+            "c": "gallery-item gallery-item-image"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/art_installation_nat_geo_2-1.webp",
+            "aria": "Open image via popup 2",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/art_installation_nat_geo_2-1.webp",
+              "alt": "Reclaimed-material art installation in the Beneath the Blue immersive exhibit",
+              "w": 960,
+              "h": 768,
+              "c": "thumb"
+             }
+            ],
+            "c": "gallery-item gallery-item-image"
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "iy93c",
+          "k": [
+           {
+            "t": "p",
+            "h": "Artist Richard Cawley Welding in his Workshop"
+           },
+           {
+            "t": "p",
+            "h": "Sculptures of Underwater Creatures and Reefs by Joel Dean Stockdill and Yustina Salnikova"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "San Francisco Bay area artists <a href=\"https://www.joeldean.me/\">Joel Dean Stockdill</a> and <a href=\"https://www.linkedin.com/in/yustina-salnikova-2b382187/\">Yustina Salnikova</a> produced life-sized sculptures of marine animals such as sea otters, Maui dolphins, reef manta rays, green sea turtles and jellyfish, all constructed from recycled plastics and steel. Portland sculptor <a href=\"https://richartsculpture.com/\">Richard Cawley</a> then added Coral elements made from single-use plastics. In total, some 8,400 recognizable pieces (straws, netting, clamshell containers and takeout boxes) of reclaimed plastic and metals were used to create the sculptures, educating guests about the environmental impact of single-use plastics."
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mpz283yetidr4",
+        "c": "gallery-items sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/18_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+          "aria": "Open image via popup 1",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/18_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+            "alt": "Reclaimed ocean plastic sculptures in the Beneath the Blue exhibit",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/17_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+          "aria": "Open image via popup 2",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/17_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+            "alt": "Immersive oceanic visuals — National Geographic D23 exhibit",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/23_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+          "aria": "Open image via popup 3",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/23_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+            "alt": "Beneath the Blue underwater immersive experience at D23",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/22_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+          "aria": "Open image via popup 4",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/22_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+            "alt": "22 Nat Geo Project Beneath The Blue",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/nat_geo_plastic_or_planet_concept_2_03_hq-1.webp",
+          "aria": "Open image via popup 5",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/nat_geo_plastic_or_planet_concept_2_03_hq-1.webp",
+            "alt": "Plastic or Planet concept render — sustainability message",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/6_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+          "aria": "Open image via popup 6",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/6_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+            "alt": "6 Nat Geo Project Beneath The Blue",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/21_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+          "aria": "Open image via popup 7",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/21_nat_geo_project_beneath_the_blue_1080x607_1-1.webp",
+            "alt": "Deep-sea projection environment — National Geographic exhibit",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/10_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+          "aria": "Open image via popup 8",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/10_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+            "alt": "360 underwater projection mapping — Beneath the Blue exhibit",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/4_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+          "aria": "Open image via popup 9",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/4_nat_geo_project_beneath_the_blue_1080x607_1.webp",
+            "alt": "National Geographic Beneath the Blue immersive exhibit at Disney's D23",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/nat_geo_projection_render_1080x608_1.webp",
+          "aria": "Open image via popup 10",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/nat_geo_projection_render_1080x608_1.webp",
+            "alt": "Nat Geo Projection Render",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/nat_geo_projection_render_2_1080x556_1.webp",
+          "aria": "Open image via popup 11",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/nat_geo_projection_render_2_1080x556_1.webp",
+            "alt": "Nat Geo Projection Render",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         },
+         {
+          "t": "link",
+          "href": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+          "aria": "Open image via popup 12",
+          "k": [
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/natgeo_d23_beneaththeblue_round1_38_of_42.webp",
+            "alt": "Natgeo D23 Beneath the blue",
+            "w": 1080,
+            "h": 720,
+            "c": "thumb"
+           }
+          ],
+          "c": "gallery-item gallery-item-image"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/projects/immersive-exhibit-nat-geo",
+ "path": "/projects/immersive-exhibit-nat-geo",
+ "status": 200,
+ "final": "https://lumenandforge.com/projects/immersive-exhibit-nat-geo"
+}

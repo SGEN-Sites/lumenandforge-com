@@ -1,0 +1,833 @@
+{
+ "title": "Small Scale Projection Mapping for Rooms | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Small scale projection mapping from Lumen and Forge for products, tabletops and single rooms, with lenses, brightness and detail set for close viewers."
+  ],
+  [
+   "og:title",
+   "Small Scale Projection Mapping for Rooms | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/small-scale"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Small scale projection mapping from Lumen and Forge for products, tabletops and single rooms, with lenses, brightness and detail set for close viewers."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Small Scale Projection Mapping for Rooms | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Small scale projection mapping from Lumen and Forge for products, tabletops and single rooms, with lenses, brightness and detail set for close viewers."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/small-scale",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/small-scale#service\",\"name\":\"Small Scale Projection Mapping for Rooms\",\"serviceType\":\"Small scale projection mapping\",\"description\":\"Small scale projection mapping from Lumen and Forge for products, tabletops and single rooms, with lenses, brightness and detail set for close viewers.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/small-scale\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/small-scale#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/small-scale\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Does small scale cost less?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually. Small object mapping or single-storefront installations cost far less than large-scale building projections or multi-day event activations.\"}},{\"@type\":\"Question\",\"name\":\"How bright do the projectors need to be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Less bright than outdoors. In dark, controlled rooms, many immersive walls look good in the 5,000 to 10,000 lumen range per projector, and indoor installations can use lower-lumen projectors without weather protection.\"}},{\"@type\":\"Question\",\"name\":\"Will people see pixels up close?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They can. If people stand close, they will be able to see the individual pixels, which is why viewing distance decides the resolution and the lens.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/small-scale#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Small-Scale Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/small-scale\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-small-scale page_id-340",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf36h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_oceanic_odyssey_1.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Small Scale Projection Mapping for Products, Tables and Rooms",
+        "id": "lf36h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Small Scale Projection Mapping for Products, Tables and Rooms",
+        "id": "lf36h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf36h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf36-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf36-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf36-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf36b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Not every projection needs a skyline. Some of the best pieces fit on a counter, a plinth or the walls of a single room, where people can stand close enough to see the details. Working at a smaller scale changes the engineering: viewing distances are shorter, projector throws are tighter and every pixel is easier to spot."
+         },
+         {
+          "t": "p",
+          "h": "We project customized content onto irregularly shaped objects, from consumer products to furniture and art installations, as well as the rooms around them. If you have a piece or a space in mind, <a href=\"/contact-us\">tell us what you want to project onto</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/wild_child_ball_pit_parents_and_kids.webp",
+        "alt": "Parents and children playing in the projection-lit ball pit at the Wild Child Lumens Gallery",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf36-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What changes with small scale projection mapping",
+        "id": "lf36b48"
+       },
+       {
+        "t": "g",
+        "id": "lf36b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Viewing distance is one of the first things to consider. When people stand inches from a projected surface, you need higher pixel density and careful lens selection to keep the image crisp up close."
+         },
+         {
+          "t": "p",
+          "h": "The arithmetic is simple. Pixel size equals image width divided by horizontal pixels. A 16-foot-wide image works out to 0.1 inch per pixel at HD and 0.05 inch per pixel at 4K UHD."
+         },
+         {
+          "t": "p",
+          "h": "Brightness also works in your favor. Illuminance on a surface is proportional to lumens divided by area, so a smaller image concentrates the same light output over fewer square feet."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf36-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle",
+        "id": "lf36b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Measuring the piece.</strong> Photogrammetry can be used to create an accurate 3D rendering of the projection surface before content production begins."
+         },
+         {
+          "h": "<strong>Content that follows the form.</strong> By mapping the surface geometry, we create pixel-perfect projections that follow every contour, so static objects appear to move, change color or display intricate patterns."
+         },
+         {
+          "h": "<strong>Lenses for tight spaces.</strong> Short or ultra-short throw lenses keep beams above or below people and hide hardware near surfaces, and periscope UST lenses and mirror systems let a projector sit at floor level or tight to the ceiling."
+         },
+         {
+          "h": "<strong>The resolution the piece needs.</strong> In small or medium-sized installations, such as 10-foot-wide surfaces or interactive booths, the visual difference between HD and WUXGA can be minimal to the average viewer."
+         },
+         {
+          "h": "<strong>Quick content changes.</strong> A single projector and media server can switch from a holiday campaign to a new collection launch in minutes."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf36-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Products, single walls and whole rooms",
+        "id": "lf36b72"
+       },
+       {
+        "t": "g",
+        "id": "lf36b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Products and displays</strong> are the smallest canvas, and the closest look. Our object mapping page covers products and packaging in depth."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Storefronts and single walls</strong> often need just one unit. For a typical storefront window, a single high-lumen laser projector can cover a 10-by-15-foot area with crisp, bright imagery."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Whole rooms</strong> are a different job. Calibrated short-throw arrays can create a continuous floor-to-ceiling canvas in a compact footprint."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Small domes</strong> can be simpler than they look. For small domes, a single projector with a fisheye lens can cover the surface."
+         },
+         {
+          "t": "p",
+          "h": "Tabletop dinner shows, cakes, sculptures and vehicles each have their own pages."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf36-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Small scale projects we have delivered",
+        "id": "lf36b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/toro-verde-interactive-museum\">Toro Verde Interactive Museum</a>: Beneath &amp; Beyond is a topographical 3D island map of Puerto Rico, where animated projection highlights different areas of the island as information appears on companion screens, looping automatically with no interaction."
+         },
+         {
+          "h": "<a href=\"/projects/interactive-museum-wild-child\">Wild Child Lumens Gallery</a>: In the Bay Area, four projectors and three motion-sensing cameras brought several projection mapped rooms to life, in a gallery that ran for four months in 2019."
+         },
+         {
+          "h": "<a href=\"/projects/dreambox360-5d-immersive-entertainment\">DREAMBOX360</a>: On The LINQ Promenade, this venue opened in 2024 with a 35-person capacity, and eight ceiling-mounted Optoma 4K projectors create its canvas."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf36q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about small scale projection",
+        "id": "lf36q96"
+       },
+       {
+        "t": "g",
+        "id": "lf36q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf36q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does small scale cost less?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf36q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Usually. Small object mapping or single-storefront installations cost far less than large-scale building projections or multi-day event activations.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How bright do the projectors need to be?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf36q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Less bright than outdoors. In dark, controlled rooms, many immersive walls look good in the 5,000 to 10,000 lumen range per projector, and indoor installations can use lower-lumen projectors without weather protection.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will people see pixels up close?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf36q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "They can. If people stand close, they will be able to see the individual pixels, which is why viewing distance decides the resolution and the lens.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf36q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf36q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf36-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf36b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your small scale projection",
+        "id": "lf36b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us what you want to project onto, its rough size, how close people will stand and the light in the room. We will come back with how we would map it, which projector and lens we would use and what the content could do. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/small-scale",
+ "path": "/services/projection-mapping/small-scale",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/small-scale"
+}

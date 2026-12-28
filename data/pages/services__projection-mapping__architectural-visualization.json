@@ -1,0 +1,836 @@
+{
+ "title": "Architectural Projection Visualization | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Architectural projection visualization for scale models and design pitches, with light, data and story projected on a model so stakeholders see the plan."
+  ],
+  [
+   "og:title",
+   "Architectural Projection Visualization | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/architectural-visualization"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Architectural projection visualization for scale models and design pitches, with light, data and story projected on a model so stakeholders see the plan."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Architectural Projection Visualization | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Architectural projection visualization for scale models and design pitches, with light, data and story projected on a model so stakeholders see the plan."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/architectural-visualization",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/architectural-visualization#service\",\"name\":\"Architectural Projection Visualization\",\"serviceType\":\"Architectural projection visualization\",\"description\":\"Architectural projection visualization for scale models and design pitches, with light, data and story projected on a model so stakeholders see the plan.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/architectural-visualization\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/architectural-visualization#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/architectural-visualization\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do we need a physical model?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not always. Renders convey the look and feel of a design without having to build or hire model makers. A physical model with projection adds something a screen cannot: people can walk around it and see the design from every side.\"}},{\"@type\":\"Question\",\"name\":\"Can visitors control what the model shows?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It can be built that way. At the Water Street marketing center, a custom iPad app controls what people see on the model, all drawn from real-time data sets. Our interactive projection mapping page covers formats that respond to the audience.\"}},{\"@type\":\"Question\",\"name\":\"Can we use the visuals after the presentation?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Video renders can go on your website, promotional material and social media, and video is now being used as a way to market architectural projects.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/architectural-visualization#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Architectural Visualization\",\"item\":\"https://lumenandforge.com/services/projection-mapping/architectural-visualization\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-architectural-visualization page_id-314",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf10h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/muf04134-enhanced-nr.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Architectural Projection Visualization for Models and Design Pitches",
+        "id": "lf10h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Architectural Projection Visualization for Models and Design Pitches",
+        "id": "lf10h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf10h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf10-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf10-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf10-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf10b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A scale model shows what a building will look like. Projection shows what it will do: where people will move, how a site will change phase by phase, and how the place will look after dark."
+         },
+         {
+          "t": "p",
+          "h": "We help architects, developers and planning teams present designs that are not built yet, with projection on physical models and with 3D renders and animation. To plan your next presentation with us, <a href=\"/contact-us\">tell us about your design pitch</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_5.webp",
+        "alt": "Toyota logo projected over an ocean scene at the Toyota National Dealer Meeting",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf10-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How architectural projection visualization brings a model to life",
+        "id": "lf10b48"
+       },
+       {
+        "t": "g",
+        "id": "lf10b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Architectural projection visualization maps light and moving content onto a physical model, so one neutral model can show materials, routes, phases and data in turn. It draws on our object mapping skills. By carefully mapping an object's surface geometry, our designers create projections that follow every contour and make a static object appear to move, change color or display intricate patterns."
+         },
+         {
+          "t": "p",
+          "h": "The format is well established in planning and property sales. From 2013 to 2014, the MIT Media Lab's Tangible CityScape project combined 3D projection mapping with city models so users could change parameters such as population, building capacity, traffic, energy consumption and shadow simulation for collaborative review of urban planning. In downtown Tampa, the marketing center for the Water Street development was built around an elevated table of some 450 3D printed scale-model buildings, illuminated by a halo of a dozen laser projectors."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf10-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on a design pitch",
+        "id": "lf10b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>3D modeling and layouts.</strong> We use industry-leading CAD, 3D modeling and rendering tools to turn initial concepts into build-ready layouts."
+         },
+         {
+          "h": "<strong>Content for the model.</strong> Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team builds the sequences the model plays, from material studies to night views."
+         },
+         {
+          "h": "<strong>Renders and video.</strong> Our video renders are done from accurately calculated dimensions, so the video is accurate and true to scale."
+         },
+         {
+          "h": "<strong>Previsualization.</strong> We create rapid 3D prototypes of staging, projection, lighting and audience sightlines, so stakeholders agree on what will actually be delivered."
+         },
+         {
+          "h": "<strong>Technical drawings.</strong> For the approval phase, we can turn conceptual 3D renders into technical drawings, using software such as Rhino, AutoCAD and Solidworks."
+         },
+         {
+          "h": "<strong>Projection on the day.</strong> Our crew sets up, aligns and runs the projectors so the content sits exactly on the model throughout the presentation."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf10-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Scale models, masterplans and presentation rooms",
+        "id": "lf10b72"
+       },
+       {
+        "t": "g",
+        "id": "lf10b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Building models.</strong> A single building model can carry its facade options one after another, or show how light and activity change from morning to night."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Masterplans and site models.</strong> A large site model can hold layers of information, from routes and open space to construction phases, each switched on when the story reaches it."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Presentations without a model.</strong> Renders are invaluable when you need to sell a concept to clients, donors or stakeholders before a single piece of hardware is ordered. When the design needs to fill a whole room instead of a table, see our <a href=\"/services/projection-mapping/immersive-rooms\">immersive projection rooms</a>, and for sales suites and model units, see <a href=\"/services/projection-mapping/real-estate\">immersive real estate sales centers</a>."
+         },
+         {
+          "t": "p",
+          "h": "For projection on finished buildings, see <a href=\"/services/projection-mapping/3d-architectural-mapping\">3D architectural mapping</a>. Products and other objects are covered on <a href=\"/services/projection-mapping/object-mapping\">object projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf10-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Related presentation work",
+        "id": "lf10b84"
+       },
+       {
+        "t": "g",
+        "id": "lf10b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not yet published a scale-model project. Projection mapping is widely used across industries including real estate and architectural showcases, and our closest published work is a presentation to a business audience."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/toyota-convention-projection-mapping\">Toyota Dealer Meeting at Mandalay Bay</a>, Las Vegas.</strong> Six Panasonic PT-RQ22KU 4K projectors illuminated the curved front wall, while twelve Barco UDX-4K32 projectors powered the surrounding walls, with precise edge-blending and color calibration across all surfaces."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf10q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Architectural projection visualization FAQ",
+        "id": "lf10q96"
+       },
+       {
+        "t": "g",
+        "id": "lf10q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf10q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need a physical model?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf10q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Not always. Renders convey the look and feel of a design without having to build or hire model makers. A physical model with projection adds something a screen cannot: people can walk around it and see the design from every side.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can visitors control what the model shows?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf10q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It can be built that way. At the Water Street marketing center, a custom iPad app controls what people see on the model, all drawn from real-time data sets. Our <a href=\"/services/projection-mapping/interactive-projection\">interactive projection mapping</a> page covers formats that respond to the audience.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we use the visuals after the presentation?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf10q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Video renders can go on your website, promotional material and social media, and video is now being used as a way to market architectural projects.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf10q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf10q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf10-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf10b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your design presentation",
+        "id": "lf10b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us your drawings or model details, the date and setting of the presentation, and who needs to be convinced. We will reply with a plan for modeling, content and projection. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">book a call with our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/architectural-visualization",
+ "path": "/services/projection-mapping/architectural-visualization",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/architectural-visualization"
+}

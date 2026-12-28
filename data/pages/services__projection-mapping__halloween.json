@@ -1,0 +1,836 @@
+{
+ "title": "Halloween Projection Mapping for Haunts | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Halloween projection mapping from Lumen and Forge builds haunted facades, mazes and scare rooms where the walls react and the fog rolls in on cue."
+  ],
+  [
+   "og:title",
+   "Halloween Projection Mapping for Haunts | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/halloween"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Halloween projection mapping from Lumen and Forge builds haunted facades, mazes and scare rooms where the walls react and the fog rolls in on cue."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Halloween Projection Mapping for Haunts | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Halloween projection mapping from Lumen and Forge builds haunted facades, mazes and scare rooms where the walls react and the fog rolls in on cue."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/halloween",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/halloween#service\",\"name\":\"Halloween Projection Mapping for Haunts\",\"serviceType\":\"Halloween projection mapping\",\"description\":\"Halloween projection mapping from Lumen and Forge builds haunted facades, mazes and scare rooms where the walls react and the fog rolls in on cue.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/halloween\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/halloween#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/halloween\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"When should we book for October?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sooner than you think. For seasonal holiday shows, our guidance is to book at least 8 to 12 weeks ahead, which allows 6 to 8 weeks for custom content creation.\"}},{\"@type\":\"Question\",\"name\":\"Can the scares react to each guest?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Infrared sensors, cameras and LiDAR can detect movement, and interactive surfaces react to touch or motion captured by a depth camera, so each group gets the scare at its own moment.\"}},{\"@type\":\"Question\",\"name\":\"Can you add physical effects as well as visuals?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Blasts of wind can be simulated with air jets, fans or compressed air systems, synchronized with what\\u0027s on screen, alongside fog, haze and scent.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/halloween#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Halloween Shows\",\"item\":\"https://lumenandforge.com/services/projection-mapping/halloween\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-halloween page_id-385",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf84h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/09/f9ad97ec58a4dfd1fd196ba90ae10811121781b4.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Halloween Projection Mapping for Haunted Facades and Scare Rooms",
+        "id": "lf84h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Halloween Projection Mapping for Haunted Facades and Scare Rooms",
+        "id": "lf84h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf84h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf84-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf84-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf84-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf84b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A good scare is about timing. A window that was empty a second ago now has a face in it. The corridor wall starts to breathe, and a sudden blast of air hits just as the lights drop. Projection and interactive effects let a haunt coordinate these moments without relying on an actor behind every door."
+         },
+         {
+          "t": "p",
+          "h": "We design and build Halloween projection experiences for venues, attractions and brands, from the story and digital characters to the sensors that trigger them. If you are planning a haunt, <a href=\"/contact-us\">tell us about the space and how scary you want it</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_animation_ghost_ship_in_action.webp",
+        "alt": "Ghost ship animation playing in the DREAMBOX360 immersive room",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf84-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What Halloween projection mapping does for a haunt",
+        "id": "lf84b48"
+       },
+       {
+        "t": "g",
+        "id": "lf84b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "On a facade, content is mapped to align with architectural features like windows, columns and ledges. Ghosts can appear in the windows, while cracks and other effects can seem to spread across the stonework. Inside, projection mapping can turn plain maze walls into a rotting wood interior, a flooded crypt or a forest at night, with a different visual environment in each room."
+         },
+         {
+          "t": "p",
+          "h": "What sets interactive Halloween experiences apart is the ability to react to guests. Motion technology like infrared sensors, cameras and LiDAR can detect audience movements. Stepping into a specific zone, for example, can trigger an environmental effect like wind or sound. Instead of playing the same sequence on a loop, the experience can respond to what guests do."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf84-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we build for a Halloween attraction",
+        "id": "lf84b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Creatures with real performances. Using our MOCAP studio, we capture live actor performances and turn them into digital narratives for immersive experiences.</strong>"
+         },
+         {
+          "h": "<strong>Apparitions in mid-air.</strong> Systems like Pepper's Ghost and advanced projection can simulate depth, making digital figures appear to float in the space."
+         },
+         {
+          "h": "<strong>Triggered scares.</strong> Sensors and depth cameras can detect guest movement and trigger a scene, sound or environmental effect when someone enters a specific zone."
+         },
+         {
+          "h": "<strong>Fog, wind and scent.</strong> We can add environmental effects such as wind, haze, rumble, scent and temperature changes to digital visuals. Scent diffusion systems can deliver specific smells at different points in an experience."
+         },
+         {
+          "h": "<strong>Guests in the scene.</strong> Real-time camera ingest can composite guests into the visuals. Open a door, for example, and appear inside the haunted room on screen."
+         },
+         {
+          "h": "<strong>Real-time content.</strong> Scenes can be built in Unreal Engine and rendered live. When combined with sensors and interactive logic, the experience can respond to guests rather than simply replay a fixed sequence."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf84-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Haunted facades, mazes and scare rooms",
+        "id": "lf84b72"
+       },
+       {
+        "t": "g",
+        "id": "lf84b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Haunted facades draw the queue.</strong> A short show on the front of the building, repeated through the night, tells passers-by what waits inside. Modern high-lumen projectors can cut through ambient city light, helping the facade remain visible in a busy outdoor setting."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Mazes and walk-throughs work room by room.</strong> Each zone can have its own look and interaction, so guests never know which wall or effect will respond next."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Scare rooms take the experience further.</strong> A small room can surround guests with projection and environmental effects, with the visuals, sound and physical sensations timed to the story."
+         },
+         {
+          "t": "p",
+          "h": "Christmas shows have their own page. Puzzle-led rooms belong on our escape room page, and seated rides with motion seats on our 4D theater page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf84-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Darker work we have delivered",
+        "id": "lf84b84"
+       },
+       {
+        "t": "g",
+        "id": "lf84b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not published a Halloween project. The closest published work is DreamBox360, where one of the experiences we built is a ghost ship."
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/dreambox360-5d-immersive-entertainment\">DreamBox360</a>: We partnered with The LINQ Promenade to create DreamBox360, a 5D projection venue in Las Vegas that opened in 2024. Its experiences include \"The Arctic Ghost Ship,\" featuring precision-mapped projections synchronized with environmental effects. The installation also uses custom-calibrated lasers and fog systems, with eight ceiling-mounted Optoma 4K projectors delivering 360-degree projections."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "We used our MOCAP studio to transform live actor performances into digital narratives for the experiences. The Ghost Ship project was built in Unreal Engine and rendered in real time. The venue's 35-person capacity creates an intimate setting for each show."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf84q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about Halloween projection",
+        "id": "lf84q96"
+       },
+       {
+        "t": "g",
+        "id": "lf84q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf84q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "When should we book for October?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf84q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Sooner than you think. For seasonal holiday shows, our guidance is to book at least 8 to 12 weeks ahead, which allows 6 to 8 weeks for custom content creation.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the scares react to each guest?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf84q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Infrared sensors, cameras and LiDAR can detect movement, and interactive surfaces react to touch or motion captured by a depth camera, so each group gets the scare at its own moment.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can you add physical effects as well as visuals?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf84q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Blasts of wind can be simulated with air jets, fans or compressed air systems, synchronized with what's on screen, alongside fog, haze and scent.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf84q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf84q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf84-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf84b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your Halloween projection",
+        "id": "lf84b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us about the building or route, the dates you open, how many guests go through each night and the story behind your haunt. We will come back with the scenes, the triggers and the effects we would build. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/halloween",
+ "path": "/services/projection-mapping/halloween",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/halloween"
+}

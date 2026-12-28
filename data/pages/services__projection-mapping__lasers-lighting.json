@@ -1,0 +1,842 @@
+{
+ "title": "Projection Mapping and Laser Show Design | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Projection mapping and laser shows that combine mapped visuals with lasers, haze and lighting, balanced so beams add drama without dulling the image."
+  ],
+  [
+   "og:title",
+   "Projection Mapping and Laser Show Design | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/lasers-lighting"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Projection mapping and laser shows that combine mapped visuals with lasers, haze and lighting, balanced so beams add drama without dulling the image."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Projection Mapping and Laser Show Design | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Projection mapping and laser shows that combine mapped visuals with lasers, haze and lighting, balanced so beams add drama without dulling the image."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/lasers-lighting",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/lasers-lighting#service\",\"name\":\"Projection Mapping and Laser Show Design\",\"serviceType\":\"Projection mapping and laser show\",\"description\":\"Projection mapping and laser shows that combine mapped visuals with lasers, haze and lighting, balanced so beams add drama without dulling the image.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/lasers-lighting\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/lasers-lighting#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/lasers-lighting\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Will lasers and lighting wash out the projection?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They can if they are not planned together. Bright house lights wash out the image, so we keep ambient light low and coordinate with your lighting designer to balance atmosphere and projection clarity.\"}},{\"@type\":\"Question\",\"name\":\"Does haze help or hurt?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Both. Haze makes beams and effects more visible, but it can also disrupt a blend, which is why we calibrate the projectors with haze conditions in mind.\"}},{\"@type\":\"Question\",\"name\":\"Can you add other effects?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Wind, haze, rumble, scent and temperature can all be added to digital visuals. Our programming and interactivity team builds those effects.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/lasers-lighting#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Projection with Lasers \\u0026 Lighting\",\"item\":\"https://lumenandforge.com/services/projection-mapping/lasers-lighting\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-lasers-lighting page_id-342",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf38h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/09/afa0af83_d740_4c3d_a7b1_003ae3e98028.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Projection Mapping and Laser Show Design for Live Events",
+        "id": "lf38h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Projection Mapping and Laser Show Design for Live Events",
+        "id": "lf38h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf38h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf38-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf38-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf38-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf38b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection paints the surfaces. Lasers and lighting fill the air between them. Put the two together and a room stops being a backdrop with pictures on it and becomes a space the audience can see light moving through."
+         },
+         {
+          "t": "p",
+          "h": "We bring mapped content, lasers, haze and lighting into one show for immersive venues, brand domes, parties and private events. If you are planning a show that needs both, <a href=\"/contact-us\">tell us about the room and the moment</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/dreambox_360_lasers_fog_fx_solutions.webp",
+        "alt": "Lasers and fog effects inside the DREAMBOX360 immersive room",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf38-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How a projection mapping and laser show works as one",
+        "id": "lf38b48"
+       },
+       {
+        "t": "g",
+        "id": "lf38b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "A projection mapping and laser show layers two kinds of light. The projectors put images on walls, domes and objects, while lasers and lighting draw beams and color through the space in front of them. The art is in making them help each other instead of fighting."
+         },
+         {
+          "t": "p",
+          "h": "The technical point that decides it is haze. Bright house lights wash out projection, but subtle colored lighting and haze make beams and effects more visible. Haze can also disrupt a projector blend, so when a show needs haze for beams, we plan the projection around it."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf38-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on a combined light show",
+        "id": "lf38b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Lasers and fog alongside the mapping.</strong> We integrate custom-calibrated lasers and fog systems with projected content, as we did at Dreambox360."
+         },
+         {
+          "h": "<strong>Lighting and sound design.</strong> On a dome or immersive space we can design the lighting and sound as well as map the projection."
+         },
+         {
+          "h": "<strong>Architectural and landscape lighting.</strong> RGB lighting can carry the surroundings while projection carries the main surface."
+         },
+         {
+          "h": "<strong>Beams kept off the image.</strong> We dim house lights and work with the lighting designer so direct beams do not land on the projection surfaces."
+         },
+         {
+          "h": "<strong>One cue list.</strong> The media server can sync content to audio triggers or live inputs, and effects can be timed to the projected story."
+         },
+         {
+          "h": "<strong>Coordination with your crew.</strong> Our event design team coordinates with lighting and sound engineers so the projection complements the rest of the production."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf38-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Domes, clubs, attractions and outdoor grounds",
+        "id": "lf38b72"
+       },
+       {
+        "t": "g",
+        "id": "lf38b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Immersive attractions.</strong> In a small permanent room, lasers, fog and projection can be engineered together and synchronized with the story, so every effect lands at the right moment."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Domes and party spaces.</strong> A projection dome can host large parties with VJs and laser light shows. Inside a dome, low ambient light keeps the image strong while haze and colored lighting bring the beams to life."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Clubs and nightlife.</strong> Standard club lighting sets a mood but stays static, like a color wash that shifts every thirty seconds or a laser pattern that loops. Mapped content gives that lighting a moving picture to play against."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Outdoor grounds.</strong> Outside, lighting can take the gardens and trees while projectors take the house or facade."
+         },
+         {
+          "t": "p",
+          "h": "Shows timed to a soundtrack are covered on <a href=\"/services/projection-mapping/music-synced\">music synced projection mapping</a>, and sky shows on drone projection mapping. Floating figures are on <a href=\"/services/projection-mapping/holographic\">holographic projection</a>. For images on water or mist, see water screen projection and fog screen projection. Citywide trails are on <a href=\"/services/projection-mapping/light-festivals\">light festival projection mapping</a>, and firework-free celebrations on <a href=\"/services/projection-mapping/fourth-of-july\">Fourth of July projection shows</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf38-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Light shows we have built",
+        "id": "lf38b84"
+       },
+       {
+        "t": "g",
+        "id": "lf38b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/dreambox360-5d-immersive-entertainment\">Dreambox360</a>, Las Vegas. With The LINQ Promenade we created this 5D experience, opened in 2024, which combines 8 ceiling-mounted Optoma 4K projectors with custom-calibrated lasers and fog effects. We engineered both the technical infrastructure and the creative content, with each experience synchronized to its environmental effects for an audience of 35."
+           },
+           {
+            "h": "<a href=\"/projects/360-projection-dome-capital-one-venture\">Capital One Venture dome</a>, Denver. Over six months and four locations, we projection mapped a 44ft geodesic dome and designed its lighting and sound. Four 25K lumen projectors ran the visuals, and our team adapted the environment for each scheduled activity."
+           },
+           {
+            "h": "<a href=\"/projects/us-marines-luxury-home-projection-mapping-event\">US Marines Annual Birthday Ball</a>. Alongside the projection on the house, the team added extensive RGB lighting in the trees and gardens."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf38q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Common questions about adding lasers and lighting",
+        "id": "lf38q96"
+       },
+       {
+        "t": "g",
+        "id": "lf38q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf38q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Will lasers and lighting wash out the projection?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf38q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "They can if they are not planned together. Bright house lights wash out the image, so we keep ambient light low and coordinate with your lighting designer to balance atmosphere and projection clarity.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does haze help or hurt?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf38q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Both. Haze makes beams and effects more visible, but it can also disrupt a blend, which is why we calibrate the projectors with haze conditions in mind.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can you add other effects?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf38q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Wind, haze, rumble, scent and temperature can all be added to digital visuals. Our <a href=\"/services/programming-and-interactivity\">programming and interactivity</a> team builds those effects.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf38q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf38q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf38-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf38b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan a combined light show",
+        "id": "lf38b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the venue, the date, who is running lighting, and the moment you want the light to build to. We will come back with how projection, lasers and lighting share the space. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/lasers-lighting",
+ "path": "/services/projection-mapping/lasers-lighting",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/lasers-lighting"
+}

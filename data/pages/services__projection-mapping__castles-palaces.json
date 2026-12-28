@@ -1,0 +1,835 @@
+{
+ "title": "Castle Projection Mapping for Estates | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Castle projection mapping for palaces, mansions and grand estates, with night shows mapped to each turret, window and tree by a Las Vegas immersive studio."
+  ],
+  [
+   "og:title",
+   "Castle Projection Mapping for Estates | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/castles-palaces"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Castle projection mapping for palaces, mansions and grand estates, with night shows mapped to each turret, window and tree by a Las Vegas immersive studio."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Castle Projection Mapping for Estates | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Castle projection mapping for palaces, mansions and grand estates, with night shows mapped to each turret, window and tree by a Las Vegas immersive studio."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/castles-palaces",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/castles-palaces#service\",\"name\":\"Castle Projection Mapping for Estates\",\"serviceType\":\"Castle projection mapping\",\"description\":\"Castle projection mapping for palaces, mansions and grand estates, with night shows mapped to each turret, window and tree by a Las Vegas immersive studio.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/castles-palaces\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/castles-palaces#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/castles-palaces\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do we need the owner\\u0027s permission?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Always seek and obtain consent from property owners before proceeding with any projection mapping activity.\"}},{\"@type\":\"Question\",\"name\":\"Can the show include the gardens as well as the building?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. On the Marines\\u0027 estate show, one of our three projectors was aimed at the trees around the house rather than the building itself.\"}},{\"@type\":\"Question\",\"name\":\"Can it work for a wedding?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We have seen projection work at weddings in venues across Las Vegas, from intimate ballrooms to sprawling outdoor estates, and the content can be built around names, dates and colors that matter to you.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/castles-palaces#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Castle \\u0026 Palace Projection\",\"item\":\"https://lumenandforge.com/services/projection-mapping/castles-palaces\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-castles-palaces page_id-311",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf7h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/big_sur_article_hero_1920x640_1.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Castle Projection Mapping for Palaces and Grand Estates",
+        "id": "lf7h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Castle Projection Mapping for Palaces and Grand Estates",
+        "id": "lf7h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf7h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf7-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf7-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf7-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf7b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "After dark, a castle stops being a backdrop and becomes the show. Towers can catch fire, walls can turn to glass, and the gardens around them can come alive with color."
+         },
+         {
+          "t": "p",
+          "h": "We build night shows for hosts of grand homes and private estates, and the same approach carries over to castles and palaces, whether the occasion is a wedding, a gala, a seasonal festival or a family celebration. If you have a property and a date in mind, <a href=\"/contact-us\">share your estate and event details</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/big_sur_private_event_domes_outside_with_hill_views.webp",
+        "alt": "Event domes on a hillside lawn with mountain views at a private Big Sur event",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf7-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How castle projection mapping works on towers and stone",
+        "id": "lf7b48"
+       },
+       {
+        "t": "g",
+        "id": "lf7b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Castle projection mapping draws the show to the outline of the property. Turrets, battlements, arched windows and carved doorways all become part of the picture, so the building looks like it is changing rather than being covered."
+         },
+         {
+          "t": "p",
+          "h": "Grand houses are rarely simple boxes. Stone relief, columns and deep window reveals need careful masks and content that follows the architecture, and tall towers and rooflines are best surveyed by photogrammetry or drone passes. Projection blending then lets angled facades and tall columns behave as one continuous canvas."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf7-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on an estate show",
+        "id": "lf7b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Site survey.</strong> We capture the facade, towers and grounds so the content can be drawn to the real shape of the property."
+         },
+         {
+          "h": "<strong>Custom content.</strong> Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team designs the show around your occasion, from crests and family names to seasonal themes."
+         },
+         {
+          "h": "<strong>Light for large exteriors.</strong> Outdoors and on buildings, it is common to use multiple 20,000 to 50,000 lumen projectors and often stacked for brightness."
+         },
+         {
+          "h": "<strong>Grounds and gardens.</strong> Projection does not have to stop at the walls; trees and planting can carry the show into the grounds."
+         },
+         {
+          "h": "<strong>Indoor moments.</strong> A separate projector can serve a dining room or great hall for a toast or tribute film."
+         },
+         {
+          "h": "<strong>The full night.</strong> Our crew handles setup, blending and operation, and can work alongside your planner and entertainers."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf7-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Castles, palaces, mansions and gardens",
+        "id": "lf7b72"
+       },
+       {
+        "t": "g",
+        "id": "lf7b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Castles and palaces.</strong> These are tall, layered buildings with deep shadows. A show can be built in tiers, from the towers down to the ground floor where guests gather."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Mansions and private estates.</strong> When guests view a grand home from the lawn or driveway, the front elevation becomes the main canvas and the surrounding trees a natural frame."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Gardens and grounds.</strong> Hedges, trees and water features can extend the story beyond the building. For full landscape shows, see <a href=\"/services/projection-mapping/trees-landscapes\">tree and landscape projection</a>."
+         },
+         {
+          "t": "p",
+          "h": "Other building types have their own pages. Heritage sites are covered on <a href=\"/services/projection-mapping/historic-buildings\">historic building projection mapping</a>, and private homes and holiday displays on <a href=\"/services/projection-mapping/homes-estates\">home and estate projection</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf7-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Estate shows we have delivered",
+        "id": "lf7b84"
+       },
+       {
+        "t": "g",
+        "id": "lf7b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/us-marines-luxury-home-projection-mapping-event\">US Marines Birthday Ball</a>, Las Vegas.</strong> For several years running, the Marines' anniversary ball was held at a private luxury residence, and we projected custom military-themed visuals across the entire front of the home each year. Three projectors worked outside: two pointed directly at the house, while the third added moving visuals to the surrounding trees. We spent hours blending the image on the building, set up another projector in the dining room for a tribute video during dinner, and shared the night with live music, fire breathing and other performers."
+           },
+           {
+            "h": "<strong><a href=\"/projects/big-sur-360-projection-event\">Big Sur private celebration</a>, California.</strong> For a private birthday party, we built three 30ft geodesic domes on the edge of a clifftop and added projection-mapped features around the rest of the property. Our team handled everything from building the venue to creating content and VJing the event."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf7q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Castle projection FAQ",
+        "id": "lf7q96"
+       },
+       {
+        "t": "g",
+        "id": "lf7q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf7q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need the owner's permission?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf7q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Always seek and obtain consent from property owners before proceeding with any projection mapping activity.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the show include the gardens as well as the building?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf7q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. On the Marines' estate show, one of our three projectors was aimed at the trees around the house rather than the building itself.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can it work for a wedding?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf7q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. We have seen projection work at weddings in venues across Las Vegas, from intimate ballrooms to sprawling outdoor estates, and the content can be built around names, dates and colors that matter to you.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf7q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf7q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf7-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf7b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your castle or estate show",
+        "id": "lf7b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the property, your date, the size of your guest list and the moment you want to create, and we will come back with a plan for survey, content and projection. You can also explore our full range of <a href=\"/services/projection-mapping\">projection mapping services</a> or <a href=\"/contact-us\">contact us</a> to book a call."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/castles-palaces",
+ "path": "/services/projection-mapping/castles-palaces",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/castles-palaces"
+}

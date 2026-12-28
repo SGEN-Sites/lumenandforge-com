@@ -1,0 +1,1256 @@
+{
+ "title": "Project Management for Technical Productions: Our Playbook",
+ "meta": [
+  [
+   "description",
+   "This guide shares how we plan and run technical productions at Lumen and Forge, from previsualization to show day, so teams can execute with confidence."
+  ],
+  [
+   "og:title",
+   "Project Management for Technical Productions: Our Playbook"
+  ],
+  [
+   "og:type",
+   "article"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "This guide shares how we plan and run technical productions at Lumen and Forge, from previsualization to show day, so teams can execute with confidence."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/project_management_for_technical_productions.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/project_management_for_technical_productions.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Project Management for Technical Productions: Our Playbook"
+  ],
+  [
+   "twitter:description",
+   "This guide shares how we plan and run technical productions at Lumen and Forge, from previsualization to show day, so teams can execute with confidence."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/project_management_for_technical_productions.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"Project Management for Technical Productions: The Playbook We Use To Deliver Complex Show\",\"url\":\"https://lumenandforge.com/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show\",\"mainEntityOfPage\":\"https://lumenandforge.com/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show\",\"datePublished\":\"2026-02-27\",\"dateModified\":\"2026-09-29T00:05:32-07:00\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/project_management_for_technical_productions.webp\",\"description\":\"This guide shares how we plan and run technical productions at Lumen and Forge, from previsualization to show day, so teams can execute with confidence.\",\"author\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://lumenandforge.com/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Project Management for Technical Productions: The Playbook We Use To Deliver Complex Show\",\"item\":\"https://lumenandforge.com/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "sgposts-blog_single post_id-23",
+ "main": {
+  "t": "sec",
+  "id": "comp_cwj1vx0v99",
+  "c": "lf-blog-single sgposts-blog_single sg-section sg-section-post-single",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_cyvh1h87wq",
+    "c": "-lg-8 sg-post-body",
+    "k": [
+     {
+      "t": "p",
+      "h": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a> / Project Management for Technical Productions: The Playbook We Use To Deliver Complex Show",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "h",
+      "l": 1,
+      "h": "Project Management for Technical Productions: The Playbook We Use To Deliver Complex Show",
+      "c": "sg-post-title"
+     },
+     {
+      "t": "p",
+      "h": "February 27, 2026",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/05/project_management_for_technical_productions.webp",
+      "alt": "Project Management For Technical Productions",
+      "w": 1999,
+      "h": 1333,
+      "x": 1,
+      "c": "sg-post-hero lf-hero-collapsed"
+     },
+     {
+      "t": "g",
+      "id": "comp_mq0p7mzte6itz",
+      "c": "sg-post-content",
+      "k": [
+       {
+        "t": "p",
+        "h": "Immersive projects are part creative sprint, part engineering build. Success depends on a project management approach that speaks both languages, with tools and habits that keep content, hardware, and people moving in sync. This guide shares how we plan and run technical productions at <a href=\"/\">Lumen and Forge</a>, from previsualization to show day, so teams can execute with confidence."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What Makes Experiential Projects Different"
+       },
+       {
+        "t": "p",
+        "h": "Most event timelines are tight, sites are unique, and the tech stack changes by venue. You are blending creative direction, media servers, projection or LED, audio, lighting, and fabrication, often in spaces that were not designed for any of it."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Three requirements define success:</strong>"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Decisions must be traceable and properly documented."
+         },
+         {
+          "h": "Versions must be controlled across content, CAD, and show files."
+         },
+         {
+          "h": "On-site time must be optimized through proper planning and preparation."
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Proper planning and preparation prevent poor performance. You solve problems faster when plans, drawings, and test content are accurate before trucks roll."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "A Practical Project Management Stack"
+       },
+       {
+        "t": "p",
+        "h": "You do not need a hundred tools. You need a consistent set that your entire team actually uses."
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Task and timeline:</strong> One source of truth for scope, owners, dependencies, and dates."
+         },
+         {
+          "h": "<strong>Docs and drawings:</strong> Structured folders for SOWs, CAD, PDFs, power plans, risk logs, and sign-offs."
+         },
+         {
+          "h": "<strong>File transfer and versioning:</strong> Reliable storage for large media with strict naming conventions."
+         },
+         {
+          "h": "<strong>Issue tracking:</strong> Logged defects, site findings, and punch lists with status and owner."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Scoping That Prevents Rework"
+       },
+       {
+        "t": "p",
+        "h": "Good scoping saves time on site. Begin with discovery:"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Objectives, audience, run profile, and success criteria"
+         },
+         {
+          "h": "Venue measurements, ceiling height, rigging points, power, ingress"
+         },
+         {
+          "h": "Surface finishes and ambient light conditions"
+         },
+         {
+          "h": "Content ownership, resolution targets, and approval gates"
+         },
+         {
+          "h": "Network policies if sensors or interactivity are involved"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Translate discovery into a requirements brief with clear in-scope, out-of-scope, and decision deadlines."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Design Management: From Sketch to Buildable Plan"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Concept and Previsualization"
+       },
+       {
+        "t": "p",
+        "h": "Quick models, storyboards, and animatics align with vision before technical detail."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Technical Design"
+       },
+       {
+        "t": "p",
+        "h": "Scaled drawings with sightlines, throw distances, speaker coverage, power distribution, and safety notes. Include revision numbers, author, reviewer, and date."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "System Architecture"
+       },
+       {
+        "t": "p",
+        "h": "Network diagram, signal flow, IP plan, sync reference, and show control documentation. Label everything exactly as it will appear on site."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Content Specification"
+       },
+       {
+        "t": "p",
+        "h": "Define canvas sizes, frame rates, color space, file wrappers, UV unwraps, and lens maps. Establish naming conventions and versioning standards."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Content Pipeline That Scales"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Publish naming and folder standards"
+         },
+         {
+          "h": "Define content gates and approval checkpoints"
+         },
+         {
+          "h": "Provide test patterns and calibration checks"
+         },
+         {
+          "h": "Maintain a master canvas document"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "For dome or non-planar work, provide correct fisheye or UV templates from day one."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Procurement, Logistics, and Readiness"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Device list and BOM:</strong> Final models, lenses, spares"
+         },
+         {
+          "h": "<strong>Cabling plan:</strong> Lengths, connectors, labeling"
+         },
+         {
+          "h": "<strong>Logistics:</strong> Ship dates, pallet counts, warehouse rules"
+         },
+         {
+          "h": "<strong>Bench testing:</strong> Full signal chain tests before load-in"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Stage the entire system, document golden images, and lock firmware versions before travel."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Risk and Change Management"
+       },
+       {
+        "t": "p",
+        "h": "Maintain a risk register with likelihood, impact, mitigation, and owner. Review weekly."
+       },
+       {
+        "t": "p",
+        "h": "Log all change requests with cost and schedule impact and documented approval."
+       },
+       {
+        "t": "g",
+        "k": [
+         {
+          "t": "img",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/event-domes-capital-one-venture2.webp",
+          "alt": "Immersive event dome installation for Capital One Venture, featuring large scale projection mapping and experiential brand environment",
+          "w": 1080,
+          "h": 720
+         },
+         {
+          "t": "p",
+          "h": "An immersive event dome built for Capital One Venture, with large-scale projection mapping and an experiential brand environment."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "On-Site Execution Plan"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Run of show:</strong> Call times and access rules"
+         },
+         {
+          "h": "<strong>Build sequence:</strong> Rigging, power, data, devices"
+         },
+         {
+          "h": "<strong>Network plan:</strong> Printed IP plans at rack"
+         },
+         {
+          "h": "<strong>Test plan:</strong> Pass criteria and signoff"
+         },
+         {
+          "h": "<strong>Backups:</strong> Spare gear and rollback plan"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Schedule daily standups and photograph final installations for documentation."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Quality Assurance That Audiences Notice"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Projection alignment, warping, and blending"
+         },
+         {
+          "h": "LED calibration"
+         },
+         {
+          "h": "Audio tuning and gain structure"
+         },
+         {
+          "h": "Frame rate and sync validation"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Export calibration data and update as-built drawings after final tuning."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Operations, Handover, and Postmortem"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Startup and shutdown procedures"
+         },
+         {
+          "h": "Brightness schedules"
+         },
+         {
+          "h": "Monitoring and remote access"
+         },
+         {
+          "h": "Maintenance intervals"
+         },
+         {
+          "h": "Support contacts"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Close each project with a structured post-review and feed improvements into templates."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Security and Compliance"
+       },
+       {
+        "t": "p",
+        "h": "Segment networks, enforce strong passwords, and define data retention policies for media and analytics systems."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Templates That Pay For Themselves"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Scope and assumptions sheet"
+         },
+         {
+          "h": "Requirements brief"
+         },
+         {
+          "h": "Revision tracker"
+         },
+         {
+          "h": "System diagram and IP plan"
+         },
+         {
+          "h": "Content delivery specs"
+         },
+         {
+          "h": "Risk and change log"
+         },
+         {
+          "h": "Staging checklist"
+         },
+         {
+          "h": "Handover runbook"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How We Engage"
+       },
+       {
+        "t": "p",
+        "h": "Measure first, model early, version everything, and test before travel. We align creative intent with engineering constraints and build a schedule and risk plan that protects show day."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Turn Complexity Into A Reliable Show"
+       },
+       {
+        "t": "p",
+        "h": "Great experiences feel effortless because the planning behind them is rigorous. Lumen and Forge scopes, designs, engineers, and operate technical productions so your team can focus on the story while we keep the system on time and on target."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-post-footer",
+      "c": "lf-post-footer",
+      "k": [
+       {
+        "t": "g",
+        "id": "ivknm",
+        "c": "lf-foot-bar",
+        "k": [
+         {
+          "t": "g",
+          "id": "lf-share-cluster",
+          "c": "lf-share-cluster",
+          "k": [
+           {
+            "t": "p",
+            "h": "Share this",
+            "c": "sgb-share__label"
+           }
+          ]
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/blog#i05eu\">Immersive Experiences</a>"
+           }
+          ],
+          "c": "lf-post-cats"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/blog\">More Posts</a>",
+        "c": "sgb-component lf-foot-nav sgb-component-text"
+       },
+       {
+        "t": "g",
+        "c": "sgen--posts archived-posts sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-weddings-private-events",
+            "aria": "View article 360° Dome Projection for Weddings and Private Events"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/wedding-mapping-source-arnold-brower-photography.webp",
+            "alt": "Wedding Mapping Source Arnold Brower Photography",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-weddings-private-events",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Weddings and Private Events"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "360° Dome Projection for Weddings and Private Events When you're planning a wedding or high-end private event, the challenge isn't just...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-museum-gallery-exhibits",
+            "aria": "View article 3D Projection Mapping for Museum & Gallery Exhibits"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/klimt-immersive-experience-art-event.webp",
+            "alt": "Klimt Immersive Experience Art Event",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-museum-gallery-exhibits",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Museum &amp; Gallery Exhibits"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Museum &amp; Gallery Exhibits Museums and galleries face a constant challenge: how to make static...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-trade-shows-conventions",
+            "aria": "View article 3D Projection Mapping for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain-trade-show-technology-antminer-closeup-1.webp",
+            "alt": "Bitmain Trade Show Technology Antminer Closeup 1",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Trade Shows &amp; Conventions In the crowded hall of a trade show or convention, every booth fights for a...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-trade-shows-conventions",
+            "aria": "View article 360° Dome Projection for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain_convention_trade_show_technology_360_photobooth.webp",
+            "alt": "Bitmain Convention Trade Show Technology 360 Photobooth",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 360° Dome Projection Transforms Trade Show Booths and Convention Floors Trade shows and conventions are a battlefield of noise—rows of...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-galas-award-shows",
+            "aria": "View article Interactive Projection Mapping for Galas & Award Shows"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/urban_seed_gala_projection_mapping_on_topiary.webp",
+            "alt": "Urban Seed Gala Projection Mapping On Topiary",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-galas-award-shows",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Galas &amp; Award Shows"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Galas &amp; Award Shows Galas and award shows are built on moments of recognition, but the real challenge is...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-brand-activations",
+            "aria": "View article Interactive Projection Mapping for Brand Activations That Work"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/xpot-immersive-dining-project-61.webp",
+            "alt": "Xpot Immersive Dining Project 61",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-brand-activations",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Brand Activations That Work"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Brand Activations: Creating Memorable Experiences Brand activations live or die on one thing: whether people...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show",
+ "path": "/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show",
+ "status": 200,
+ "final": "https://lumenandforge.com/project-management-for-technical-productions-the-playbook-we-use-to-deliver-complex-show"
+}

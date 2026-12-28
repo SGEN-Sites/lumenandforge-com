@@ -1,0 +1,868 @@
+{
+ "title": "Car Projection Mapping for Showrooms | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Car projection mapping from Lumen and Forge wraps vehicles in motion graphics built to their exact shape, for showrooms, auto shows and dealer events."
+  ],
+  [
+   "og:title",
+   "Car Projection Mapping for Showrooms | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/vehicles"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Car projection mapping from Lumen and Forge wraps vehicles in motion graphics built to their exact shape, for showrooms, auto shows and dealer events."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Car Projection Mapping for Showrooms | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Car projection mapping from Lumen and Forge wraps vehicles in motion graphics built to their exact shape, for showrooms, auto shows and dealer events."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/vehicles",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/vehicles#service\",\"name\":\"Car Projection Mapping for Showrooms\",\"serviceType\":\"Car projection mapping\",\"description\":\"Car projection mapping from Lumen and Forge wraps vehicles in motion graphics built to their exact shape, for showrooms, auto shows and dealer events.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/vehicles\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/vehicles#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/vehicles\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What do you need from us?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Logos, product assets and creative direction, plus access to the vehicle so we can capture its shape. Our team builds the visual story from there.\"}},{\"@type\":\"Question\",\"name\":\"How long does a project take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A typical projection mapping production takes 4 to 8 weeks from concept to execution.\"}},{\"@type\":\"Question\",\"name\":\"Can the show run without our staff?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Content processed in advance can be started at the press of a button, which suits a showroom that runs the sequence through the day.\"}},{\"@type\":\"Question\",\"name\":\"Does a glossy or reflective finish rule a car out?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. It changes the plan rather than the answer: we add capture angles and mask reflective areas where needed, and we look at the room\\u0027s light before we commit to the content.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/vehicles#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Vehicle Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/vehicles\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-vehicles page_id-316",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf12h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/10/lumenforge_frinov21_tmobilef1_-66.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Car Projection Mapping for Showrooms and Auto Shows",
+        "id": "lf12h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Car Projection Mapping for Showrooms and Auto Shows",
+        "id": "lf12h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf12h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf12-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf12-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf12-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf12b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Projection mapping can turn a car display into something people want to stop and watch. Light and motion follow the vehicle's contours, making its body appear to change color, revealing what's beneath the surface, or bringing its design lines to life. It's a way for automakers, dealerships, and event teams to make a new model stand out at an auto show, showroom, or product launch."
+         },
+         {
+          "t": "p",
+          "h": "Planning a car display? <a href=\"/contact-us\">Tell us about the car and where it will be shown</a>, and let's explore what we can create with projection mapping."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toyota_tradeshow_convention_projection_mapping_6.webp",
+        "alt": "Gold eye-like visual projected at the Toyota National Dealer Meeting",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf12-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How car projection mapping works on bodywork",
+        "id": "lf12b48"
+       },
+       {
+        "t": "g",
+        "id": "lf12b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Unlike a flat projection surface, a car has complex three-dimensional contours that the content must follow precisely. Our team specializes in mapping irregular surfaces, including vehicles, and uses photogrammetry to capture their geometry before production begins."
+         },
+         {
+          "t": "p",
+          "h": "Polished metal, mirrors, and glass make that process more challenging because they can confuse scanners. We account for this by capturing additional angles, using cross-polarized photography, or masking reflective areas and handling them manually during content production. These details matter because paint and windscreens respond to projected light differently from a matte wall. We account for those differences when designing the animation."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf12-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we deliver around a vehicle",
+        "id": "lf12b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>3D model of the car.</strong> We capture the real panels, glass and wheels, so the animation lines up with the shut lines rather than drifting across them."
+         },
+         {
+          "h": "<strong>Animation built for the model.</strong> We create custom 3D animation around your branding, product and messaging. You provide logos, product assets and creative direction."
+         },
+         {
+          "h": "<strong>Hero-car mapping on a stand.</strong> We wrap the car in synced motion graphics on 3D-tracked geometry, looped or on demand, as part of our <a href=\"/services/tradeshow-technologies\">trade show technology</a>."
+         },
+         {
+          "h": "<strong>Configurators beside the car.</strong> Real-time configurators let visitors build, paint and spec a vehicle, and we have built them for cars and liveries."
+         },
+         {
+          "h": "<strong>X-ray sliders.</strong> A monitor on a physical track, up to 8 ft long, becomes an X-ray that visitors drag across a car."
+         },
+         {
+          "h": "<strong>Driving moments.</strong> We have paired steering-wheel sims with wind blasters and auto-capture cameras, so guests leave with a souvenir photo."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf12-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Showrooms, auto shows and dealer events",
+        "id": "lf12b72"
+       },
+       {
+        "t": "g",
+        "id": "lf12b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "The setting decides how the mapping is run, more than the car does."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Showrooms</strong> need a sequence that can run throughout the day without a technician standing by. With content processed in advance, staff can start the show at the press of a button, then return their attention to the customer."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Auto show stands</strong> need to attract attention in a crowded hall. A projection-mapped car gives visitors a reason to stop, while on-demand playback lets the team trigger the full sequence when a crowd gathers."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Dealer meetings and conferences</strong> often combine a vehicle display with large projection walls that tell the story of an entire model lineup. The car becomes part of a larger presentation rather than the only focus."
+         },
+         {
+          "t": "p",
+          "h": "Whatever the setting, the room matters. You need a dark or dimmable space with a clear view of the vehicle and enough throw distance for the projectors, and we check those conditions before content starts."
+         },
+         {
+          "t": "p",
+          "h": "Staging the reveal itself and designing a complete showroom environment are separate briefs, which we scope on their own."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf12-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Automotive work we have delivered",
+        "id": "lf12b84"
+       },
+       {
+        "t": "g",
+        "id": "lf12b86",
+        "k": [
+         {
+          "t": "p",
+          "h": "We have not yet published a case study of mapping onto a single car. These published projects show our automotive work:"
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/toyota-convention-projection-mapping\">Toyota National Dealer Meeting</a>: At Mandalay Bay, our projection gave Toyota a showcase of new vehicle features and technological advances, using six Panasonic PT-RQ22KU 4K projectors on the curved front wall and twelve Barco UDX-4K32 projectors on the surrounding walls."
+           },
+           {
+            "h": "<a href=\"/projects/4d-immersive-theater-jeep\">Jeep 4D theater at the Winter X Games</a>: We built a 30-foot geodesic dome that simulated riding off-road in a Jeep Wrangler Rubicon, with 18 motion-activated heated leather seats and ultra-realistic 3D content of the vehicles off-roading. Over two years, nearly 5000 attendees took the ride."
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf12q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions to settle before booking",
+        "id": "lf12q96"
+       },
+       {
+        "t": "g",
+        "id": "lf12q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf12q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What do you need from us?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf12q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Logos, product assets and creative direction, plus access to the vehicle so we can capture its shape. Our team builds the visual story from there.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How long does a project take?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf12q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A typical projection mapping production takes 4 to 8 weeks from concept to execution.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the show run without our staff?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf12q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Content processed in advance can be started at the press of a button, which suits a showroom that runs the sequence through the day.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does a glossy or reflective finish rule a car out?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf12q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "No. It changes the plan rather than the answer: we add capture angles and mask reflective areas where needed, and we look at the room's light before we commit to the content.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf12q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf12q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf12-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf12b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your car projection project",
+        "id": "lf12b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the model, where it will be shown, the dates and who will be watching. We will come back with how we would capture the car, light it and build content for it. For interactive pieces that sit beside the vehicle, see our <a href=\"/services/programming-and-interactivity\">programming and interactivity</a> page, browse the full range of <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to get started."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/vehicles",
+ "path": "/services/projection-mapping/vehicles",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/vehicles"
+}

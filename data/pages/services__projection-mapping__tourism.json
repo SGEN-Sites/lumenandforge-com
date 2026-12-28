@@ -1,0 +1,860 @@
+{
+ "title": "Tourism Projection Mapping and Night Shows | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Tourism projection mapping from Lumen and Forge gives destinations, resorts and visitor centers night shows and exhibits worth traveling for."
+  ],
+  [
+   "og:title",
+   "Tourism Projection Mapping and Night Shows | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/tourism"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Tourism projection mapping from Lumen and Forge gives destinations, resorts and visitor centers night shows and exhibits worth traveling for."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Tourism Projection Mapping and Night Shows | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Tourism projection mapping from Lumen and Forge gives destinations, resorts and visitor centers night shows and exhibits worth traveling for."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/tourism",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tourism#service\",\"name\":\"Tourism Projection Mapping and Night Shows\",\"serviceType\":\"Tourism projection mapping\",\"description\":\"Tourism projection mapping from Lumen and Forge gives destinations, resorts and visitor centers night shows and exhibits worth traveling for.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/tourism\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tourism#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/tourism\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How bright do the projectors need to be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the setting. We often use high-lumen projectors (10,000 to 20,000 lumens) for indoor spaces with moderate light. Outdoor or atrium installations need even brighter units, plus weatherproofing and shade structures.\"}},{\"@type\":\"Question\",\"name\":\"Should a permanent attraction use projection or LED?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on how long it will run and how much light the site gets. Our own comparison finds LED displays brighter and best suited for permanent displays, while projection systems are more portable, scalable and better suited for temporary experiences.\"}},{\"@type\":\"Question\",\"name\":\"Can the show change with the seasons?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Mapped content is modular, so new messaging can be swapped in without rebuilding the physical structure, and for permanent installations we recommend budgeting for ongoing maintenance and content updates.\"}},{\"@type\":\"Question\",\"name\":\"Do you work outside Las Vegas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Our studio is in Las Vegas, and our destination work includes Times Square in New York and Toro Verde Adventure Park in Puerto Rico.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/tourism#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Tourism \\u0026 Destination Shows\",\"item\":\"https://lumenandforge.com/services/projection-mapping/tourism\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-tourism page_id-381",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf80h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/pop_up_mob_times_square_new_york_event_dancer_dress_wob.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Tourism Projection Mapping for Destinations and Visitor Centers",
+        "id": "lf80h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Tourism Projection Mapping for Destinations and Visitor Centers",
+        "id": "lf80h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf80h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf80-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf80-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf80-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf80b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Travelers remember what they saw after dark. A building that comes alive at night, a dome that brings a whole country into a busy city street, or a visitor center map that lights up region by region gives a place a story people want to share and a reason to come and see it."
+         },
+         {
+          "t": "p",
+          "h": "We design and build projection experiences for tourism boards, resorts, attractions and visitor centers, from the story and content to the projectors and servers behind them. If you are promoting a destination, <a href=\"/contact-us\">tell us about the place and the visitors you want to reach</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/toro_verde_cyber_jungle_1.webp",
+        "alt": "Neon jungle visuals in Toro Verde's Cyber Jungle exhibit, Puerto Rico",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf80-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What tourism projection mapping does for a destination",
+        "id": "lf80b48"
+       },
+       {
+        "t": "g",
+        "id": "lf80b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Building projection mapping puts lights and imagery directly onto building surfaces, with content mapped to architectural features such as windows, columns and ledges. For a destination, that turns a familiar landmark into a canvas for its own history, landscape and culture."
+         },
+         {
+          "t": "p",
+          "h": "Scale is the technical point that defines this work. Large facades demand precise planning around throw distance, lens selection, surface material, ambient light and viewing zones, so the picture still reads from the far side of a plaza. Indoors, the same care goes into a visitor center or museum gallery, where the light has to suit the room and the people walking through it."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf80-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for tourism boards and attractions",
+        "id": "lf80b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>The story comes first.</strong> For museum and gallery projects, the work starts with a conversation about the story you want to tell. Our in-house team builds the content around it."
+         },
+         {
+          "h": "<strong>Surveys before content.</strong> We measure angles, reflectivity and ambient light levels on site, so the content fits the real surface rather than a drawing."
+         },
+         {
+          "h": "<strong>Shows that run on their own.</strong> For walk-through exhibits, we design content loops that repeat every few minutes, so visitors entering mid-cycle still catch the full narrative."
+         },
+         {
+          "h": "<strong>Exhibits visitors can control.</strong> For interactive exhibits, we integrate sensors or touch points that trigger different content sequences."
+         },
+         {
+          "h": "<strong>Installations built to stay.</strong> Permanent and semi-permanent installations can shift slightly over time due to vibration, thermal changes or structural movement."
+         },
+         {
+          "h": "<strong>Content you can refresh.</strong> Mapped content is modular, allowing you to swap messaging by team, city or sponsor without rebuilding physical structures."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf80-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Night shows, roadshows and visitor centers",
+        "id": "lf80b72"
+       },
+       {
+        "t": "g",
+        "id": "lf80b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Night shows on buildings</strong> give visitors a reason to stay out after dinner. A facade show works best where people already gather and can stand back to take in the whole surface."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Destination roadshows</strong> bring the place to the traveler. A dome set up in another city lets people step inside a landscape they have never visited, and Lumen and Forge offers projection dome services across North America and internationally."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Visitor centers and museums</strong> suit room-scale work. Projection rooms turn an entire space into an immersive environment with 360-degree projection mapping."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Resorts and hotels</strong> use projection to give guests something to discover in the lobby, from a living mural to a seasonal show."
+         },
+         {
+          "t": "p",
+          "h": "Statues and hillside signs have their own landmark page, citywide light trails sit on our light festivals page, and city anniversaries and commemorations belong on our civic events page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf80-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Destination and visitor projects we have delivered",
+        "id": "lf80b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/360-degree-journey-dominican-republic-times-square\">360-degree journey to the Dominican Republic</a>: We built a 30-foot steel geodesic dome in Times Square with a canvas cover painted by Dominican Republic artists. Inside, eight Optoma projectors, each delivering 9,800 lumens, filled the dome with the country's landscapes. Visitors also experienced its sights, sounds and scents, cigar-rolling demonstrations, traditional cuisine, and live dancers and musicians. The Minister of Tourism and the President of the Dominican Republic both visited the dome during the activation, which ran for several days."
+         },
+         {
+          "h": "<a href=\"/projects/toro-verde-interactive-museum\">Toro Verde Interactive Museum</a>: As technology partner for Toro Verde Adventure Park in Puerto Rico, we built an interactive environmental museum across three themed areas: Cyber Rainforest, Oceanic Odyssey and Echoes of the Past. Its Beneath &amp; Beyond exhibit is a three-screen topographical 3D island map that loops automatically. Shifting Grounds features an interactive globe projection displayed on a repurposed cable spool and half-dome, with day/night transitions and topographical height mapping."
+         },
+         {
+          "h": "<a href=\"/projects/projection-mapped-mural-worldmark-wyndham\">Worldmark by Wyndham projection mural</a>: With artist Robert Gomez, we turned a painted mural in the hotel's Anaheim lobby into a permanent projection installation for guests to enjoy year-round. Four projectors were positioned on either side of the wall to create blended visuals."
+         },
+         {
+          "h": "<a href=\"/projects/tropicana-world-record\">Tropicana world record</a>: In 2022, we set the record for the world's largest video game screen on the Tropicana facade in Las Vegas, at 47,397 square feet. The event was live-streamed to tens of thousands of viewers around the globe. The installation used 38 Barco projectors for the projection, with 50 units in total, including spares. We also used photogrammetry to map the building's architecture."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf80q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about tourism projection",
+        "id": "lf80q96"
+       },
+       {
+        "t": "g",
+        "id": "lf80q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf80q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How bright do the projectors need to be?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf80q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on the setting. We often use high-lumen projectors (10,000 to 20,000 lumens) for indoor spaces with moderate light. Outdoor or atrium installations need even brighter units, plus weatherproofing and shade structures.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Should a permanent attraction use projection or LED?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf80q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "It depends on how long it will run and how much light the site gets. Our own comparison finds LED displays brighter and best suited for permanent displays, while projection systems are more portable, scalable and better suited for temporary experiences.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the show change with the seasons?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf80q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Mapped content is modular, so new messaging can be swapped in without rebuilding the physical structure, and for permanent installations we recommend budgeting for ongoing maintenance and content updates.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do you work outside Las Vegas?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf80q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Our studio is in Las Vegas, and our destination work includes Times Square in New York and Toro Verde Adventure Park in Puerto Rico.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf80q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf80q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf80-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf80b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your tourism projection",
+        "id": "lf80b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us about the place, the building or room you have in mind, the season and the visitors you want to reach. We will come back with how we would tell the story, light the surface and keep the show running. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/tourism",
+ "path": "/services/projection-mapping/tourism",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/tourism"
+}

@@ -1,0 +1,1124 @@
+{
+ "title": "Blending Multiple Projectors for Seamless Large Visuals",
+ "meta": [
+  [
+   "description",
+   "In this guide, we explain what edge blending is, why teams use it, the tools Lumen and Forge relies on, and where multi-projector setups shine."
+  ],
+  [
+   "og:title",
+   "Blending Multiple Projectors for Seamless Large Visuals"
+  ],
+  [
+   "og:type",
+   "article"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/blending-multiple-projectors-creating-seamless-large-scale-visuals"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "In this guide, we explain what edge blending is, why teams use it, the tools Lumen and Forge relies on, and where multi-projector setups shine."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Blending Multiple Projectors for Seamless Large Visuals"
+  ],
+  [
+   "twitter:description",
+   "In this guide, we explain what edge blending is, why teams use it, the tools Lumen and Forge relies on, and where multi-projector setups shine."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/blending-multiple-projectors-creating-seamless-large-scale-visuals",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"Blending Multiple Projectors: Creating Seamless Large-Scale Visuals\",\"url\":\"https://lumenandforge.com/blending-multiple-projectors-creating-seamless-large-scale-visuals\",\"mainEntityOfPage\":\"https://lumenandforge.com/blending-multiple-projectors-creating-seamless-large-scale-visuals\",\"datePublished\":\"2025-10-02\",\"dateModified\":\"2026-09-24T00:43:51-07:00\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp\",\"description\":\"In this guide, we explain what edge blending is, why teams use it, the tools Lumen and Forge relies on, and where multi-projector setups shine.\",\"author\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://lumenandforge.com/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Blending Multiple Projectors: Creating Seamless Large-Scale Visuals\",\"item\":\"https://lumenandforge.com/blending-multiple-projectors-creating-seamless-large-scale-visuals\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "sgposts-blog_single post_id-49",
+ "main": {
+  "t": "sec",
+  "id": "comp_cwj1vx0v99",
+  "c": "lf-blog-single sgposts-blog_single sg-section sg-section-post-single",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_cyvh1h87wq",
+    "c": "-lg-8 sg-post-body",
+    "k": [
+     {
+      "t": "p",
+      "h": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a> / Blending Multiple Projectors: Creating Seamless Large-Scale Visuals",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "h",
+      "l": 1,
+      "h": "Blending Multiple Projectors: Creating Seamless Large-Scale Visuals",
+      "c": "sg-post-title"
+     },
+     {
+      "t": "p",
+      "h": "October 02, 2025",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/05/led_video_walls_for_immersive_experience.webp",
+      "alt": "Led Video Walls For Immersive Experience",
+      "w": 1080,
+      "h": 720,
+      "x": 1,
+      "c": "sg-post-hero lf-hero-collapsed"
+     },
+     {
+      "t": "g",
+      "id": "comp_mq0p7mzte6itz",
+      "c": "sg-post-content",
+      "k": [
+       {
+        "t": "p",
+        "h": "When you walk into an event and see a massive, wraparound visual display, it usually is not coming from a single projector. You are seeing multiple projectors blended into one seamless image. Edge blending is the technique that makes this possible, and it is the backbone of the large, immersive canvases that captivate audiences at concerts, trade shows, brand activations, and immersive art installations."
+       },
+       {
+        "t": "p",
+        "h": "In this guide, we explain what edge blending is, why teams use it, the tools <a href=\"/\">Lumen and Forge</a> relies on, and where multi-projector setups shine. Whether you are an AV pro, an event producer, or a brand team planning a showpiece moment, this will help you understand how we turn big ideas into one unified picture."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/using-projectors-to-design-for-brightness-and-color.webp",
+        "alt": "Using projectors to design for brightness and color",
+        "w": 1080,
+        "h": 720
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Why Use Multiple Projectors"
+       },
+       {
+        "t": "p",
+        "h": "A single projector has limits in image size, brightness, and resolution. Large rooms, tall walls, curved surfaces, and 360-degree environments push past those limits. By combining projectors, we extend coverage, add pixels, and increase light output so visuals hold up at scale."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Enormous Image Size.</strong> Through edge blending, visuals can extend far beyond the limits of a single projector. By combining just two or three units, you can create an ultra-wide panoramic backdrop that transforms a stage or venue. Expanding further, a ring of projectors can seamlessly cover 360° walls or even an entire dome ceiling, immersing guests in a fully enveloping environment. This technique allows for breathtaking scale, whether for concerts, brand activations, or immersive exhibitions, ensuring audiences feel not just present, but part of the experience."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Higher Resolution</strong>. By tiling multiple projectors, you effectively increase the total pixel count across the display surface. This allows you to scale imagery over expansive canvases while maintaining clarity and detail. Starting with high-resolution units such as WUXGA or 4K projectors ensures that even on very large installations, fine details remain intact. The result is a seamless image where viewers, even at close range, experience sharp visuals without noticeable pixelation."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Maximizing Brightness.</strong> When multiple images overlap, their light combines, creating a stronger, more vivid display. Through careful edge blending and, when necessary, stacking, you can significantly increase brightness and clarity. This approach harnesses the collective power of multiple projectors, delivering bold visuals that cut through ambient light. Whether in well-lit indoor environments or large-scale outdoor shows, this technique ensures the content stands out with impact and brilliance.."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Creative Flexibility.</strong> With <a href=\"/services/projection-mapping\">multi-projector mapping</a>, even the most complex surfaces can be transformed into a seamless canvas. Curved domes, angled facades, tall columns, and long panoramic walls all become fully workable display areas with consistent, uniform coverage. This opens the door to limitless creative expression, allowing content to wrap around architecture, highlight structural features, or completely redefine the shape of a space. The result is an environment where visuals and storytelling are not constrained by flat screens, but instead flow freely across any form."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What Edge Blending Is and How It Works"
+       },
+       {
+        "t": "p",
+        "h": "Edge blending makes multiple projectors behave like one. Instead of obvious seams or double-bright areas where images overlap, we create a transition zone that fades one image out while the neighbor fades in. The audience should not be able to tell where one projector ends and the next begins."
+       },
+       {
+        "t": "p",
+        "h": "Here is what happens behind the scenes:"
+       },
+       {
+        "t": "p",
+        "h": "<strong>Planned overlaps.</strong> We design intentional overlap zones, often 15 to 33 percent of each image. These are the areas where blending takes place."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Soft-edge masks.</strong> Using projector tools or media server software, we apply a graduated dimming curve in the overlap so brightness stays even across the full canvas."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Color and gamma matching. </strong>No two projectors look identical out of the box. We calibrate white point, color balance, and gamma so a white from one unit matches a white from the next. As content moves across a blend, it does not shift in hue or contrast."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Geometric alignment. </strong>Projectors rarely aim perfectly straight, especially on curved or angled surfaces. We use lens shift, physical positioning, and digital warping to align grids and crosshatches until pixels land where they should."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Blend curves and black level.</strong> The shape of the fade across the overlap matters. We tune blend curves to avoid stripes that look slightly brighter or darker. Since projectors cannot project true black, we use black-level compensation so dark scenes look uniform across the entire image."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Blending vs stacking. </strong>Stacking aligns two projectors exactly on top of each other to increase brightness, not size. Blending places images side by side with overlaps to increase the total canvas size. On large shows, we often do both, for example, stacking pairs for brightness on each half of a screen and blending the halves at the center."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/video-technicians-blending-multiple-projectors.webp",
+        "alt": "Video technicians blending multiple projectors for seamless display",
+        "w": 1080,
+        "h": 720
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Common Challenges and How We Solve Them"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Blending Is a Craft"
+       },
+       {
+        "t": "p",
+        "h": "For the audience, the goal is simple pure visual magic. Behind the scenes, however, achieving that magic requires a careful, methodical process. Projector outputs must be aligned with precision, colors balanced, and brightness matched so multiple images merge into a seamless whole. When executed properly, the technical effort disappears, leaving only the wonder of a perfectly unified image."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Precise Mounting and Alignment"
+       },
+       {
+        "t": "p",
+        "h": "Even the smallest errors become magnified where projectors overlap. To ensure seamless joins, we use solid rigging systems, laser alignment tools, and fine-grain warping software that allow us to achieve pixel-perfect accuracy."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Uniform Brightness and Color Over Time"
+       },
+       {
+        "t": "p",
+        "h": "Projector light sources naturally age, and environments can shift. To combat this, we calibrate systems on a regular schedule, and for long-term installations, we employ camera-based auto-alignment that continuously adjusts brightness and color so the system stays locked in."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Content Built for the Canvas"
+       },
+       {
+        "t": "p",
+        "h": "A blended surface requires content designed specifically for its scale and format. Our content team creates visuals with blend zones, aspect ratios, and resolution scaling in mind, ensuring key storytelling elements never get lost in technical seams."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Live-Show Variables"
+       },
+       {
+        "t": "p",
+        "h": "Ambient light, stage haze, and even floor vibration can disrupt a blend in real-world show conditions. We address this by designing with high-contrast imagery, relying on sturdy mounting systems, and planning for fast recalibration procedures to keep the image consistent from rehearsal through final performance."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Immersive Use Cases Where Blending Shines"
+       },
+       {
+        "t": "p",
+        "h": "Multi-projector systems unlock formats that single units cannot touch."
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/360-projection-dome-capital-one-venture\">360-degree domes and theaters</a>. A ring of short-throw or standard-throw projectors covers the hemisphere above the audience. Carefully aligned and blended segments create one continuous sky or environment without visible seams."
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/toyota-convention-projection-mapping\">Immersive rooms and tunnels</a>. All four walls, and sometimes the floor and ceiling, become a canvas. Projectors along each surface blend where wall meets wall, so content flows around the room. Projection tunnels use a series of short-throws blended end-to-end to create motion that follows guests as they walk."
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/don-julio-stratosphere-projection-superbowl-2024\">Architectural mapping at scale</a>. Building facades and stadium interiors are divided into zones. Each zone gets a projector, and edges are blended to appear as one animated surface. The result is a single story playing across a very large structure with consistent brightness and color."
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/projects/texas-tech-100th-anniversary-celebration\">Public spaces and permanent art</a>. Long digital murals, tall atriums, and panoramic lobbies come to life by blending multiple projectors edge to edge. When LED is not practical, blended projection delivers the scale and the artistry without visible seams."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/architectural-projection-mapping-at-scale.webp",
+        "alt": "Architectural projection mapping at scale with vivid colors and light effects",
+        "w": 1080,
+        "h": 720
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Our Approach at Lumen and Forge"
+       },
+       {
+        "t": "p",
+        "h": "Every successful blend starts with a plan. We scope the geometry, decide on lensing and placement, and pick the toolchain that will serve the creative goals."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Measure first.</strong> We capture throw distances, target image sizes, rigging positions, and sightlines. From those numbers, we calculate the required throw ratios and narrow lens options."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Choose the right optics.</strong> If a projector must live in a booth or balcony, a long-throw zoom is the move. If it needs to disappear near the surface, we reach for short-throw or ultra-short-throw options. Fixed lenses can offer the cleanest result when geometry is tight and predictable."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Design for brightness and color.</strong> Telephoto zoom settings reduce light output. We build lumen budgets that account for lens position, overlaps, and ambient light. On multi-projector arrays, we keep models and lens families consistent to lock in color and brightness uniformity."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Keep people out of the beam.</strong> In interactive rooms, guests should never stand in the light path. Short-throw or periscope lenses allow us to keep beams above or below the action. On <a href=\"/services/dome-projection\">domes</a> and wraparound rooms, specialty optics reduce shadow risk and keep hardware out of the audience footprint."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Select the right ecosystem.</strong> We frequently deploy Panasonic projectors with ET-DLE lenses, Barco bodies with FLD and FLD Plus lenses, and Christie installation lenses for large venues. Each family offers reliable coverage from ultra-short to long throws, backed by service and support. When a concept pushes beyond the catalog, we specify custom or third-party optics that fit the geometry and the story."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "A Few Practical Tips"
+       },
+       {
+        "t": "p",
+        "h": "<strong>Standardize where you can.</strong> Use the same projector model and lens family across an array to simplify calibration and ensure matching performance."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Blend in controlled light when possible.</strong> Lower ambient light raises perceived contrast and makes blends cleaner. If the show needs haze for beams, calibrate with haze conditions in mind."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Mind your content resolution.</strong> Match total pixel output to your media server and content pipeline. More projectors mean more pixels. Plan storage, playback, and render times accordingly."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Plan a recalibration path.</strong> Live shows shift. Heat, vibration, and space usage can nudge alignment. Build in time and tools for quick touch-ups or automated recalibration."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Bring Big Canvases To Life With Confidence"
+       },
+       {
+        "t": "p",
+        "h": "Great projection is designed, not guessed. Share your floor plan, surface dimensions, and creative brief. Our team will run through and lumen calculations, recommend the right lenses and projector family, build a previsualization, and deliver a blend that holds up under show conditions. We handle the full pipeline, from media server programming and color calibration to on site alignment and operator support."
+       },
+       {
+        "t": "p",
+        "h": "If you are ready to turn a room, a facade, or an entire venue into a single seamless canvas, <a href=\"/contact-us\">contact Lumen and Forge</a>. We will make it immersive, reliable, and unforgettable."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-post-footer",
+      "c": "lf-post-footer",
+      "k": [
+       {
+        "t": "g",
+        "id": "ivknm",
+        "c": "lf-foot-bar",
+        "k": [
+         {
+          "t": "g",
+          "id": "lf-share-cluster",
+          "c": "lf-share-cluster",
+          "k": [
+           {
+            "t": "p",
+            "h": "Share this",
+            "c": "sgb-share__label"
+           }
+          ]
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/blog#ijqof\">Projection Mapping</a>"
+           }
+          ],
+          "c": "lf-post-cats"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/blog\">More Posts</a>",
+        "c": "sgb-component lf-foot-nav sgb-component-text"
+       },
+       {
+        "t": "g",
+        "c": "sgen--posts archived-posts sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-weddings-private-events",
+            "aria": "View article 360° Dome Projection for Weddings and Private Events"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/wedding-mapping-source-arnold-brower-photography.webp",
+            "alt": "Wedding Mapping Source Arnold Brower Photography",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-weddings-private-events",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Weddings and Private Events"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "360° Dome Projection for Weddings and Private Events When you're planning a wedding or high-end private event, the challenge isn't just...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-museum-gallery-exhibits",
+            "aria": "View article 3D Projection Mapping for Museum & Gallery Exhibits"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/klimt-immersive-experience-art-event.webp",
+            "alt": "Klimt Immersive Experience Art Event",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-museum-gallery-exhibits",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Museum &amp; Gallery Exhibits"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Museum &amp; Gallery Exhibits Museums and galleries face a constant challenge: how to make static...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-trade-shows-conventions",
+            "aria": "View article 3D Projection Mapping for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain-trade-show-technology-antminer-closeup-1.webp",
+            "alt": "Bitmain Trade Show Technology Antminer Closeup 1",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Trade Shows &amp; Conventions In the crowded hall of a trade show or convention, every booth fights for a...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-trade-shows-conventions",
+            "aria": "View article 360° Dome Projection for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain_convention_trade_show_technology_360_photobooth.webp",
+            "alt": "Bitmain Convention Trade Show Technology 360 Photobooth",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 360° Dome Projection Transforms Trade Show Booths and Convention Floors Trade shows and conventions are a battlefield of noise—rows of...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-galas-award-shows",
+            "aria": "View article Interactive Projection Mapping for Galas & Award Shows"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/urban_seed_gala_projection_mapping_on_topiary.webp",
+            "alt": "Urban Seed Gala Projection Mapping On Topiary",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-galas-award-shows",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Galas &amp; Award Shows"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Galas &amp; Award Shows Galas and award shows are built on moments of recognition, but the real challenge is...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-brand-activations",
+            "aria": "View article Interactive Projection Mapping for Brand Activations That Work"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/xpot-immersive-dining-project-61.webp",
+            "alt": "Xpot Immersive Dining Project 61",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-brand-activations",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Brand Activations That Work"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Brand Activations: Creating Memorable Experiences Brand activations live or die on one thing: whether people...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/blending-multiple-projectors-creating-seamless-large-scale-visuals",
+ "path": "/blending-multiple-projectors-creating-seamless-large-scale-visuals",
+ "status": 200,
+ "final": "https://lumenandforge.com/blending-multiple-projectors-creating-seamless-large-scale-visuals"
+}

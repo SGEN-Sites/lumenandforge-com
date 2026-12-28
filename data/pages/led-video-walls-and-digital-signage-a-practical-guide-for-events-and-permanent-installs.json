@@ -1,0 +1,1408 @@
+{
+ "title": "LED Video Walls and Digital Signage: A Practical Guide",
+ "meta": [
+  [
+   "description",
+   "Planning a one-night event or a permanent lobby install? LED video walls and digital signage need different approaches. This guide covers what to consider."
+  ],
+  [
+   "og:title",
+   "LED Video Walls and Digital Signage: A Practical Guide"
+  ],
+  [
+   "og:type",
+   "article"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Planning a one-night event or a permanent lobby install? LED video walls and digital signage need different approaches. This guide covers what to consider."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "LED Video Walls and Digital Signage: A Practical Guide"
+  ],
+  [
+   "twitter:description",
+   "Planning a one-night event or a permanent lobby install? LED video walls and digital signage need different approaches. This guide covers what to consider."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BlogPosting\",\"headline\":\"LED Video Walls and Digital Signage: A Practical Guide for Events and Permanent Installs\",\"url\":\"https://lumenandforge.com/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs\",\"mainEntityOfPage\":\"https://lumenandforge.com/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs\",\"datePublished\":\"2026-03-20\",\"dateModified\":\"2026-09-29T02:39:10-07:00\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/05/full/led_video_walls_for_immersive_experience.webp\",\"description\":\"Planning a one-night event or a permanent lobby install? LED video walls and digital signage need different approaches. This guide covers what to consider.\",\"author\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Lumen and Forge\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://lumenandforge.com/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"LED Video Walls and Digital Signage: A Practical Guide for Events and Permanent Installs\",\"item\":\"https://lumenandforge.com/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "sgposts-blog_single post_id-38",
+ "main": {
+  "t": "sec",
+  "id": "comp_cwj1vx0v99",
+  "c": "lf-blog-single sgposts-blog_single sg-section sg-section-post-single",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_cyvh1h87wq",
+    "c": "-lg-8 sg-post-body",
+    "k": [
+     {
+      "t": "p",
+      "h": "<a href=\"/\">Home</a> / <a href=\"/blog\">Blog</a> / LED Video Walls and Digital Signage: A Practical Guide for Events and Permanent Installs",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "h",
+      "l": 1,
+      "h": "LED Video Walls and Digital Signage: A Practical Guide for Events and Permanent Installs",
+      "c": "sg-post-title"
+     },
+     {
+      "t": "p",
+      "h": "March 20, 2026",
+      "c": "sg-post-header__crumbs"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/05/led_video_walls_for_immersive_experience.webp",
+      "alt": "Led Video Walls For Immersive Experience",
+      "w": 1080,
+      "h": 720,
+      "x": 1,
+      "c": "sg-post-hero lf-hero-collapsed"
+     },
+     {
+      "t": "g",
+      "id": "comp_mq0p7mzte6itz",
+      "c": "sg-post-content",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "LED Video Walls and Digital Signage: A Practical Guide for Events and Permanent Installs"
+       },
+       {
+        "t": "p",
+        "h": "LED has become the default canvas for modern experiences. From curved stage backdrops to outdoor marquees and branded architectural features, direct-view LED delivers brightness, scale, and creative shapes that traditional displays cannot match. This guide explains how LED video walls and digital signage work, what specifications actually matter, and how to choose the right system for touring events, trade shows, retail, and permanent installations."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What Counts as an LED Video Wall vs LED Signage"
+       },
+       {
+        "t": "p",
+        "h": "An LED video wall is a tiled display made from many LED panels that act as one continuous screen. It usually plays full-motion content, shows graphics, or interactive visuals. LED signage focuses on wayfinding, branding, or information at a distance. It often runs simpler layouts or scheduled messages. The hardware can be the same in both cases. The difference is the design goal, the viewing distance, and the control system that schedules and feeds content."
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/led-video-walls-for-immersive-experience.webp",
+        "alt": "Large LED video wall displaying immersive visual content for experiential environments and installations",
+        "w": 1080,
+        "h": 720
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Where LED Shines"
+       },
+       {
+        "t": "p",
+        "h": "LED is a self-emissive technology, meaning each pixel generates its own light. This allows for exceptionally high brightness and deep contrast ratios, maintaining image integrity even in bright rooms or outdoor environments."
+       },
+       {
+        "t": "p",
+        "h": "Because there is no reliance on reflected light (as with projection), LED delivers consistent performance regardless of ambient lighting conditions. The result is vivid color, strong blacks, and clarity that holds up in challenging environments."
+       },
+       {
+        "t": "p",
+        "h": "LED panels are modular and scalable. You can begin with a modest footprint and expand over time by adding panels, building to virtually any size or configuration. The system supports flat, curved, concave, convex, and custom shapes without visible seams or bezels."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Compared to Projection"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Superior visibility in high ambient light"
+         },
+         {
+          "h": "No throw distance or shadowing concerns"
+         },
+         {
+          "h": "Minimal depth required behind the audience"
+         },
+         {
+          "h": "Consistent brightness across the canvas"
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Compared to Tiled LCD Displays"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "No mullions or grid lines"
+         },
+         {
+          "h": "Better off-axis viewing performance"
+         },
+         {
+          "h": "Higher brightness capabilities"
+         },
+         {
+          "h": "Greater flexibility in scale and shape"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "LED is often the right choice when brightness, modularity, and architectural integration are the priority."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Key Specs That Matter"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Pixel pitch and viewing distance"
+       },
+       {
+        "t": "p",
+        "h": "Pixel pitch is the center-to-center distance between individual LEDs, measured in millimeters. A smaller pixel pitch means more pixels per square meter and therefore finer image detail. As a general rule of thumb, the minimum comfortable viewing distance in meters is roughly equal to the pixel pitch in millimeters. For example, a 1.5 mm wall will appear crisp at approximately 1.5 meters and beyond, while a 3.9 mm wall is better suited for audiences positioned several meters away, typically in the five to twelve meter range. The key is to select the coarsest pitch that still looks clean from your closest viewing point. This approach helps control cost, reduce power consumption, and improve system efficiency while maintaining the image quality your audience will actually experience."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Brightness, contrast, and HDR"
+       },
+       {
+        "t": "p",
+        "h": "Brightness is measured in nits and plays a critical role in visibility, particularly in environments with ambient light. Indoor LED walls typically operate between 600 and 1,500 nits, while outdoor installations range from 3,500 to 7,000 nits or higher to compete with daylight. Increased brightness improves visibility but also raises power draw, heat generation, and cooling requirements. Beyond raw brightness, perceived contrast depends on black levels, panel coating, and driver design. Many premium systems support high dynamic range workflows such as HDR10 or Hybrid Log-Gamma (HLG). Even when delivering standard dynamic range content, higher bit depth processing and precise calibration significantly improve gradients, shadow detail, and skin tones, resulting in a more refined and natural image."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Refresh rate, scan, and motion performance"
+       },
+       {
+        "t": "p",
+        "h": "Refresh rate affects both motion clarity and camera performance. Professional-grade LED walls typically target refresh rates of 3,840 Hz or higher to minimize flicker and reduce banding artifacts when filmed. However, refresh rate alone does not determine performance. Driver IC design, scan ratio, and overall processing quality influence motion stability and low-brightness smoothness. For live events that will be recorded or broadcast, it is essential to design a high-refresh signal pipeline from processor to panel and to conduct camera tests in advance to confirm compatibility with shutter settings and frame rates."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Color depth and calibration"
+       },
+       {
+        "t": "p",
+        "h": "Color depth and calibration are equally important. Look for systems offering 14- to 16-bit processing at both the controller and panel level. That said, uniformity and calibration discipline matter more than a single specification number. A well-calibrated 14-bit wall will often outperform a poorly tuned 16-bit system. Request factory calibration data, verify grayscale linearity, and ensure on-site color balancing is included during commissioning. In practice, the quality of calibration and system integration has as much impact on the final image as the technical specifications themselves."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "LED Architectures and Form Factors"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Indoor vs outdoor"
+       },
+       {
+        "t": "p",
+        "h": "Indoor and outdoor LED systems are engineered for very different priorities. Indoor cabinets focus on fine pixel pitch, lighter weight, and quiet operation, making them ideal for close viewing distances and controlled environments such as conference rooms, retail spaces, and theaters. Outdoor cabinets are designed to withstand the elements, offering significantly higher brightness levels, weather sealing, and often a larger pixel pitch to accommodate longer viewing distances. When specifying outdoor or semi-outdoor installations, it is important to verify the IP rating for dust and water resistance. In transitional spaces such as atriums or concourses, brightness should be matched carefully to ambient light levels while also considering fan noise, heat output, and HVAC impact."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Cabinets and modules"
+       },
+       {
+        "t": "p",
+        "h": "LED panels are assembled into cabinets or frames that mechanically lock together to form the full display surface. Serviceability is a critical design consideration. Front-service cabinets allow modules, power supplies, and receiver cards to be replaced from the viewing side, which is especially valuable in tight installations where rear access is limited. Features such as magnetic assist modules and quick-release hardware significantly reduce maintenance time. For rental and touring applications, durability becomes even more important. Robust edge protection, reinforced frames, and captive fasteners help prevent damage during load-in and strike while accelerating setup and teardown."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Creative shapes and special types"
+       },
+       {
+        "t": "p",
+        "h": "Beyond flat walls, LED technology supports a wide range of creative forms. Curved and faceted displays can be achieved by angling cabinets or by using flexible modules designed to bend within a specified radius. Transparent or mesh LED systems create a see-through effect when displaying darker content, making them well suited for storefronts, stage scrims, or glass atriums where preserving sightlines matters. Floor-mounted LED systems use reinforced surfaces and impact-rated mechanical structures to handle foot traffic and rolling loads. Interactive walls and floors integrate sensors for touch or proximity detection, which introduces additional considerations around latency, signal processing, and control system integration to maintain a responsive user experience."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Controllers and Processing"
+       },
+       {
+        "t": "p",
+        "h": "The LED processor serves as the bridge between your media source and the display wall, managing scaling, color processing, mapping, and synchronization. It determines how content is translated from the media server to the physical canvas and plays a major role in overall image quality and system stability."
+       },
+       {
+        "t": "p",
+        "h": "Common controller ecosystems include Brompton Tessera, Novastar, and Colorlight, each offering varying levels of performance and control. Higher-tier processors provide advanced color management, per-cabinet calibration, low-latency modes, genlock capability, and full HDR workflows. These features become increasingly important in premium installations where color accuracy, broadcast integration, and image consistency are critical."
+       },
+       {
+        "t": "p",
+        "h": "Latency must be carefully considered, particularly for interactive experiences or camera-to-screen workflows. End-to-end delay includes the media server, processor, signal transport, and panel scan time combined. For interactive effects to feel responsive, the full pipeline should operate within tens of milliseconds. This requires coordinated configuration across the entire signal chain and should always be verified during on-site testing rather than assumed from specification sheets alone."
+       },
+       {
+        "t": "p",
+        "h": "For broadcast environments or camera-heavy events, synchronization is essential. Using genlock-capable processors and establishing a shared sync reference across cameras, media servers, and the LED wall prevents visual artifacts such as tearing or rolling bars. A properly synchronized system ensures stable imagery both in person and on camera, especially when multiple signal sources are involved."
+       },
+       {
+        "t": "p",
+        "h": "Redundancy becomes increasingly important as wall size and criticality grow. Large installations often incorporate redundant power supplies and backup receiving cards within cabinets. For mission-critical applications, additional safeguards such as controller failover and dual data paths provide protection against single points of failure, helping maintain uptime and preserving the integrity of the experience."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Power, Heat, and Acoustics"
+       },
+       {
+        "t": "p",
+        "h": "LED walls draw significant real-world power, and electrical planning should be approached conservatively. Fine-pitch indoor panels typically have maximum power ratings in the range of 500 to 900 watts per square meter, with average consumption varying based on content, brightness settings, and calibration. Outdoor high-brightness systems can exceed these figures due to increased nit requirements and environmental compensation. When designing infrastructure, circuits and distribution should be sized with adequate headroom rather than calculated solely on average draw. This ensures stability during bright content peaks and protects against nuisance breaker trips."
+       },
+       {
+        "t": "p",
+        "h": "Thermal management is equally important. LED cabinets generate heat that must be properly exhausted to maintain performance and longevity. Plan airflow paths carefully, accounting for cabinet intake and exhaust patterns, especially in recessed installations or architectural cavities. In noise-sensitive environments such as museums, houses of worship, or corporate spaces, review fan noise specifications during procurement. Where necessary, incorporate acoustic treatment within soffits or cavities to control sound while preserving adequate ventilation. Proper power and airflow design are foundational to a reliable and quiet LED installation."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Rigging and Safety"
+       },
+       {
+        "t": "p",
+        "h": "Every LED wall is not just a display surface — it is a structure that must be properly engineered, reviewed, and certified. Structural integrity should be treated with the same seriousness as permanent architectural elements, especially as wall size and elevation increase."
+       },
+       {
+        "t": "p",
+        "h": "For flown walls, use load-rated truss, appropriately specified motors, and formal load calculations prepared or approved by a qualified rigger. Weight distribution, point loads, and dynamic forces during installation must all be considered. Rigging plots, motor capacities, and safety factors should be documented and verified before load-in."
+       },
+       {
+        "t": "p",
+        "h": "For ground-supported systems, confirm floor loading capacity and ensure proper bracing or ballast is engineered into the design. Freestanding walls must account for tipping forces and lateral stability, particularly in public environments where interaction or vibration may occur."
+       },
+       {
+        "t": "p",
+        "h": "Outdoor installations introduce additional complexity. Wind loading, ballast requirements, and weather exposure must be calculated in accordance with local codes. Even moderate wind can exert significant force on a large LED surface, effectively turning it into a sail. Weather protection for power distribution, data systems, and structural hardware must also be incorporated into the engineering plan."
+       },
+       {
+        "t": "p",
+        "h": "Safety hardware and procedures are non-negotiable. Use properly rated safety cables, locking pins, and secondary attachments where applicable. Establish routine inspection protocols during the run of the installation to verify structural integrity, fastener security, and overall system stability. Thoughtful engineering and disciplined inspection protect both the audience and the hardware investment while ensuring operational reliability."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Content Design For LED"
+       },
+       {
+        "t": "p",
+        "h": "Content design for LED should begin with the physical pixel map, not with an abstract creative canvas. Resolution and scaling must align precisely with the wall's native pixel dimensions to preserve clarity and avoid unnecessary processing. Stretching a low-resolution feed across a large LED surface will quickly reveal softness and artifacts. The cleanest results come from building content at native resolution and mapping it intentionally through the processor."
+       },
+       {
+        "t": "p",
+        "h": "Color and brightness require discipline during mastering. LED systems can produce intense luminance, but if content is graded too aggressively, highlights may clip and lose detail. Creative should be finished with the specific wall in mind, not just a studio reference monitor. Proper calibration and on-site color grading ensure that gradients remain smooth, skin tones look natural, and peak whites retain texture rather than flattening into harsh hotspots."
+       },
+       {
+        "t": "p",
+        "h": "Viewing geometry also influences perceived image quality. At extreme off-axis angles, brightness and contrast can shift depending on panel design and surface treatment. Content should be reviewed from expected audience positions, not just head-on. This is particularly important for wide venues, concourses, or immersive installations where viewers approach from multiple directions."
+       },
+       {
+        "t": "p",
+        "h": "Motion and fine detail deserve special attention. Thin lines, small typography, and high-frequency patterns can shimmer or alias at certain pixel pitches, especially on camera. Adjusting art direction, increasing line weights, simplifying textures, or introducing subtle blur can reduce visual noise while preserving intent. Designing with the characteristics of the LED medium in mind ensures that the final experience feels intentional, stable, and refined rather than technically strained."
+       },
+       {
+        "t": "p",
+        "h": "To summarize:"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Resolution &amp; Scaling"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Match the creative canvas exactly to the wall's native pixel map."
+         },
+         {
+          "h": "Avoid stretching low-resolution content across large surfaces."
+         },
+         {
+          "h": "Build and render at native resolution whenever possible for maximum clarity."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Color &amp; Brightness"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Grade content specifically for the LED wall, not just a reference monitor."
+         },
+         {
+          "h": "Avoid mastering highlights too hot to prevent clipping and loss of detail."
+         },
+         {
+          "h": "Calibrate and fine-tune on-site to preserve gradients, texture, and natural skin tones."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Viewing Geometry"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Test content from real audience sightlines, not only head-on."
+         },
+         {
+          "h": "Consider off-axis brightness and contrast shifts in wide venues or immersive spaces."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Motion &amp; Fine Detail"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "Avoid ultra-thin lines, small text, and high-frequency patterns that can shimmer."
+         },
+         {
+          "h": "Increase line weights and simplify textures where needed."
+         },
+         {
+          "h": "Introduce subtle blur or motion refinement to reduce aliasing and visual noise."
+         }
+        ]
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Rental vs Permanent: Choosing a Path"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "When rental makes sense"
+       },
+       {
+        "t": "p",
+        "h": "Short-run events, touring shows, and seasonal pop-ups benefit from rental. You get the exact size and pitch you need, logistics support, and on-site engineers. You also upgrade easily as new panel families become available. Rental avoids storage, maintenance, and depreciation."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "When to invest in permanent"
+       },
+       {
+        "t": "p",
+        "h": "Permanent signage, theaters, and brand spaces with daily use justify buying. You gain full control over pitch, cabinet family, maintenance, and integration. Work with a partner to specify spares, service plans, and calibration schedules — plan for future expansion by standardizing on an ecosystem that will remain available for years."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Cost Drivers and Total Cost of Ownership"
+       },
+       {
+        "t": "p",
+        "h": "Major cost drivers for LED systems include pixel pitch, total display area, brightness class, processor capabilities, mounting methodology, and environmental conditions. Finer pixel pitch at larger scales significantly increases material costs, processing requirements, and power consumption. As resolution density rises, so do calibration complexity and thermal management demands."
+       },
+       {
+        "t": "p",
+        "h": "Outdoor installations introduce additional expenses due to weather-rated mechanics, higher brightness requirements, reinforced structures, and environmental protection. Curved or complex geometries further increase costs by adding custom framing, engineering review, and additional labor during installation and alignment."
+       },
+       {
+        "t": "p",
+        "h": "When budgeting, it is important to account for more than just panels and processors. Delivery logistics, rigging, structural engineering, commissioning, spare modules, calibration services, and content production should all be included in the total project scope. Over the operational life of the wall, plan for periodic recalibration and module replacement to maintain brightness uniformity and color consistency. Proactive maintenance protects image quality, extends system lifespan, and preserves the long-term value of the installation."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Typical Use Cases and Playbooks for LED Video Walls and Digital Signage"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Trade Show Stage &amp; Booth"
+       },
+       {
+        "t": "p",
+        "h": "For trade show environments, an indoor LED wall in the 1.5 to 2.6 mm pitch range provides crisp imagery for close viewing while maintaining manageable cost and power draw. Quiet fan design is important in booth environments where conversations happen nearby. Pair the wall with a dedicated media server for show control, cueing, and multi-layer playback, along with a reliable processor that supports stored presets for quick look changes between demos, presentations, and idle loops. Operational efficiency matters just as much as image quality. Design a fast-build system with pre-cabled carts, labeled looms, and repeatable assembly workflows to minimize load-in time and reduce labor exposure on the show floor."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Retail Feature &amp; Corporate Lobby"
+       },
+       {
+        "t": "p",
+        "h": "In permanent retail and lobby installations, fine-pitch LED with front-service modules allows maintenance without removing the wall or disrupting surrounding architecture. A color-managed pipeline ensures brand assets remain consistent day after day, regardless of content updates. Integrate remote monitoring for system health, scheduling software for automated playback, and ambient light sensors for automatic brightness adjustment throughout the day. Content strategy is equally important: combine motion graphics, informational content, and refined idle states to keep the display engaging without overwhelming the space or risking image retention artifacts from static elements."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Outdoor Marquee &amp; Scoreboard"
+       },
+       {
+        "t": "p",
+        "h": "Outdoor LED systems require weather-rated cabinets, high brightness output, and robust electrical infrastructure designed for peak draw. Environmental sensors can automatically adjust brightness for daylight visibility while maintaining nighttime compliance and viewer comfort. Structural engineering must account for wind loading, service access, and long-term exposure to the elements. Develop a content library tailored to varying conditions, including distinct daytime and nighttime looks, ensuring optimal legibility and visual impact across changing ambient light environments."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Planning &amp; Deployment Checklist"
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Define the objective"
+       },
+       {
+        "t": "p",
+        "h": "Clarify the primary goal of the wall, expected audience distance, and ambient light conditions."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Select the appropriate pixel pitch"
+       },
+       {
+        "t": "p",
+        "h": "Base the decision on the closest viewing position and available budget."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Choose the correct product family"
+       },
+       {
+        "t": "p",
+        "h": "Determine indoor vs. outdoor classification, cabinet size, and front- or rear-service method."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Specify processing requirements"
+       },
+       {
+        "t": "p",
+        "h": "Confirm controller ecosystem, color management features, latency targets, and synchronization needs."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Engineer infrastructure"
+       },
+       {
+        "t": "p",
+        "h": "Design power distribution, HVAC strategy, and rigging/structural systems with certified partners."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Lock creative specifications early"
+       },
+       {
+        "t": "p",
+        "h": "Finalize native resolution, pixel map, aspect ratio, and visual guidelines before content production begins."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Factory validation"
+       },
+       {
+        "t": "p",
+        "h": "Send or approve a sample kit and conduct a staged system test using your designated processor."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "On-site commissioning"
+       },
+       {
+        "t": "p",
+        "h": "Complete full calibration, color matching, brightness balancing, and camera tests if applicable."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Operational handoff"
+       },
+       {
+        "t": "p",
+        "h": "Train operators, document presets and signal flow, and establish a maintenance protocol."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Lifecycle management"
+       },
+       {
+        "t": "p",
+        "h": "Monitor system health, schedule periodic recalibration, and refresh content to maintain performance and visual consistency over time."
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How Lumen and Forge Helps"
+       },
+       {
+        "t": "p",
+        "h": "Lumen and Forge scopes LED to the story and the space. Our team matches pixel pitch to viewing distance, chooses controller ecosystems that fit your workflow, and engineers power, rigging, and service access for real venues. We design content with LED in mind, then install, calibrate, and operate on site so the wall looks right from every seat and under every light."
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Turn Surfaces Into Living Canvases"
+       },
+       {
+        "t": "p",
+        "h": "If you are planning an LED video wall or digital signage, we can help you decide between pitches, families, and processors, then deliver a system that is bright, reliable, and easy to run."
+       },
+       {
+        "t": "p",
+        "h": "<strong>Contact us today</strong> — share your space and your goals. We will specify the right hardware, build a content pipeline that fits, and bring your visuals to life at any scale."
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-post-footer",
+      "c": "lf-post-footer",
+      "k": [
+       {
+        "t": "g",
+        "id": "ivknm",
+        "c": "lf-foot-bar",
+        "k": [
+         {
+          "t": "g",
+          "id": "lf-share-cluster",
+          "c": "lf-share-cluster",
+          "k": [
+           {
+            "t": "p",
+            "h": "Share this",
+            "c": "sgb-share__label"
+           }
+          ]
+         },
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/blog#i05eu\">Immersive Experiences</a>"
+           }
+          ],
+          "c": "lf-post-cats"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/blog\">More Posts</a>",
+        "c": "sgb-component lf-foot-nav sgb-component-text"
+       },
+       {
+        "t": "g",
+        "c": "sgen--posts archived-posts sg-layoutGrid layout-grid itemsPerRow-3",
+        "k": [
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-weddings-private-events",
+            "aria": "View article 360° Dome Projection for Weddings and Private Events"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/wedding-mapping-source-arnold-brower-photography.webp",
+            "alt": "Wedding Mapping Source Arnold Brower Photography",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-weddings-private-events",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Weddings and Private Events"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "360° Dome Projection for Weddings and Private Events When you're planning a wedding or high-end private event, the challenge isn't just...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-museum-gallery-exhibits",
+            "aria": "View article 3D Projection Mapping for Museum & Gallery Exhibits"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/klimt-immersive-experience-art-event.webp",
+            "alt": "Klimt Immersive Experience Art Event",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-museum-gallery-exhibits",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Museum &amp; Gallery Exhibits"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Museum &amp; Gallery Exhibits Museums and galleries face a constant challenge: how to make static...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/3d-projection-mapping-trade-shows-conventions",
+            "aria": "View article 3D Projection Mapping for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain-trade-show-technology-antminer-closeup-1.webp",
+            "alt": "Bitmain Trade Show Technology Antminer Closeup 1",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/3d-projection-mapping-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "3D Projection Mapping for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 3D Projection Mapping Transforms Trade Shows &amp; Conventions In the crowded hall of a trade show or convention, every booth fights for a...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/360-dome-projection-trade-shows-conventions",
+            "aria": "View article 360° Dome Projection for Trade Shows & Conventions"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/bitmain_convention_trade_show_technology_360_photobooth.webp",
+            "alt": "Bitmain Convention Trade Show Technology 360 Photobooth",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/360-dome-projection-trade-shows-conventions",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "360° Dome Projection for Trade Shows &amp; Conventions"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services/dome-projection\">Domes</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "How 360° Dome Projection Transforms Trade Show Booths and Convention Floors Trade shows and conventions are a battlefield of noise—rows of...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-galas-award-shows",
+            "aria": "View article Interactive Projection Mapping for Galas & Award Shows"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/urban_seed_gala_projection_mapping_on_topiary.webp",
+            "alt": "Urban Seed Gala Projection Mapping On Topiary",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-galas-award-shows",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Galas &amp; Award Shows"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Galas &amp; Award Shows Galas and award shows are built on moments of recognition, but the real challenge is...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "c": "article-item-content",
+          "k": [
+           {
+            "t": "a",
+            "href": "/interactive-projection-mapping-brand-activations",
+            "aria": "View article Interactive Projection Mapping for Brand Activations That Work"
+           },
+           {
+            "t": "img",
+            "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/large/xpot-immersive-dining-project-61.webp",
+            "alt": "Xpot Immersive Dining Project 61",
+            "w": 600,
+            "h": 600,
+            "c": "thumb"
+           },
+           {
+            "t": "g",
+            "c": "details",
+            "k": [
+             {
+              "t": "g",
+              "c": "article-title",
+              "k": [
+               {
+                "t": "link",
+                "href": "/interactive-projection-mapping-brand-activations",
+                "k": [
+                 {
+                  "t": "h",
+                  "l": 3,
+                  "h": "Interactive Projection Mapping for Brand Activations That Work"
+                 }
+                ]
+               },
+               {
+                "t": "p",
+                "h": "<a href=\"/services\">Immersive Experiences</a>",
+                "c": "article-category sg-mb-2",
+                "x": 1
+               },
+               {
+                "t": "p",
+                "h": "July 22, 2026",
+                "c": "article-date"
+               }
+              ]
+             },
+             {
+              "t": "p",
+              "h": "Interactive Projection Mapping for Brand Activations: Creating Memorable Experiences Brand activations live or die on one thing: whether people...",
+              "c": "description",
+              "x": 1
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs",
+ "path": "/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs",
+ "status": 200,
+ "final": "https://lumenandforge.com/led-video-walls-and-digital-signage-a-practical-guide-for-events-and-permanent-installs"
+}

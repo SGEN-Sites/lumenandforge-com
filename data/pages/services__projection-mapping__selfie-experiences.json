@@ -1,0 +1,832 @@
+{
+ "title": "Immersive Selfie Experience Design | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "An immersive selfie experience from Lumen and Forge turns guests into the picture, with camera portals, live composites and projection built to be shared."
+  ],
+  [
+   "og:title",
+   "Immersive Selfie Experience Design | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/selfie-experiences"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "An immersive selfie experience from Lumen and Forge turns guests into the picture, with camera portals, live composites and projection built to be shared."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive Selfie Experience Design | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "An immersive selfie experience from Lumen and Forge turns guests into the picture, with camera portals, live composites and projection built to be shared."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/selfie-experiences",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/selfie-experiences#service\",\"name\":\"Immersive Selfie Experience Design\",\"serviceType\":\"Immersive selfie experience\",\"description\":\"An immersive selfie experience from Lumen and Forge turns guests into the picture, with camera portals, live composites and projection built to be shared.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/selfie-experiences\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/selfie-experiences#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/selfie-experiences\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How does a camera portal work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Guests step onto a mark or through a door and are merged live into the projected scene using camera input and generated visuals.\"}},{\"@type\":\"Question\",\"name\":\"Can guests take the photo home?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Auto-capture cameras can send souvenir photos by email. At BITMAIN\\u0027s World Digital Mining Summit installation, guests also connected their own phones to the rotating camera platform to create 360-degree videos.\"}},{\"@type\":\"Question\",\"name\":\"Why build for sharing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A photo or video that puts guests inside the content gives them something personal to share. It also extends the event\\u0027s reach beyond the people who attended.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/selfie-experiences#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Immersive Selfie \\u0026 Photo Experiences\",\"item\":\"https://lumenandforge.com/services/projection-mapping/selfie-experiences\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-selfie-experiences page_id-353",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf52h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/05/bitmain_trade_show_technology_360_photo_booth5.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "An Immersive Selfie Experience Guests Want to Share",
+        "id": "lf52h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "An Immersive Selfie Experience Guests Want to Share",
+        "id": "lf52h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf52h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf52-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf52-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf52-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf52b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Most event photos are taken in front of a backdrop. An immersive selfie experience puts guests inside the picture, using projection, camera technology and digital content to create a scene that exists for that moment. The result is a photo or video that captures more than who was there. It captures the experience itself."
+         },
+         {
+          "t": "p",
+          "h": "We build photo and video moments into projection installations for brands, venues and event producers. If you have an activation in mind, <a href=\"/contact-us\">tell us about the space and who will be stepping into the shot</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/bitmain_convention_trade_show_technology_360_photobooth.webp",
+        "alt": "BITMAIN's 360 photo booth at the WDMS trade show",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf52-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How an immersive selfie experience puts guests in the picture",
+        "id": "lf52b48"
+       },
+       {
+        "t": "g",
+        "id": "lf52b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "In our installations, augmented reality (AR) content often takes the form of camera portals and composite setups. Guests step onto a mark or through a door and are merged live into the scene. Instead of watching the content unfold, they become part of it."
+         },
+         {
+          "t": "p",
+          "h": "Behind that moment is real-time camera input merged with generated visuals. The audience becomes the content, and the content is always new. Open a door and get composited into a scene, or stand on a mark and see yourself on the moon."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf52-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we build into a photo moment",
+        "id": "lf52b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Camera portals and live composites.</strong> Guests step into a generated scene and see themselves become part of it in real time."
+         },
+         {
+          "h": "<strong>Capture and delivery.</strong> We've paired steering-wheel simulators with wind blasters and auto-capture cameras, with souvenir photos emailed to guests."
+         },
+         {
+          "h": "<strong>Instant feedback.</strong> Interactive animations respond to guests' movements and inputs in real time. Clear cause-and-effect and an immediate visual payoff make participation more engaging."
+         },
+         {
+          "h": "<strong>Pacing for a queue.</strong> We tune timing, feedback and pacing so the experience feels alive, whether someone engages for five seconds or five minutes."
+         },
+         {
+          "h": "<strong>Your brand in frame.</strong> Custom content can include your logos, sponsor names or product visuals. We can also integrate real-time interactivity, such as motion-triggered animations and social media feeds."
+         },
+         {
+          "h": "<strong>Surfaces guests can drive.</strong> We often layer touchscreens, body tracking and infographics onto mapped surfaces, turning them into interactive displays that audiences can drive."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf52-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Domes, walls and photo booths",
+        "id": "lf52b72"
+       },
+       {
+        "t": "g",
+        "id": "lf52b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Pop-up domes</strong> draw a crowd with a camera ready. Their immersive interiors create opportunities for photo and video moments. Guests can take selfies inside or around the dome and share their experience on social media platforms like Facebook, TikTok and Instagram."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Fan zones and big crowds</strong> need one focal point. At human scale, a dome can become the moment within a fan zone that people photograph, share and remember."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Storefronts and brand walls</strong> turn passers-by into posters. For product launches and seasonal campaigns, interactive projection gives people something to film and share, extending the storefront experience beyond the physical location."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Private events</strong> can get a photo booth with a story. At a wedding, for example, a photo booth can project a couple's history onto a 20-foot wall."
+         },
+         {
+          "t": "p",
+          "h": "Full projection rooms, ticketed venues, general interactive projection and phone-based AR each have their own pages."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf52-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Photo and video moments we have delivered",
+        "id": "lf52b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/bitmain-wdms-crypto-conference\">BITMAIN at the World Digital Mining Summit</a>: At the Fontainebleau Las Vegas in 2024, we created five interactive environments. One featured a rotating camera platform where guests connected their phones and created 360-degree spinning videos, turning their WDMS visit into shareable social media content."
+         },
+         {
+          "h": "<a href=\"/projects/360-projection-dome-capital-one-venture\">Capital One Venture Dome</a>: Exhibited at four locations in Denver over six months, the 44-foot geodesic dome used four 25K-lumen projectors and hosted activities including VR ski simulators and 3D photobooths."
+         },
+         {
+          "h": "<a href=\"/projects/travis-scott-air-jordan-complex-con\">Travis Scott's CactusCon at ComplexCon 2024</a>: Working alongside Grafico and Game Seven, we transformed the Las Vegas Convention Center entrance with three geodesic domes. The centerpiece was a 60-foot dome that became a living, breathing photo album."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf52q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about immersive selfie experiences",
+        "id": "lf52q96"
+       },
+       {
+        "t": "g",
+        "id": "lf52q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf52q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How does a camera portal work?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf52q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "Guests step onto a mark or through a door and are merged live into the projected scene using camera input and generated visuals.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can guests take the photo home?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf52q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Auto-capture cameras can send souvenir photos by email. At BITMAIN's World Digital Mining Summit installation, guests also connected their own phones to the rotating camera platform to create 360-degree videos.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Why build for sharing?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf52q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A photo or video that puts guests inside the content gives them something personal to share. It also extends the event's reach beyond the people who attended.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf52q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf52q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf52-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf52b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your immersive selfie experience",
+        "id": "lf52b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the event, the space, how many guests you expect per hour and what the brand needs to show in every shot. We will come back with how we would build the scene, capture it and get it into guests' hands. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/selfie-experiences",
+ "path": "/services/projection-mapping/selfie-experiences",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/selfie-experiences"
+}

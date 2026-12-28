@@ -1,0 +1,4366 @@
+{
+ "title": "Immersive 360° Dome Projection and Mapping | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Award-winning projection mapping, geodesic and inflatable domes, and custom immersive content for global brands. Trusted by Nike, Toyota, McLaren and more"
+  ],
+  [
+   "og:title",
+   "Immersive 360° Dome Projection and Mapping | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Award-winning projection mapping, geodesic and inflatable domes, and custom immersive content for global brands. Trusted by Nike, Toyota, McLaren and more"
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Immersive 360° Dome Projection and Mapping | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Award-winning projection mapping, geodesic and inflatable domes, and custom immersive content for global brands. Trusted by Nike, Toyota, McLaren and more"
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"telephone\":\"+1 855-345-8636\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"4625 Polaris Ave #112\",\"addressLocality\":\"Las Vegas\",\"addressRegion\":\"NV\",\"postalCode\":\"89103\",\"addressCountry\":\"US\"},\"sameAs\":[\"https://www.instagram.com/lumenandforge/\",\"https://www.facebook.com/LumenandForge/\",\"https://vimeo.com/lumenandforge\",\"https://www.youtube.com/channel/UChEbvQ7HwO3VO4blXpWL6pw\",\"https://www.linkedin.com/company/lumen-and-forge\"]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://lumenandforge.com/?s={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}"
+ ],
+ "bodyClass": "site-body is-homepage page-type--page page-__home__ page_id-1",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo2b6l1x2vcaf",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/7cf4b92b77976e7a56fa9aeca9c5b69f76b5725c.webp",
+    "vb": "/sites/sgen_lumenandforge_com/uploads/2026/11/web-highlight-v3-enc-720-nt.mp4",
+    "k": [
+     {
+      "t": "video",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/11/web-highlight-v3-enc-720-nt.mp4",
+      "all": [
+       "/sites/sgen_lumenandforge_com/uploads/2026/11/web-highlight-v3-enc-720-nt.mp4"
+      ],
+      "bg": true,
+      "c": "sg-video-bg-wrapper"
+     },
+     {
+      "t": "sec",
+      "id": "comp_mo2b4ox28ocr3",
+      "k": [
+       {
+        "t": "g",
+        "id": "comp_mo83008amlkiy",
+        "k": [
+         {
+          "t": "h",
+          "l": 1,
+          "h": "Immersive Technology Agency",
+          "id": "i7r4"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Beyond the Screen",
+          "id": "iudq"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "marquee-track",
+      "k": [
+       {
+        "t": "g",
+        "c": "marquee-group",
+        "k": [
+         {
+          "t": "p",
+          "h": "Immersive Sports",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Immersive Marketing",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Business Solutions",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Dome Projection Systems",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "marquee-group",
+        "k": [
+         {
+          "t": "p",
+          "h": "Immersive Sports",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Immersive Marketing",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Business Solutions",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Dome Projection Systems",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "marquee-group",
+        "k": [
+         {
+          "t": "p",
+          "h": "Immersive Sports",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Immersive Marketing",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Business Solutions",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Dome Projection Systems",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "marquee-group",
+        "k": [
+         {
+          "t": "p",
+          "h": "Immersive Sports",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Immersive Marketing",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Business Solutions",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Dome Projection Systems",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "marquee-group",
+        "k": [
+         {
+          "t": "p",
+          "h": "Immersive Sports",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Immersive Marketing",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Business Solutions",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Dome Projection Systems",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "c": "marquee-group",
+        "k": [
+         {
+          "t": "p",
+          "h": "Immersive Sports",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Immersive Marketing",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Business Solutions",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         },
+         {
+          "t": "p",
+          "h": "Dome Projection Systems",
+          "c": "marquee-item"
+         },
+         {
+          "t": "p",
+          "h": "|",
+          "c": "sep"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "lfMarqueeTrack",
+    "c": "cmp-lf-marquee__track",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf-item-a1",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-louvre.webp",
+        "alt": "Louvre",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a2",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-t-mobile.webp",
+        "alt": "T-Mobile",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a3",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-cocacola.webp",
+        "alt": "Coca-Cola",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a4",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-pepsi.webp",
+        "alt": "Pepsi",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a5",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-madden.webp",
+        "alt": "Madden NFL",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a6",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-nfl.webp",
+        "alt": "NFL",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a7",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-delta.webp",
+        "alt": "Delta Air Lines",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a8",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-solana.webp",
+        "alt": "Solana",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a9",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-disney.webp",
+        "alt": "Disney",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a10",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-netflix.webp",
+        "alt": "Netflix",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a11",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-city-state-of-san-francisco-seal.webp",
+        "alt": "City & County of San Francisco",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "id": "lf-item-a12",
+      "c": "cmp-lf-marquee__item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-state-of-west-virginia-seal.webp",
+        "alt": "State of West Virginia",
+        "w": 312,
+        "h": 196
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-32.webp",
+        "alt": "Renaissance Esmeralda Resort & Spa",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/360-degree-journey-dominican-republic-times-square",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-31.webp",
+        "alt": "Dominican Republic Ministry of Tourism",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/toyota-convention-projection-mapping",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-29.webp",
+        "alt": "Toyota",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/texas-tech-100th-anniversary-celebration",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-27.webp",
+        "alt": "Texas Tech University",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-25.webp",
+        "alt": "Dodgers",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/tropicana-world-record",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-24.webp",
+        "alt": "Tropicana Las Vegas",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/samuel-adams-air-and-apres",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-23.webp",
+        "alt": "Samuel Adams",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/big-sur-360-projection-event",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-8.webp",
+        "alt": "Big Sur",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/immersive-exhibit-nat-geo",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-3.webp",
+        "alt": "National Geographic",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/las-vegas-new-years-eve-at-area-15",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-1.webp",
+        "alt": "AREA15",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/the-xpot",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-7.webp",
+        "alt": "The X Pot",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/the-venetian-holiday-show",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-2.webp",
+        "alt": "The Venetian Las Vegas",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-11.webp",
+        "alt": "Marines",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-12.webp",
+        "alt": "McLaren F1 Team x Mastercard",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/experiential-branding-dome-hp-toronto",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-13.webp",
+        "alt": "HP",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/4d-immersive-theater-jeep",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-14.webp",
+        "alt": "Jeep",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/dreambox360-5d-immersive-entertainment",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-15.webp",
+        "alt": "Dreambox 360",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-16.webp",
+        "alt": "WorldMark by Wyndham",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/360-projection-space-league-of-legends",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-17.webp",
+        "alt": "Wild Child",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/toro-verde-interactive-museum",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-18.webp",
+        "alt": "Toro Verde Puerto Rico",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/360-projection-dome-capital-one-venture",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-19.webp",
+        "alt": "Capital One",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/resorts-world-rooftop-domes",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-20.webp",
+        "alt": "Resorts World Las Vegas",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/worlds-largest-projection-dome-miami",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-22.webp",
+        "alt": "The Dome Miami",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-34.webp",
+        "alt": "Don Julio",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/nike-building-projection",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-33.webp",
+        "alt": "Nike Air Jordan",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-louvre.webp",
+      "alt": "Louvre",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-t-mobile.webp",
+      "alt": "T-Mobile",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-cocacola.webp",
+      "alt": "Coca-Cola",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-pepsi.webp",
+      "alt": "Pepsi",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-madden.webp",
+      "alt": "Madden NFL",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-nfl.webp",
+      "alt": "NFL",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-delta.webp",
+      "alt": "Delta Air Lines",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-solana.webp",
+      "alt": "Solana",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-disney.webp",
+      "alt": "Disney",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-netflix.webp",
+      "alt": "Netflix",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-city-state-of-san-francisco-seal.webp",
+      "alt": "City & County of San Francisco",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-07-state-of-west-virginia-seal.webp",
+      "alt": "State of West Virginia",
+      "w": 312,
+      "h": 196,
+      "c": "cmp-lf-marquee__item"
+     },
+     {
+      "t": "link",
+      "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-32.webp",
+        "alt": "Renaissance Esmeralda Resort & Spa",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/360-degree-journey-dominican-republic-times-square",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-31.webp",
+        "alt": "Dominican Republic Ministry of Tourism",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/toyota-convention-projection-mapping",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-29.webp",
+        "alt": "Toyota",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/texas-tech-100th-anniversary-celebration",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-27.webp",
+        "alt": "Texas Tech University",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-25.webp",
+        "alt": "Dodgers",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/tropicana-world-record",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-24.webp",
+        "alt": "Tropicana Las Vegas",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/samuel-adams-air-and-apres",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-23.webp",
+        "alt": "Samuel Adams",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/big-sur-360-projection-event",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-8.webp",
+        "alt": "Big Sur",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/immersive-exhibit-nat-geo",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-3.webp",
+        "alt": "National Geographic",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/las-vegas-new-years-eve-at-area-15",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-1.webp",
+        "alt": "AREA15",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/the-xpot",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-7.webp",
+        "alt": "The X Pot",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/the-venetian-holiday-show",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-2.webp",
+        "alt": "The Venetian Las Vegas",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-11.webp",
+        "alt": "Marines",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-12.webp",
+        "alt": "McLaren F1 Team x Mastercard",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/experiential-branding-dome-hp-toronto",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-13.webp",
+        "alt": "HP",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/4d-immersive-theater-jeep",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-14.webp",
+        "alt": "Jeep",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/dreambox360-5d-immersive-entertainment",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-15.webp",
+        "alt": "Dreambox 360",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/projection-mapped-mural-worldmark-wyndham",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-16.webp",
+        "alt": "WorldMark by Wyndham",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/360-projection-space-league-of-legends",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-17.webp",
+        "alt": "Wild Child",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/toro-verde-interactive-museum",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-18.webp",
+        "alt": "Toro Verde Puerto Rico",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/360-projection-dome-capital-one-venture",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-19.webp",
+        "alt": "Capital One",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/resorts-world-rooftop-domes",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-20.webp",
+        "alt": "Resorts World Las Vegas",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/worlds-largest-projection-dome-miami",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-22.webp",
+        "alt": "The Dome Miami",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-34.webp",
+        "alt": "Don Julio",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     },
+     {
+      "t": "link",
+      "href": "/projects/nike-building-projection",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/10/lf-logo-2026-04-33.webp",
+        "alt": "Nike Air Jordan",
+        "w": 172,
+        "h": 108
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo84xq9q7278h",
+    "k": [
+     {
+      "t": "g",
+      "id": "iwjen5",
+      "k": [
+       {
+        "t": "g",
+        "id": "gallery-items-comp_mo88drenbbycp",
+        "c": "gallery-items layout-carousel sgen--blocks_carousel swiper swiper-initialized swiper-horizontal",
+        "k": [
+         {
+          "t": "g",
+          "id": "swiper-wrapper-9039fe73a138360d",
+          "c": "swiper-wrapper",
+          "k": [
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/34.png",
+            "aria": "Open image via popup 1",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/34.png",
+              "alt": "Don Julio",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/33.png",
+            "aria": "Open image via popup 2",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/33.png",
+              "alt": "nike",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/32.png",
+            "aria": "Open image via popup 3",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/32.png",
+              "alt": "Renaissance",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/31.png",
+            "aria": "Open image via popup 4",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/31.png",
+              "alt": "Ministerio de Turismo República Dominicana logo, Times Square NYC",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/29.png",
+            "aria": "Open image via popup 5",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/29.png",
+              "alt": "toyota",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/27.png",
+            "aria": "Open image via popup 6",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/27.png",
+              "alt": "texas tech",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/25.png",
+            "aria": "Open image via popup 7",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/25.png",
+              "alt": "dodgers",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/24.png",
+            "aria": "Open image via popup 8",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/24.png",
+              "alt": "tropicana",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/23.png",
+            "aria": "Open image via popup 9",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/23.png",
+              "alt": "samuel adams",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-8.webp",
+            "aria": "Open image via popup 10",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-8.webp",
+              "alt": "big sur",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-3.webp",
+            "aria": "Open image via popup 11",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-3.webp",
+              "alt": "nat geo",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-1.webp",
+            "aria": "Open image via popup 12",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-1.webp",
+              "alt": "area15",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-5.webp",
+            "aria": "Open image via popup 13",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-5.webp",
+              "alt": "chabad",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/35.png",
+            "aria": "Open image via popup 14",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/35.png",
+              "alt": "urban seed",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-6.webp",
+            "aria": "Open image via popup 15",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-6.webp",
+              "alt": "picnic in the alley",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-7.webp",
+            "aria": "Open image via popup 16",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-7.webp",
+              "alt": "the x pot",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-2.webp",
+            "aria": "Open image via popup 17",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/artboard-2.webp",
+              "alt": "the venetian",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/11.png",
+            "aria": "Open image via popup 18",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/11.png",
+              "alt": "Marines",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/12.png",
+            "aria": "Open image via popup 19",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/12.png",
+              "alt": "Mclaren",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/13.png",
+            "aria": "Open image via popup 20",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/13.png",
+              "alt": "HP",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/14.png",
+            "aria": "Open image via popup 21",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/14.png",
+              "alt": "Jeep",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/15.png",
+            "aria": "Open image via popup 22",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/15.png",
+              "alt": "Dreambox",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/16.png",
+            "aria": "Open image via popup 23",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/16.png",
+              "alt": "World Mark by Wyndham",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/17.png",
+            "aria": "Open image via popup 24",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/17.png",
+              "alt": "Wild Child",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/18.png",
+            "aria": "Open image via popup 25",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/18.png",
+              "alt": "toroverde",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/19.png",
+            "aria": "Open image via popup 26",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/19.png",
+              "alt": "capital one",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/20.png",
+            "aria": "Open image via popup 27",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/20.png",
+              "alt": "resorts world",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           },
+           {
+            "t": "link",
+            "href": "/sites/sgen_lumenandforge_com/uploads/2026/04/22.png",
+            "aria": "Open image via popup 28",
+            "k": [
+             {
+              "t": "img",
+              "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/22.png",
+              "alt": "the dome",
+              "w": 172,
+              "h": 108,
+              "x": 1,
+              "c": "thumb"
+             }
+            ],
+            "x": 1,
+            "c": "gallery-item gallery-item-image swiper-slide"
+           }
+          ],
+          "x": 1
+         }
+        ],
+        "x": 1
+       },
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Engineering The Experiences To Life",
+        "id": "ijh9o7"
+       },
+       {
+        "t": "p",
+        "h": "Engineering the experiences to life means turning bold ideas into immersive reality.<br>At Lumen and Forge, we blend dome projection, motion, and storytelling to build <br>environments that surround your audience, spark genuine emotion, and transform<br>any space into a moment people never forget."
+       },
+       {
+        "t": "p",
+        "h": "<a href=\"/about-us\">About Lumen &amp; Forge</a>",
+        "c": "sgb-component sgb-component-cta"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "comp_mo86rmv7wr1ll",
+    "k": [
+     {
+      "t": "g",
+      "id": "in5dz6",
+      "k": [
+       {
+        "t": "g",
+        "id": "ibuswl",
+        "k": [
+         {
+          "t": "g",
+          "id": "ixl8ta",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/dome-projection-sq.webp",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Dome Projection Systems",
+            "id": "i6gro1"
+           },
+           {
+            "t": "g",
+            "id": "i5ebku",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mo9unz4xb6fxi\">Contact</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/dome-projection\">Dome Projection</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "iuupvp",
+          "c": "sg-component-has--overlay",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/event-project-design-sq.webp",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Event and Project Design",
+            "id": "i47729"
+           },
+           {
+            "t": "g",
+            "id": "i55pks",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mo9unz4xb6fxi\">Contact</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/event-and-project-design\">Event Design</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "idi7rx",
+        "k": [
+         {
+          "t": "g",
+          "id": "ikx3qe",
+          "c": "sg-component-has--overlay",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/animation-visual-storytelling-sq.webp",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Animation &amp; Visual Storytelling",
+            "id": "iy60hj"
+           },
+           {
+            "t": "g",
+            "id": "izep0b",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mo9unz4xb6fxi\">Contact</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/animation-visual-storytelling\">Animation</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "ixw9nc",
+          "c": "sg-component-has--overlay",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/projection-mapping-sq.webp",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Projection Mapping",
+            "id": "ifhpa2"
+           },
+           {
+            "t": "g",
+            "id": "iujd3d",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mo9unz4xb6fxi\">Contact</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/projection-mapping\">Projection Mapping</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "g",
+        "id": "ioojf8",
+        "k": [
+         {
+          "t": "g",
+          "id": "i842lc",
+          "c": "sg-component-has--overlay",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/programming-interactivity_sq-v2.webp",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Programming &amp; Interactivity",
+            "id": "ibnayp"
+           },
+           {
+            "t": "g",
+            "id": "iq7q1r",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mo9unz4xb6fxi\">Contact</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/programming-and-interactivity\">Interactivity</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "igjkuc",
+          "c": "sg-component-has--overlay",
+          "bg": "/sites/sgen_lumenandforge_com/uploads/2026/08/tradeshow-technology-sq.webp",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Tradeshow Technology",
+            "id": "ihnqgw"
+           },
+           {
+            "t": "g",
+            "id": "igcvnz",
+            "k": [
+             {
+              "t": "p",
+              "h": "<a href=\"#comp_mo9unz4xb6fxi\">Contact</a>",
+              "c": "sgb-component sgb-component-cta"
+             },
+             {
+              "t": "p",
+              "h": "<a href=\"/services/tradeshow-technologies\">Tradeshow Tech</a>",
+              "c": "sgb-component sgb-component-cta"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "comp_6b31bbcecad52",
+    "k": [
+     {
+      "t": "h",
+      "l": 3,
+      "h": "Featured Projects",
+      "id": "ipnq8c"
+     },
+     {
+      "t": "p",
+      "h": "Explore a selection of our recent work, from immersive dome activations and large-scale trade show<br>experiences to event environments that draw crowds. Each project shows how Lumen and Forge transforms<br>ambitious ideas into bold, unforgettable experiences for brands, teams, and venues alike."
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "pk3Track",
+    "c": "pk3-track",
+    "k": [
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid2.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Don Julio's Stratosphere Projection Mapping Marvel"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "aria": "Don Julio's Stratosphere Projection Mapping Marvel"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid1-1.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/nike-building-projection",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Nike Air Jordan at the 2023 NBA All-Star Game"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/nike-building-projection",
+        "aria": "Nike Air Jordan at the 2023 NBA All-Star Game"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/2a66fc89989c2529c8c6501aebe10cab36abc39e.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Renaissance Esmeralda Resort &amp; Spa, Palm Springs"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "aria": "Renaissance Esmeralda Resort & Spa, Palm Springs"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid4.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/360-degree-journey-dominican-republic-times-square",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Bringing the Dominican Republic to Times Square"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "aria": "Bringing the Dominican Republic to Times Square"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/670bc80140dd53eb3cd9551ffb133f806d57413b.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/toyota-convention-projection-mapping",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Toyota National Dealer Meeting - Projection Showcase"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "aria": "Toyota National Dealer Meeting - Projection Showcase"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/db1e44bea9d10d350d59f16e229fb4c5b5363ca2.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/travis-scott-air-jordan-complex-con",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Travis Scott's CactusCon Geodesic Dome Experience"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott's CactusCon Geodesic Dome Experience"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/250b1481841fb9ad09e4b23dfb5fba8bc2dadb2e.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/texas-tech-100th-anniversary-celebration",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Texas Tech's 100th Anniversary Celebration"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "aria": "Texas Tech's 100th Anniversary Celebration"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/76f2a6b20309dea71c53d2bd383e050821757e94.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/bitmain-wdms-crypto-conference",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "BITMAIN at Fontainebleau for WDMS Cryptocurrency Trade Show"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "BITMAIN at Fontainebleau for WDMS Cryptocurrency Trade Show"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/949b9c43464a9d458f8ea6d97bbb42b68c47ad70.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Hollywood Sign Projection for Dodgers' World Series Victory"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+        "aria": "Hollywood Sign Projection for Dodgers' World Series Victory"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/13f45b0881acf17980ce223466133674a764a31a.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/the-xpot",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "The X POT - An Unforgettable Immersive Dining Experience"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/the-xpot",
+        "aria": "The X POT - An Unforgettable Immersive Dining Experience"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/4dbef90bd07e508be573072a7fa7001b29393e24-1.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/the-venetian-holiday-show",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "A Holiday Spectacular at St. Marks Square"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "A Holiday Spectacular at St. Marks Square"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid2.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Don Julio's Stratosphere Projection Mapping Marvel"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "aria": "Don Julio's Stratosphere Projection Mapping Marvel"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid1-1.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/nike-building-projection",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Nike Air Jordan at the 2023 NBA All-Star Game"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/nike-building-projection",
+        "aria": "Nike Air Jordan at the 2023 NBA All-Star Game"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/2a66fc89989c2529c8c6501aebe10cab36abc39e.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Renaissance Esmeralda Resort &amp; Spa, Palm Springs"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "aria": "Renaissance Esmeralda Resort & Spa, Palm Springs"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid4.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/360-degree-journey-dominican-republic-times-square",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Bringing the Dominican Republic to Times Square"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "aria": "Bringing the Dominican Republic to Times Square"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/670bc80140dd53eb3cd9551ffb133f806d57413b.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/toyota-convention-projection-mapping",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Toyota National Dealer Meeting - Projection Showcase"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "aria": "Toyota National Dealer Meeting - Projection Showcase"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/db1e44bea9d10d350d59f16e229fb4c5b5363ca2.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/travis-scott-air-jordan-complex-con",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Travis Scott's CactusCon Geodesic Dome Experience"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott's CactusCon Geodesic Dome Experience"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/250b1481841fb9ad09e4b23dfb5fba8bc2dadb2e.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/texas-tech-100th-anniversary-celebration",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Texas Tech's 100th Anniversary Celebration"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "aria": "Texas Tech's 100th Anniversary Celebration"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/76f2a6b20309dea71c53d2bd383e050821757e94.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/bitmain-wdms-crypto-conference",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "BITMAIN at Fontainebleau for WDMS Cryptocurrency Trade Show"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "BITMAIN at Fontainebleau for WDMS Cryptocurrency Trade Show"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/949b9c43464a9d458f8ea6d97bbb42b68c47ad70.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Hollywood Sign Projection for Dodgers' World Series Victory"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+        "aria": "Hollywood Sign Projection for Dodgers' World Series Victory"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/13f45b0881acf17980ce223466133674a764a31a.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/the-xpot",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "The X POT - An Unforgettable Immersive Dining Experience"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/the-xpot",
+        "aria": "The X POT - An Unforgettable Immersive Dining Experience"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/4dbef90bd07e508be573072a7fa7001b29393e24-1.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/the-venetian-holiday-show",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "A Holiday Spectacular at St. Marks Square"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "A Holiday Spectacular at St. Marks Square"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid2.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Don Julio's Stratosphere Projection Mapping Marvel"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/don-julio-stratosphere-projection-superbowl-2024",
+        "aria": "Don Julio's Stratosphere Projection Mapping Marvel"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid1-1.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/nike-building-projection",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Nike Air Jordan at the 2023 NBA All-Star Game"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/nike-building-projection",
+        "aria": "Nike Air Jordan at the 2023 NBA All-Star Game"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/2a66fc89989c2529c8c6501aebe10cab36abc39e.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Renaissance Esmeralda Resort &amp; Spa, Palm Springs"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/renaissance-esmeralda-resort-spa-palm-springs",
+        "aria": "Renaissance Esmeralda Resort & Spa, Palm Springs"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/vid4.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/360-degree-journey-dominican-republic-times-square",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Bringing the Dominican Republic to Times Square"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/360-degree-journey-dominican-republic-times-square",
+        "aria": "Bringing the Dominican Republic to Times Square"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/670bc80140dd53eb3cd9551ffb133f806d57413b.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/toyota-convention-projection-mapping",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Toyota National Dealer Meeting - Projection Showcase"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/toyota-convention-projection-mapping",
+        "aria": "Toyota National Dealer Meeting - Projection Showcase"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/db1e44bea9d10d350d59f16e229fb4c5b5363ca2.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/travis-scott-air-jordan-complex-con",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Travis Scott's CactusCon Geodesic Dome Experience"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/travis-scott-air-jordan-complex-con",
+        "aria": "Travis Scott's CactusCon Geodesic Dome Experience"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/250b1481841fb9ad09e4b23dfb5fba8bc2dadb2e.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/texas-tech-100th-anniversary-celebration",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Texas Tech's 100th Anniversary Celebration"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/texas-tech-100th-anniversary-celebration",
+        "aria": "Texas Tech's 100th Anniversary Celebration"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/76f2a6b20309dea71c53d2bd383e050821757e94.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/bitmain-wdms-crypto-conference",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "BITMAIN at Fontainebleau for WDMS Cryptocurrency Trade Show"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/bitmain-wdms-crypto-conference",
+        "aria": "BITMAIN at Fontainebleau for WDMS Cryptocurrency Trade Show"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/949b9c43464a9d458f8ea6d97bbb42b68c47ad70.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "Hollywood Sign Projection for Dodgers' World Series Victory"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/dodgers-world-series-hollywood-sign-projection",
+        "aria": "Hollywood Sign Projection for Dodgers' World Series Victory"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/13f45b0881acf17980ce223466133674a764a31a.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/the-xpot",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "The X POT - An Unforgettable Immersive Dining Experience"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/the-xpot",
+        "aria": "The X POT - An Unforgettable Immersive Dining Experience"
+       }
+      ]
+     },
+     {
+      "t": "art",
+      "c": "pk3-sl",
+      "k": [
+       {
+        "t": "g",
+        "c": "pk3-bg",
+        "bg": "/sites/sgen_lumenandforge_com/uploads/2026/04/4dbef90bd07e508be573072a7fa7001b29393e24-1.webp",
+        "k": []
+       },
+       {
+        "t": "g",
+        "c": "pk3-bar",
+        "k": [
+         {
+          "t": "a",
+          "href": "/projects/the-venetian-holiday-show",
+          "h": "View Project"
+         },
+         {
+          "t": "h",
+          "l": 2,
+          "h": "A Holiday Spectacular at St. Marks Square"
+         }
+        ]
+       },
+       {
+        "t": "a",
+        "href": "/projects/the-venetian-holiday-show",
+        "aria": "A Holiday Spectacular at St. Marks Square"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "id": "carouselTrack",
+    "c": "carousel-track",
+    "k": [
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/11.webp",
+        "alt": "The Marines Anniversary Experience"
+       },
+       {
+        "t": "a",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "The Marines Anniversary Experience"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "The Marines Anniversary Experience",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/12.webp",
+        "alt": "McLaren x Mastercard - Illuminating the Stratosphere"
+       },
+       {
+        "t": "a",
+        "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+        "aria": "McLaren x Mastercard - Illuminating the Stratosphere"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "McLaren x Mastercard - Illuminating the Stratosphere",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/13.webp",
+        "alt": "Tropicana Projection Record"
+       },
+       {
+        "t": "a",
+        "href": "/projects/tropicana-world-record",
+        "aria": "Tropicana Projection Record"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Tropicana Projection Record",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/tropicana-world-record",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/14.webp",
+        "alt": "Air & Aprés By Samuel Adams"
+       },
+       {
+        "t": "a",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Air & Aprés By Samuel Adams"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Air &amp; Aprés By Samuel Adams",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/samuel-adams-air-and-apres",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/15.webp",
+        "alt": "Big Sur - Private Dome Event"
+       },
+       {
+        "t": "a",
+        "href": "/projects/big-sur-360-projection-event",
+        "aria": "Big Sur - Private Dome Event"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Big Sur - Private Dome Event",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/big-sur-360-projection-event",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/16.webp",
+        "alt": "National Geographic Exhibit at Disney's D23 Conference"
+       },
+       {
+        "t": "a",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "National Geographic Exhibit at Disney's D23 Conference"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "National Geographic Exhibit at Disney's D23 Conference",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/immersive-exhibit-nat-geo",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/17.webp",
+        "alt": "Wild Child Lumens Gallery - Interactive Museum"
+       },
+       {
+        "t": "a",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Lumens Gallery - Interactive Museum"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Wild Child Lumens Gallery - Interactive Museum",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/interactive-museum-wild-child",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/18.webp",
+        "alt": "Toro Verde Interactive Museum"
+       },
+       {
+        "t": "a",
+        "href": "/projects/toro-verde-interactive-museum",
+        "aria": "Toro Verde Interactive Museum"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Toro Verde Interactive Museum",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/toro-verde-interactive-museum",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/19.webp",
+        "alt": "Capital One Venture Dome"
+       },
+       {
+        "t": "a",
+        "href": "/projects/360-projection-dome-capital-one-venture",
+        "aria": "Capital One Venture Dome"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Capital One Venture Dome",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/360-projection-dome-capital-one-venture",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/20.webp",
+        "alt": "Elevated Experiences - Igloo Domes at Resorts World"
+       },
+       {
+        "t": "a",
+        "href": "/projects/resorts-world-rooftop-domes",
+        "aria": "Elevated Experiences - Igloo Domes at Resorts World"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Elevated Experiences - Igloo Domes at Resorts World",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/resorts-world-rooftop-domes",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/21.webp",
+        "alt": "Hewlett Packard Experiential Branding"
+       },
+       {
+        "t": "a",
+        "href": "/projects/experiential-branding-dome-hp-toronto",
+        "aria": "Hewlett Packard Experiential Branding"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Hewlett Packard Experiential Branding",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/experiential-branding-dome-hp-toronto",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/22.webp",
+        "alt": "Jeep Dome - 4D Immersive Theater"
+       },
+       {
+        "t": "a",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep Dome - 4D Immersive Theater"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Jeep Dome - 4D Immersive Theater",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/4d-immersive-theater-jeep",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/11.webp",
+        "alt": "The Marines Anniversary Experience"
+       },
+       {
+        "t": "a",
+        "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+        "aria": "The Marines Anniversary Experience"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "The Marines Anniversary Experience",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/us-marines-luxury-home-projection-mapping-event",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/12.webp",
+        "alt": "McLaren x Mastercard - Illuminating the Stratosphere"
+       },
+       {
+        "t": "a",
+        "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+        "aria": "McLaren x Mastercard - Illuminating the Stratosphere"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "McLaren x Mastercard - Illuminating the Stratosphere",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/mclaren-x-mastercard-projection-mapping-the-stratosphere",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/13.webp",
+        "alt": "Tropicana Projection Record"
+       },
+       {
+        "t": "a",
+        "href": "/projects/tropicana-world-record",
+        "aria": "Tropicana Projection Record"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Tropicana Projection Record",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/tropicana-world-record",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/14.webp",
+        "alt": "Air & Aprés By Samuel Adams"
+       },
+       {
+        "t": "a",
+        "href": "/projects/samuel-adams-air-and-apres",
+        "aria": "Air & Aprés By Samuel Adams"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Air &amp; Aprés By Samuel Adams",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/samuel-adams-air-and-apres",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/15.webp",
+        "alt": "Big Sur - Private Dome Event"
+       },
+       {
+        "t": "a",
+        "href": "/projects/big-sur-360-projection-event",
+        "aria": "Big Sur - Private Dome Event"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Big Sur - Private Dome Event",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/big-sur-360-projection-event",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/16.webp",
+        "alt": "National Geographic Exhibit at Disney's D23 Conference"
+       },
+       {
+        "t": "a",
+        "href": "/projects/immersive-exhibit-nat-geo",
+        "aria": "National Geographic Exhibit at Disney's D23 Conference"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "National Geographic Exhibit at Disney's D23 Conference",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/immersive-exhibit-nat-geo",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/17.webp",
+        "alt": "Wild Child Lumens Gallery - Interactive Museum"
+       },
+       {
+        "t": "a",
+        "href": "/projects/interactive-museum-wild-child",
+        "aria": "Wild Child Lumens Gallery - Interactive Museum"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Wild Child Lumens Gallery - Interactive Museum",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/interactive-museum-wild-child",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/18.webp",
+        "alt": "Toro Verde Interactive Museum"
+       },
+       {
+        "t": "a",
+        "href": "/projects/toro-verde-interactive-museum",
+        "aria": "Toro Verde Interactive Museum"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Toro Verde Interactive Museum",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/toro-verde-interactive-museum",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/19.webp",
+        "alt": "Capital One Venture Dome"
+       },
+       {
+        "t": "a",
+        "href": "/projects/360-projection-dome-capital-one-venture",
+        "aria": "Capital One Venture Dome"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Capital One Venture Dome",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/360-projection-dome-capital-one-venture",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/20.webp",
+        "alt": "Elevated Experiences - Igloo Domes at Resorts World"
+       },
+       {
+        "t": "a",
+        "href": "/projects/resorts-world-rooftop-domes",
+        "aria": "Elevated Experiences - Igloo Domes at Resorts World"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Elevated Experiences - Igloo Domes at Resorts World",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/resorts-world-rooftop-domes",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/21.webp",
+        "alt": "Hewlett Packard Experiential Branding"
+       },
+       {
+        "t": "a",
+        "href": "/projects/experiential-branding-dome-hp-toronto",
+        "aria": "Hewlett Packard Experiential Branding"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Hewlett Packard Experiential Branding",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/experiential-branding-dome-hp-toronto",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "g",
+      "c": "carousel-item",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/22.webp",
+        "alt": "Jeep Dome - 4D Immersive Theater"
+       },
+       {
+        "t": "a",
+        "href": "/projects/4d-immersive-theater-jeep",
+        "aria": "Jeep Dome - 4D Immersive Theater"
+       },
+       {
+        "t": "g",
+        "c": "overlay",
+        "k": [
+         {
+          "t": "p",
+          "h": "Jeep Dome - 4D Immersive Theater",
+          "c": "title"
+         },
+         {
+          "t": "a",
+          "href": "/projects/4d-immersive-theater-jeep",
+          "h": "View Project",
+          "c": 1
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/",
+ "path": "/",
+ "status": 200,
+ "final": "https://lumenandforge.com/"
+}

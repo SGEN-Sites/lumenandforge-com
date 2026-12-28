@@ -1,0 +1,846 @@
+{
+ "title": "3D Architectural Mapping for Ornate Detail | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "3D architectural mapping that traces every column, arch and cornice, built from a measured scan so masks fit and edges meet before the projectors arrive."
+  ],
+  [
+   "og:title",
+   "3D Architectural Mapping for Ornate Detail | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "3D architectural mapping that traces every column, arch and cornice, built from a measured scan so masks fit and edges meet before the projectors arrive."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "3D Architectural Mapping for Ornate Detail | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "3D architectural mapping that traces every column, arch and cornice, built from a measured scan so masks fit and edges meet before the projectors arrive."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping#service\",\"name\":\"3D Architectural Mapping for Ornate Detail\",\"serviceType\":\"3d architectural mapping\",\"description\":\"3D architectural mapping that traces every column, arch and cornice, built from a measured scan so masks fit and edges meet before the projectors arrive.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Does every building need a 3D scan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not always. For perfectly flat rectangles, a full scan may be unnecessary, and simple field measurements and a quick survey can be enough. Once content must wrap edges, follow relief or span curved surfaces, scanning moves from nice to have to necessary.\"}},{\"@type\":\"Question\",\"name\":\"Can we reuse the mapping for another show?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Once captured, the model becomes a reusable asset for seasonal shows or touring versions.\"}},{\"@type\":\"Question\",\"name\":\"What about glass, mirrors and polished metal?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mirrors, glass and polished metals confuse many scanners. We plan additional angles, use cross-polarized photography for photogrammetry, or mask those regions for manual treatment in content.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"3D Architectural Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-3d-architectural-mapping page_id-313",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf9h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/synagogue_chabad_happy_chanukah_celebration_projection_mapping_menorah.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "3D Architectural Mapping for Columns, Arches and Ornate Detail",
+        "id": "lf9h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "3D Architectural Mapping for Columns, Arches and Ornate Detail",
+        "id": "lf9h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf9h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf9-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf9-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf9-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf9b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Columns, arches and carved cornices are what make a building worth a second look. They are also what make it hard to project on, because every edge, recess and curve has to line up with the light."
+         },
+         {
+          "t": "p",
+          "h": "We map shows to detailed architecture for brands, venues, universities and congregations, on the outside of a building or on the decorated walls inside it. If your building has detail you want the show to follow, <a href=\"/contact-us\">send us photos of your building</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/texas_tech_university_building_projection_mapping_pointing_fingers.webp",
+        "alt": "Guests pointing up at projection mapping on Texas Tech University's Administration Building",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf9-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How 3D architectural mapping follows every column and arch",
+        "id": "lf9b48"
+       },
+       {
+        "t": "g",
+        "id": "lf9b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "3D architectural mapping fits the content to the true shape of the building, so light runs up a column, fills an arch or picks out a cornice instead of washing flat across the front. Content is mapped to align with architectural features like windows, columns and ledges."
+         },
+         {
+          "t": "p",
+          "h": "What makes that possible is a measured 3D scan. A scan shows every cornice and pilaster as it really is, so masks fit, edges meet, and illusions land where the eye expects them to."
+         },
+         {
+          "t": "p",
+          "h": "The same geometry opens the door to depth effects. With true geometry, content can create illusions that appear to reshape the surface. Those effects have their own page on <a href=\"/services/projection-mapping/3d-projection-mapping\">3D projection mapping</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf9-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle on a detailed building",
+        "id": "lf9b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Capture.</strong> We choose the method for the site: tripod laser scanners for millimeter-level accuracy, handheld LiDAR for fast interiors, and photogrammetry or drone passes for tall facades and roofs."
+         },
+         {
+          "h": "<strong>Extra angles for deep detail.</strong> Deep recesses and undercuts need extra angles because a single pass rarely sees everything, so we plan coverage until every nook is visible in multiple frames."
+         },
+         {
+          "h": "<strong>A model artists can paint on.</strong> The point cloud becomes a mesh with UVs, so content can be painted directly onto the geometry. Key features like cornice lines get a higher scan density."
+         },
+         {
+          "h": "<strong>Content drawn to the stone.</strong> Artists build the animation on the same mesh, so final frames already match the real surface. Our <a href=\"/services/animation-visual-storytelling\">animation and visual storytelling</a> team leads that work."
+         },
+         {
+          "h": "<strong>Previsualization.</strong> We test projector locations, lenses and blends on the model, and place overlap zones where they are least visible."
+         },
+         {
+          "h": "<strong>On-site alignment.</strong> We position the hardware, run auto-alignment where appropriate, and finish with manual mesh tweaks."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf9-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Columns, arches, cornices and ornate interiors",
+        "id": "lf9b72"
+       },
+       {
+        "t": "g",
+        "id": "lf9b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Columns and pilasters.</strong> A colonnade is a row of separate surfaces. Each column can carry its own color or motion, and the dark gaps between them become part of the rhythm of the show."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Arches and windows.</strong> Openings frame the content. A show can fill an arch, trace its outline in light, or leave the glass dark so the stone around it carries the image."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Cornices, relief and carving.</strong> Fine detail rewards a dense scan and tight masks, so a carved band or a row of brackets can light up one piece at a time."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Ornate interiors.</strong> Architectural mapping covers interior walls as well as building facades. Inside, the audience stands much closer, and when people will be near a wall, the image needs higher pixel density and careful lens choices to stay crisp."
+         },
+         {
+          "t": "p",
+          "h": "For whole-building shows on towers, hotels and venues, see <a href=\"/services/projection-mapping/building-projection\">building projection mapping</a>. Heritage sites have their own page on <a href=\"/services/projection-mapping/historic-buildings\">historic building projection mapping</a>, and design pitches on scale models are covered by <a href=\"/services/projection-mapping/architectural-visualization\">architectural projection visualization</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf9-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Detailed buildings we have mapped",
+        "id": "lf9b84"
+       },
+       {
+        "t": "g",
+        "id": "lf9b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<strong><a href=\"/projects/chabad-of-summerlin-chanukah\">Chabad of Summerlin</a>, Las Vegas.</strong> For an outdoor Chanukah celebration, our technicians set up two 4K projectors at opposite sides of the synagogue and edge-blended them to reduce shadow on the building. We then programmed the shape of the building in MadMapper so the visuals followed every curve and corner."
+           },
+           {
+            "h": "<strong><a href=\"/projects/texas-tech-100th-anniversary-celebration\">Texas Tech centennial</a>.</strong> For the university's 100th anniversary in February 2023, our team carefully captured each corner and feature of the historic Administration Building. Seven 4K Barco projectors mounted on custom truss structures ran the 5-minute show."
+           },
+           {
+            "h": "<strong><a href=\"/projects/tropicana-world-record\">Tropicana world record</a>, Las Vegas.</strong> We used specialized software and photogrammetry to represent the architecture accurately, and our custom FORGE ANVIL server adapted the content feed to the forced perspective of the building. The live video game display was recorded as 47,397 square feet."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf9q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "3D architectural mapping FAQ",
+        "id": "lf9q96"
+       },
+       {
+        "t": "g",
+        "id": "lf9q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf9q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Does every building need a 3D scan?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf9q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "Not always. For perfectly flat rectangles, a full scan may be unnecessary, and simple field measurements and a quick survey can be enough. Once content must wrap edges, follow relief or span curved surfaces, scanning moves from nice to have to necessary.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can we reuse the mapping for another show?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf9q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Once captured, the model becomes a reusable asset for seasonal shows or touring versions.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What about glass, mirrors and polished metal?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf9q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Mirrors, glass and polished metals confuse many scanners. We plan additional angles, use cross-polarized photography for photogrammetry, or mask those regions for manual treatment in content.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf9q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf9q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf9-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf9b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Map your building's detail",
+        "id": "lf9b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us photos or drawings of the building, your dates, where the audience will stand and what the show is for. We will reply with a plan covering capture, content and projector placement. To see everything we do, visit our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">book a call with our team</a>."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping",
+ "path": "/services/projection-mapping/3d-architectural-mapping",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/3d-architectural-mapping"
+}

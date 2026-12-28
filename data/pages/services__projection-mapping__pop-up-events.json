@@ -1,0 +1,838 @@
+{
+ "title": "Pop-Up Projection Mapping for Brands | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Pop-up projection mapping for branded domes, rooms and street takeovers that open for a weekend or a season, then pack down without a trace."
+  ],
+  [
+   "og:title",
+   "Pop-Up Projection Mapping for Brands | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/pop-up-events"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Pop-up projection mapping for branded domes, rooms and street takeovers that open for a weekend or a season, then pack down without a trace."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Pop-Up Projection Mapping for Brands | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Pop-up projection mapping for branded domes, rooms and street takeovers that open for a weekend or a season, then pack down without a trace."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/pop-up-events",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/pop-up-events#service\",\"name\":\"Pop-Up Projection Mapping for Brands\",\"serviceType\":\"Pop-up projection mapping\",\"description\":\"Pop-up projection mapping for branded domes, rooms and street takeovers that open for a weekend or a season, then pack down without a trace.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/pop-up-events\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/pop-up-events#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/pop-up-events\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Do you help with permits for a dome?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We prepare the engineering that permits rely on. Our structural documentation is essential for permitting, and we work directly with venues, municipalities, and fire marshals to keep installation smooth and compliant.\"}},{\"@type\":\"Question\",\"name\":\"Can the pop-up run for months, not days?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The Capital One dome ran at four locations over six months, and inflatable domes are well-suited for both temporary and permanent installations.\"}},{\"@type\":\"Question\",\"name\":\"Can it travel or scale down?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Options run from a single rental kiosk to a full custom build with on-site team, and a dome can move between sites, as the Capital One dome did across Denver.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/pop-up-events#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Pop-Up Events\",\"item\":\"https://lumenandforge.com/services/projection-mapping/pop-up-events\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-pop-up-events page_id-379",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf78h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/06/capital_one_dome_interior_projection_mapping_pattern-3.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Pop-Up Projection Mapping for Branded and Immersive Pop-Ups",
+        "id": "lf78h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Pop-Up Projection Mapping for Branded and Immersive Pop-Ups",
+        "id": "lf78h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf78h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf78-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf78-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf78-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf78b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "A pop-up has to make its case fast. It appears in a parking lot, a plaza or an empty storefront, it runs for a weekend or a season, and then it is gone. In that window it has to pull people in off the street and give them something worth telling a friend about."
+         },
+         {
+          "t": "p",
+          "h": "We build projection pop-ups for brands, agencies and experiential marketing teams: self-contained domes, transformed rooms and outdoor spaces wrapped in light. If you have a campaign, a location and a run of dates, <a href=\"/contact-us\">tell us about your pop-up</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/hp_dome_toronto_hp_sign.webp",
+        "alt": "HP logo inside the HP experiential dome in Toronto",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf78-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How pop-up projection mapping works in a temporary space",
+        "id": "lf78b48"
+       },
+       {
+        "t": "g",
+        "id": "lf78b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Pop-up projection mapping turns a structure that did not exist last week into a branded world, then packs it down when the run ends. Most of our pop-ups start with a dome. Our geodesic domes are built with a strong steel geodesic frame, covered with a water and light proof vinyl skin, and are well suited from 10' up to 120'. They can be installed anywhere from a few hours to a couple days, depending on the size, and their applications range from corporate experiential pop-ups to trade shows and immersive theaters."
+         },
+         {
+          "t": "p",
+          "h": "The outside of the pop-up matters as much as the inside. On our inflatable domes, the interior projection surface is one continuous canvas for immersive content, while the exterior can be customized with branding or thematic elements, so the structure works as a billboard before anyone steps in."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf78-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we provide for a pop-up",
+        "id": "lf78b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>The structure.</strong> Geodesic and inflatable domes sized to the site and the crowd, from an intimate space to a large venue."
+         },
+         {
+          "h": "<strong>Everything around it.</strong> A dome event needs anchoring and ballasting, decking, flooring, heating, cooling, power generation, installation and more, and we offer turn-key solutions so the venue has everything it needs."
+         },
+         {
+          "h": "<strong>Engineering for approvals.</strong> Our in-house team develops structural calculations, load analyses, and stamped drawings tailored to each dome's size, shape, and venue, ensuring it meets wind, snow, and local code requirements."
+         },
+         {
+          "h": "<strong>360 content and sound.</strong> Projection, lighting and sound are designed together, so the space feels like one world instead of a tent with a screen."
+         },
+         {
+          "h": "<strong>Activity programming.</strong> The environment can change through the day for talks, classes and interactive moments."
+         },
+         {
+          "h": "<strong>Storefront and in-store pop-ups.</strong> Retail projection mapping lets stores create animated product displays, window installations, and in-store experiences without any permanent construction."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf78-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Domes, rooms and outdoor pop-ups",
+        "id": "lf78b72"
+       },
+       {
+        "t": "g",
+        "id": "lf78b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Branded domes.</strong> A dome is the most complete pop-up: it controls light, sound and the visitor's path, and it can be placed where the audience already is, outside an arena or in a city plaza. Full 360 rooms inside existing buildings are covered on <a href=\"/services/projection-mapping/immersive-rooms\">immersive projection rooms</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Rooms and storefronts.</strong> An empty shop or a hotel ballroom can become a pop-up for a few days without construction. Store and venue launches have their own page on <a href=\"/services/projection-mapping/grand-openings\">grand opening projection mapping</a>, and shareable photo set-ups on <a href=\"/services/projection-mapping/selfie-experiences\">immersive selfie experiences</a>."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Outdoor pop-ups.</strong> Alleys, courtyards and gardens become venues once the walls and greenery carry the projection. Tent-based events are on <a href=\"/services/projection-mapping/tents\">tent projection mapping</a>."
+         },
+         {
+          "t": "p",
+          "h": "Pop-ups that move from city to city are covered on <a href=\"/services/projection-mapping/mobile-touring\">mobile projection mapping</a>, one-night setups on <a href=\"/services/projection-mapping/temporary\">event projection mapping</a>, building-scale campaigns on <a href=\"/services/projection-mapping/advertising\">projection mapping advertising</a>, and gear-only hires on <a href=\"/services/projection-mapping/equipment-rental\">projection mapping equipment rental</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf78-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Pop-ups we have produced",
+        "id": "lf78b84"
+       },
+       {
+        "t": "g",
+        "id": "lf78b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/360-projection-dome-capital-one-venture\">Capital One Venture dome</a>, Denver, winter 2018-2019. With Publicis Hawkeye, 360 Labs and Pacific Domes, we projection mapped a 44ft geodesic dome and designed its lighting and sound, and the dome was exhibited at four locations in Denver over six months. Four 25K lumen projectors and our custom Domemaster server carried 360° scenes of mountains, ski slopes and underwater worlds. The dome hosted yoga classes, athlete speeches, VR ski simulators and 3D photobooths, and our team adapted the environment for each scheduled activity."
+           },
+           {
+            "h": "<a href=\"/projects/experiential-branding-dome-hp-toronto\">HP's human connection experience</a>, Toronto. HP brought us to Toronto for an immersive awareness experience about using technology to capture real moments rather than replace them, built as several interactive zones where visitors engaged with both digital and physical elements."
+           },
+           {
+            "h": "<a href=\"/projects/picnic-in-the-alley-outdoor-projection-space\">Picnic in the Alley</a>, Las Vegas. For a Dress for Success fundraiser, we installed 13 projectors powered by four media servers to cover thousands of square feet of walls and foliage, bringing movement and color to an outdoor event space."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"/projects\">See all our projects</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf78q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about running a pop-up",
+        "id": "lf78q96"
+       },
+       {
+        "t": "g",
+        "id": "lf78q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf78q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do you help with permits for a dome?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf78q104-0",
+              "c": "sg-accordion-collapse collapse show",
+              "k": [
+               {
+                "t": "p",
+                "h": "We prepare the engineering that permits rely on. Our structural documentation is essential for permitting, and we work directly with venues, municipalities, and fire marshals to keep installation smooth and compliant.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can the pop-up run for months, not days?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf78q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. The Capital One dome ran at four locations over six months, and inflatable domes are well-suited for both temporary and permanent installations.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Can it travel or scale down?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf78q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Options run from a single rental kiosk to a full custom build with on-site team, and a dome can move between sites, as the Capital One dome did across Denver.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf78q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf78q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf78-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf78b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your pop-up",
+        "id": "lf78b124"
+       },
+       {
+        "t": "p",
+        "h": "Send us the location, the dates, the expected daily visitors and what you want people to do inside. We will come back with the structure, the content and the support each site needs. See every surface we map on our <a href=\"/services/projection-mapping\">projection mapping services</a> page, or <a href=\"/contact-us\">contact our team</a> to begin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/pop-up-events",
+ "path": "/services/projection-mapping/pop-up-events",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/pop-up-events"
+}

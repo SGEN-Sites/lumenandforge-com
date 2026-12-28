@@ -1,0 +1,865 @@
+{
+ "title": "Object Projection Mapping for Products | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Object projection mapping from Lumen and Forge turns products, props and display pieces into moving canvases, with content built to fit every contour."
+  ],
+  [
+   "og:title",
+   "Object Projection Mapping for Products | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/object-mapping"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Object projection mapping from Lumen and Forge turns products, props and display pieces into moving canvases, with content built to fit every contour."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Object Projection Mapping for Products | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Object projection mapping from Lumen and Forge turns products, props and display pieces into moving canvases, with content built to fit every contour."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/object-mapping",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/object-mapping#service\",\"name\":\"Object Projection Mapping for Products\",\"serviceType\":\"Object projection mapping\",\"description\":\"Object projection mapping from Lumen and Forge turns products, props and display pieces into moving canvases, with content built to fit every contour.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/object-mapping\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/object-mapping#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/object-mapping\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How much does object mapping cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Cost depends on scale, surface complexity, the number of projectors needed and whether content is custom-built or adapted from existing assets. Small object mapping costs far less than a large-scale building projection, and we scope each project around your space and goals.\"}},{\"@type\":\"Question\",\"name\":\"What does the room need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You need a dark or dimmable space with a clear, unobstructed surface and enough throw distance for the projectors. We look at ambient light and power needs while we plan.\"}},{\"@type\":\"Question\",\"name\":\"How long does a project take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A typical projection mapping production takes 4 to 8 weeks from concept to execution.\"}},{\"@type\":\"Question\",\"name\":\"What should we send you?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Logos, product assets and creative direction. Our team builds the visual story from there.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/object-mapping#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Object Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping/object-mapping\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-object-mapping page_id-315",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf11h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/05/bitmain_trade_show_convention_interactive_projection_mapping2.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Object Projection Mapping for Products and Displays",
+        "id": "lf11h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Object Projection Mapping for Products and Displays",
+        "id": "lf11h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf11h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf11-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf11-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf11-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf11b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "Object projection mapping lets us turn a physical product into part of the visual experience. Instead of projecting images onto a flat screen behind it, we map the content to the object's actual shape, using its contours, edges, and surfaces to create visuals that feel like they belong there."
+         },
+         {
+          "t": "p",
+          "h": "We work with brands, agencies and event teams that need a single item to carry a launch, a booth or a display. <a href=\"/contact-us\">Tell us what you're displaying and what you want to achieve</a>, and let's talk about how we can bring it to life."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/urban_seed_gala_projection_mapping_on_wall_above_guests.webp",
+        "alt": "Projection mapping on the wall above guests at the Urban Seed Foundation gala",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf11-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What object projection mapping does for a product",
+        "id": "lf11b48"
+       },
+       {
+        "t": "g",
+        "id": "lf11b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "Mapping onto an object means the projection follows the item's geometry instead of a flat rectangle. On our projects, careful mapping of the surface lets static objects appear to move, change color or display intricate patterns, on anything from consumer products to furniture and art installations."
+         },
+         {
+          "t": "p",
+          "h": "What defines the work is fit. Because every item is irregular, the content has to be custom made for that one object. Photogrammetry can give us an accurate 3D model of the surface before content production begins, so the animation is built to the real shape rather than an estimate."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf11-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Our part, from scan to show",
+        "id": "lf11b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Surface capture.</strong> We measure the object and, where the shape calls for it, use photogrammetry so the model matches the real item."
+         },
+         {
+          "h": "<strong>Content built around your product.</strong> We build visuals that wrap around your object and emphasize its features rather than repurposing existing assets."
+         },
+         {
+          "h": "<strong>A surface to project on.</strong> We can work with the object you already have or fabricate a new one from scratch."
+         },
+         {
+          "h": "<strong>Projectors and playback.</strong> We set brightness targets, throw distances and power loads during planning, then run playback through tools such as MadMapper and Disguise."
+         },
+         {
+          "h": "<strong>Booth and launch builds.</strong> On a show floor, we can wrap a hero piece in synced motion graphics on 3D-tracked geometry, looped or on demand, as part of our <a href=\"/services/tradeshow-technologies\">trade show technology</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf11-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Products, props, machines and decor",
+        "id": "lf11b72"
+       },
+       {
+        "t": "g",
+        "id": "lf11b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "Scale and surface are what change most from one object to the next."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Small products</strong> such as packaging, footwear or a bottle put every edge of the alignment on show. They reward an accurate model and a dark or dimmable room."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Props and display pieces</strong> give the content more room to travel. Custom content can be mapped to surfaces such as a mannequin, or to a stand we build for the purpose."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Equipment and machinery</strong> suit trade shows and conferences, where a mapped machine can show what happens inside it without anyone opening a panel."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Decor</strong> counts too. Greenery, furniture and set pieces can all carry projection when the room is planned around them."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Vehicles, cakes, sculptures and tabletops</strong> follow the same method with constraints of their own, so we plan each of them on its own terms."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf11-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Object mapping we have delivered",
+        "id": "lf11b84"
+       },
+       {
+        "t": "g",
+        "id": "lf11b86",
+        "k": [
+         {
+          "t": "ul",
+          "k": [
+           {
+            "h": "<a href=\"/projects/bitmain-wdms-crypto-conference\">BITMAIN at WDMS 2024</a>: At the World Digital Mining Summit 2024 in the Fontainebleau Las Vegas, we used four Optoma projectors to map BITMAIN's mining machine and its display platform, visualizing the machine's internal processes."
+           },
+           {
+            "h": "<a href=\"/projects/immersive-dining-experience-urban-seed\">Urban Seed Foundation dining experience</a>: For this dining event at the Palms Casino in Las Vegas, we projected across walls, floors and entrances and custom-mapped the topiaries."
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "You can see more of our mapping work on our <a href=\"/projects\">projects page</a>."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf11q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Before you book: common questions",
+        "id": "lf11q96"
+       },
+       {
+        "t": "g",
+        "id": "lf11q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf11q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How much does object mapping cost?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf11q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "Cost depends on scale, surface complexity, the number of projectors needed and whether content is custom-built or adapted from existing assets. Small object mapping costs far less than a large-scale building projection, and we scope each project around your space and goals.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What does the room need?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf11q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "You need a dark or dimmable space with a clear, unobstructed surface and enough throw distance for the projectors. We look at ambient light and power needs while we plan.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How long does a project take?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf11q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "A typical projection mapping production takes 4 to 8 weeks from concept to execution.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What should we send you?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf11q104-3",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Logos, product assets and creative direction. Our team builds the visual story from there.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf11q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf11q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf11-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf11b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your object mapping project",
+        "id": "lf11b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us what the object is, roughly how big it is, where it will be shown and when. We will come back with how we would capture it, light it and build content around it. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">get in touch with our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/object-mapping",
+ "path": "/services/projection-mapping/object-mapping",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/object-mapping"
+}

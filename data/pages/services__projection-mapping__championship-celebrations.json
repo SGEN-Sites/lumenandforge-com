@@ -1,0 +1,825 @@
+{
+ "title": "Championship Celebration Projection Shows | Lumen and Forge",
+ "meta": [
+  [
+   "description",
+   "Championship celebration projection from Lumen and Forge lights up landmarks, parades and fan zones the moment your team wins the title."
+  ],
+  [
+   "og:title",
+   "Championship Celebration Projection Shows | Lumen and Forge"
+  ],
+  [
+   "og:type",
+   "website"
+  ],
+  [
+   "og:url",
+   "https://lumenandforge.com/services/projection-mapping/championship-celebrations"
+  ],
+  [
+   "og:site_name",
+   "Lumen and Forge"
+  ],
+  [
+   "og:description",
+   "Championship celebration projection from Lumen and Forge lights up landmarks, parades and fan zones the moment your team wins the title."
+  ],
+  [
+   "og:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "og:image:secure_url",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "twitter:card",
+   "summary_large_image"
+  ],
+  [
+   "twitter:title",
+   "Championship Celebration Projection Shows | Lumen and Forge"
+  ],
+  [
+   "twitter:description",
+   "Championship celebration projection from Lumen and Forge lights up landmarks, parades and fan zones the moment your team wins the title."
+  ],
+  [
+   "twitter:image",
+   "https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp"
+  ],
+  [
+   "robots",
+   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  ]
+ ],
+ "canonical": "https://lumenandforge.com/services/projection-mapping/championship-celebrations",
+ "hreflang": [],
+ "lang": "en",
+ "ld": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/championship-celebrations#service\",\"name\":\"Championship Celebration Projection Shows\",\"serviceType\":\"Championship celebration projection\",\"description\":\"Championship celebration projection from Lumen and Forge lights up landmarks, parades and fan zones the moment your team wins the title.\",\"url\":\"https://lumenandforge.com/services/projection-mapping/championship-celebrations\",\"provider\":{\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/championship-celebrations#faq\",\"url\":\"https://lumenandforge.com/services/projection-mapping/championship-celebrations\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How far ahead do we need to book?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"As early as you can. A typical custom projection mapping project takes 4 to 6 weeks from concept to execution, and a full building facade needs 8 to 12 weeks. For a playoff run, that means planning before you know who you will play in the final.\"}},{\"@type\":\"Question\",\"name\":\"What if we lose?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Plan for it. Because the content is prepared in advance, a celebration show can stay unused. Ask us early about a version that still works for the fans either way, such as a season tribute.\"}},{\"@type\":\"Question\",\"name\":\"Do we need permission to light up a landmark?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Always get consent from the property owner first, and projecting in public spaces without the right permits can bring fines or disruptions. For the NBA All-Star projection, the permissions were secured before we projected onto the Radisson Hotel.\"}}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://lumenandforge.com/services/projection-mapping/championship-celebrations#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://lumenandforge.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://lumenandforge.com/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Projection Mapping\",\"item\":\"https://lumenandforge.com/services/projection-mapping\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Championship \\u0026 Victory Celebrations\",\"item\":\"https://lumenandforge.com/services/projection-mapping/championship-celebrations\"}]}]}",
+  "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://lumenandforge.com/#organization\",\"name\":\"Lumen and Forge\",\"url\":\"https://lumenandforge.com/\",\"logo\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\",\"image\":\"https://lumenandforge.com/sites/sgen_lumenandforge_com/uploads/2026/06/lumen_and_forge_logo_full_light-7.webp\"}"
+ ],
+ "bodyClass": "site-body page-type--page page-championship-celebrations page_id-382",
+ "main": {
+  "t": "g",
+  "c": "sgbuilder-wrapper",
+  "k": [
+   {
+    "t": "sec",
+    "id": "lf81h1",
+    "bg": "/sites/sgen_lumenandforge_com/uploads/2026/09/img_4861.webp",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81h3",
+      "k": [
+       {
+        "t": "h",
+        "l": 1,
+        "h": "Championship Celebration Projection for Title Wins and Parades",
+        "id": "lf81h6"
+       },
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Championship Celebration Projection for Title Wins and Parades",
+        "id": "lf81h8",
+        "x": 1
+       },
+       {
+        "t": "g",
+        "id": "lf81h12",
+        "k": [
+         {
+          "t": "p",
+          "h": "<a href=\"#lf81-s2\">What We Do</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#lf81-s4\">Projects</a>",
+          "c": "sgb-component sgb-component-cta"
+         },
+         {
+          "t": "p",
+          "h": "<a href=\"#sgp_2\">Get In Touch</a>",
+          "c": "sgb-component sgb-component-cta"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf81-intro",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81b26",
+      "k": [
+       {
+        "t": "g",
+        "id": "lf81b32",
+        "k": [
+         {
+          "t": "p",
+          "h": "The final game ends, and a whole city wants somewhere to look. A title win may last a few hours on the field, but the celebration can take over the skyline: a landmark lit in team colors, a parade route that glows, or a plaza that turns into a party with highlights playing across a building."
+         },
+         {
+          "t": "p",
+          "h": "We plan and build these moments for teams, leagues, sponsors and cities, with the content prepared before the game and the projection system ready to switch on. If your team is in the hunt, <a href=\"/contact-us\">tell us about the landmark or route you have in mind</a>."
+         }
+        ]
+       },
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/06/custom_weatherproof_projection_mapping_rig_scaffold.webp",
+        "alt": "Weatherproof projector rig on scaffolding for the Nike Air Jordan show in Salt Lake City",
+        "w": 1080,
+        "h": 720
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf81-s1",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81b46",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "How championship celebration projection works on the night",
+        "id": "lf81b48"
+       },
+       {
+        "t": "g",
+        "id": "lf81b50",
+        "k": [
+         {
+          "t": "p",
+          "h": "The hard part is timing. Nobody knows the result until the game ends, so the show has to be designed, mapped and tested in advance, then go live as soon as the win is confirmed. When the Los Angeles Dodgers won in New York, the projection on their hometown landmark switched on as the victory was secured."
+         },
+         {
+          "t": "p",
+          "h": "That means doing the slow work early. We map the surface using photogrammetry or laser scanning, build the content to fit it, and test the setup before the big night. For outdoor fan zones, we use weather-resistant projectors and enclosures, and plan for backup power and cooling. A celebration cannot wait for a rain delay."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf81-s2",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81b58",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "What we handle for a title celebration",
+        "id": "lf81b60"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<strong>Content in your colors.</strong> Our team writes and animates every frame, matching the team's colors, typography and motion style to the surface it will play on."
+         },
+         {
+          "h": "<strong>Mapping and test runs. We recommend a test run</strong> at least a week before the event to confirm alignment and brightness."
+         },
+         {
+          "h": "<strong>Long-throw rigs for landmarks.</strong> Elevated and distant surfaces need long-throw projection, careful color calibration and an eye on conditions that affect brightness and clarity."
+         },
+         {
+          "h": "<strong>Overnight running.</strong> For a display that stays up all night, we set up remote monitoring so the team colors stay on until morning."
+         },
+         {
+          "h": "<strong>Weatherproof installs.</strong> Enclosures, power and cooling are planned for the site, whatever the season brings."
+         },
+         {
+          "h": "<strong>Permissions in order.</strong> Property owner consent and the right permits come before any projector goes up on a building you do not own."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf81-s3",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81b70",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Landmark takeovers, parades and fan zones",
+        "id": "lf81b72"
+       },
+       {
+        "t": "g",
+        "id": "lf81b74",
+        "k": [
+         {
+          "t": "p",
+          "h": "<strong>Landmark takeovers</strong> put the win on the city's best-known surface. One letter, one tower or one facade in team colors can become the image everyone shares that night."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Parades and rallies</strong> move through the city, so the projection goes on the buildings along the route or at the stage where the team ends up. A countdown clock or a player highlight reel on a nearby wall keeps the crowd busy while it waits."
+         },
+         {
+          "t": "p",
+          "h": "<strong>Fan zones and watch parties</strong> react in the moment. A goal celebration might trigger a cascade of mapped light across the entire fan zone, timed to the PA system's roar, and fans film the visuals and share them."
+         },
+         {
+          "t": "p",
+          "h": "Game-day shows inside the venue live on our stadium and arena page, court and ice shows on their own page, and city anniversaries and other civic moments on our civic events page."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf81-s4",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81b82",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Sports celebrations we have delivered",
+        "id": "lf81b84"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/projects/dodgers-world-series-hollywood-sign-projection\">Dodgers World Series, Hollywood Sign</a>: When the Los Angeles Dodgers clinched their eighth World Series championship, we turned the Hollywood Sign's \"D\" into a blue tribute visible across Los Angeles. The illuminated \"D\" became a focal point of citywide celebrations and was featured in national media coverage. The job used two Panasonic projectors, long-throw positioning for the elevated site, precise calibration to Dodger blue and remote monitoring through the night."
+         },
+         {
+          "h": "<a href=\"/projects/nike-building-projection\">Nike Air Jordan at the NBA All-Star Game</a>: With Elite Media Inc., we projected a 40,000 sq. ft. display on the Radisson Hotel outside the Vivint Arena for the 2023 NBA All-Star Game. More than 20 Barco 32K 4K projectors were mounted on 40-foot scaffolding and protected by four custom weather enclosures with climate control for Salt Lake City's cold and wind. Michael Jordan and Jayson Tatum both acknowledged the installation."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf81q88",
+    "c": "pfaq-native",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81q94",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Questions about championship projection",
+        "id": "lf81q96"
+       },
+       {
+        "t": "g",
+        "id": "lf81q100",
+        "k": [
+         {
+          "t": "g",
+          "id": "sg-accordion-lf81q104",
+          "c": "sg-accordion",
+          "k": [
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "How far ahead do we need to book?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf81q104-0",
+              "c": "sg-accordion-collapse collapsing",
+              "k": [
+               {
+                "t": "p",
+                "h": "As early as you can. A typical custom projection mapping project takes 4 to 6 weeks from concept to execution, and a full building facade needs 8 to 12 weeks. For a playoff run, that means planning before you know who you will play in the final.",
+                "c": "sg-accordion-body"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "What if we lose?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf81q104-1",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Plan for it. Because the content is prepared in advance, a celebration show can stay unused. Ask us early about a version that still works for the fans either way, such as a season tribute.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           },
+           {
+            "t": "g",
+            "c": "sg-accordion-item",
+            "k": [
+             {
+              "t": "btn",
+              "h": "Do we need permission to light up a landmark?",
+              "c": "sg-accordion-header"
+             },
+             {
+              "t": "g",
+              "id": "sg-accordion-lf81q104-2",
+              "c": "sg-accordion-collapse collapse",
+              "k": [
+               {
+                "t": "p",
+                "h": "Yes. Always get consent from the property owner first, and projecting in public spaces without the right permits can bring fines or disruptions. For the NBA All-Star projection, the permissions were secured before we projected onto the Radisson Hotel.",
+                "x": 1,
+                "c": "sg-accordion-body"
+               }
+              ],
+              "x": 1
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "t": "g",
+          "id": "lf81q106",
+          "k": [
+           {
+            "t": "h",
+            "l": 3,
+            "h": "Didn’t find what you were looking for?",
+            "id": "lf81q110"
+           },
+           {
+            "t": "p",
+            "h": "Our team is happy to walk you through your project and answer anything else"
+           },
+           {
+            "t": "p",
+            "h": "<a href=\"#sgp_2\">Ask Us A Question</a>",
+            "c": "sgb-component sgb-component-cta"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "sec",
+    "id": "lf81-start",
+    "k": [
+     {
+      "t": "g",
+      "id": "lf81b122",
+      "k": [
+       {
+        "t": "h",
+        "l": 2,
+        "h": "Plan your championship celebration",
+        "id": "lf81b124"
+       },
+       {
+        "t": "p",
+        "h": "Tell us the team, the landmark or route, the dates the title could be decided and roughly how many fans you expect. We will come back with how we would map it, what the content could show and how we would keep it ready for the moment the game ends. For the wider range of surfaces we map, see our <a href=\"/services/projection-mapping\">projection mapping services</a>, or <a href=\"/contact-us\">contact our team</a> to start."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "pre": {
+  "t": "sec",
+  "id": "comp_mo9unz4xb6fxi",
+  "c": "lumen-and-forge-pre-footer",
+  "k": [
+   {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": "First Name *"
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": "Last Name *"
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": "Email Address *"
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": "Phone Number *"
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": "Subject *"
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": "Company"
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": "Message *"
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": "Project Location"
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": "By submitting this form, I agree to the <a href=\"/terms-of-service\" target=\"_blank\">Terms of Service</a> and <a href=\"/privacy-policy\" target=\"_blank\">Privacy Policy</a>, and consent to having my data processed."
+         }
+        ],
+        "btn": [
+         "Contact"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "popups": [
+  {
+   "id": "sgp_3",
+   "title": " Support Disclaimer ",
+   "k": null
+  },
+  {
+   "id": "sgp_1",
+   "title": " Send Us a Message ",
+   "k": null
+  },
+  {
+   "id": "sgp_2",
+   "title": " Send Us a Message ",
+   "k": {
+    "t": "g",
+    "id": "comp_mo9unz4xyyc13",
+    "c": "sgpopup-content",
+    "k": [
+     {
+      "t": "h",
+      "l": 2,
+      "h": "Contact Us",
+      "id": "i5c98",
+      "x": 1
+     },
+     {
+      "t": "g",
+      "id": "iv6f",
+      "k": [
+       {
+        "t": "img",
+        "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-14708.png",
+        "alt": "lumen forge logo",
+        "w": 617,
+        "h": 419,
+        "x": 1
+       },
+       {
+        "t": "form",
+        "id": "2",
+        "name": "Contact Us",
+        "fields": [
+         {
+          "n": "first_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "last_name",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "email",
+          "y": "email",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "phone_number",
+          "y": "tel",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "subject",
+          "y": "text",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "company",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "message",
+          "y": "textarea",
+          "r": true,
+          "l": ""
+         },
+         {
+          "n": "project_location",
+          "y": "text",
+          "l": ""
+         },
+         {
+          "n": "i_agree",
+          "y": "checkbox",
+          "r": true,
+          "l": ""
+         }
+        ],
+        "btn": [
+         "Contact"
+        ],
+        "x": 1
+       }
+      ],
+      "x": 1
+     }
+    ],
+    "x": 1
+   }
+  }
+ ],
+ "footer": {
+  "t": "g",
+  "c": "site-footer",
+  "k": [
+   {
+    "t": "link",
+    "href": "/",
+    "aria": "Lumen & Forge — Home",
+    "k": [
+     {
+      "t": "img",
+      "src": "/sites/sgen_lumenandforge_com/uploads/2026/04/group-15075.png",
+      "alt": "Lumen & Forge",
+      "w": 450,
+      "h": 145
+     }
+    ],
+    "c": "site-footer__logo-wrap"
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cols",
+    "k": [
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Helpful Links",
+        "id": "footer-helpful-heading"
+       },
+       {
+        "t": "ul",
+        "k": [
+         {
+          "h": "<a href=\"/about-us\">About Us</a>"
+         },
+         {
+          "h": "<a href=\"/services\">Services</a>"
+         },
+         {
+          "h": "<a href=\"/projects\">Projects</a>"
+         },
+         {
+          "h": "<a href=\"/blog\">Blog</a>"
+         },
+         {
+          "h": "<a href=\"/contact-us\">Contact</a>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/terms-of-service\">Terms of Service</a>"
+       },
+       {
+        "h": "<a href=\"/terms-and-conditions\">Terms and Conditions</a>"
+       },
+       {
+        "h": "<a href=\"/privacy-policy\">Privacy Policy</a>"
+       },
+       {
+        "h": "<a href=\"/copyright-notice\">Copyright Notice</a>"
+       },
+       {
+        "h": "<a href=\"/tech-support\">Tech Support</a>"
+       },
+       {
+        "h": "<a href=\"/contact-tech-support\">Contact Tech Support</a>"
+       }
+      ],
+      "c": "site-footer__col"
+     },
+     {
+      "t": "g",
+      "c": "site-footer__col footer-section",
+      "k": [
+       {
+        "t": "h",
+        "l": 3,
+        "h": "Contact Information",
+        "id": "footer-contact-heading"
+       },
+       {
+        "t": "g",
+        "c": "site-footer__contact-block",
+        "k": [
+         {
+          "t": "link",
+          "href": "/contact-us",
+          "k": [
+           {
+            "t": "p",
+            "h": "Contact Us Now"
+           }
+          ]
+         },
+         {
+          "t": "p",
+          "h": "4625 Polaris Ave #112 Las Vegas, NV 89103",
+          "c": "site-footer__address-text"
+         }
+        ]
+       },
+       {
+        "t": "p",
+        "h": "Follow Us"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "g",
+    "c": "site-footer__cities",
+    "k": [
+     {
+      "t": "p",
+      "h": "Projection Mapping Cities We Serve"
+     },
+     {
+      "t": "ul",
+      "k": [
+       {
+        "h": "<a href=\"/projection-mapping-atlanta\">Atlanta</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-austin\">Austin</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-los-angeles\">Los Angeles</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-miami\">Miami</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-new-york\">New York</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-orange-county\">Orange County</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-paris\">Paris</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-phoenix\">Phoenix</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-salt-lake-city\">Salt Lake City</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-diego\">San Diego</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-san-francisco\">San Francisco</a>"
+       },
+       {
+        "h": "<a href=\"/projection-mapping-seattle\">Seattle</a>"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "Copyright © 2026 Lumen &amp; Forge. All Rights Reserved. Marketing and SEO by <a href=\"https://sgen.com\" target=\"_blank\" rel=\"noopener noreferrer\">SGEN.com</a>",
+    "c": "site-footer__legal-inner"
+   }
+  ]
+ },
+ "url": "https://lumenandforge.com/services/projection-mapping/championship-celebrations",
+ "path": "/services/projection-mapping/championship-celebrations",
+ "status": 200,
+ "final": "https://lumenandforge.com/services/projection-mapping/championship-celebrations"
+}
