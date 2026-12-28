@@ -6,7 +6,7 @@ const sp=$('#splash');let lit=calm?1:0;const done=()=>{if(!sp||sp.hidden)return;
 const H=$('#hero'),cv=$('#halo'),tx=$('.hx1'),fg=$('.fg',H),mob=small(),F=new Halo(cv,$('#rays'),tx,{dpr:mob?1.25:1.5});
 if(!calm){let ptr=0,mx=.4,my=.4;H.addEventListener('pointermove',e=>{ptr=1;const r=cv.getBoundingClientRect();F.point(e.clientX/r.width,(e.clientY-r.top)/r.height)});
  let g0;addEventListener('deviceorientation',e=>{if(e.gamma==null)return;g0=g0??e.beta;ptr=1;F.point(cl(.4+e.gamma/60),cl(.5+(e.beta-g0)/50))});
- loop(H,t=>{if(lit)F.ignite+=(1-F.ignite)*.028;const p=prog(H);F.push=p;if(!ptr){mx=.4+Math.sin(t*.3)*.2;my=.4+Math.sin(t*.5)*.25;F.point(mx,my)}F.frame(t);fg.style.opacity=cl((p-.45)/.5)**1.6;tx.style.opacity=cl(1-p*2.6);tx.style.transform=`scale(${1+p*.35})`;tx.style.visibility=p>.4?'hidden':''})}
+ loop(H,t=>{if(lit)F.ignite+=(1-F.ignite)*.028;const p=prog(H);F.push=p;if(!ptr){mx=.4+Math.sin(t*.3)*.2;my=.4+Math.sin(t*.5)*.25;F.point(mx,my)}F.frame(t);fg.style.opacity=cl((p-.4)/.55)**1.4;tx.style.opacity=cl(1-p*2.6);tx.style.transform=`scale(${1+p*.35})`;tx.style.visibility=p>.4?'hidden':''})}
 else{F.ignite=1;const d=()=>F.frame(4,1);d();addEventListener('resize',d);D.fonts&&D.fonts.ready.then(d)}
 // ---------- the dome
 const Dm=$('[data-dome]'),lb=$('[data-list]',Dm);let gl=0;try{gl=!!D.createElement('canvas').getContext('webgl')}catch(e){}
