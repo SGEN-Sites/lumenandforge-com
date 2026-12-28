@@ -1,6 +1,6 @@
 // Renders every captured page through shared templates. All copy comes from data/pages/*.json, never from this file.
 // usage: node tools/build.cjs [base path, e.g. /lumenandforge-com]   ("" for the live domain)
-const fs=require('fs'),path=require('path');const {P,load,prune,strip,find}=require('./lib.cjs');
+const fs=require('fs'),path=require('path');const {P,load,prune,strip,find,lead}=require('./lib.cjs');
 const BASE=process.argv[2]??'/lumenandforge-com',PREVIEW=process.env.LIVE!=='1',OUT=P+'/dist',V=Date.now().toString(36);
 const media=JSON.parse(fs.readFileSync(P+'/data/media.json')),video=JSON.parse(fs.readFileSync(P+'/data/video.json'));
 const {FIX,CASE,HILITE,ICONS}=require('./edits.cjs');
@@ -154,7 +154,7 @@ const tpl=(d,o={})=>{const S=secs(d);const heroImg=o.img;let i=0,lastT='';const 
 const faqSec=(s,id)=>{const h=find(s,q=>q.t==='h');const ac=find(s,q=>cls(q,/\bsg-accordion\b/)&&!cls(q,/item|header|collapse|body/))[0];if(!ac)return sect(rowsHtml(part([s])),{id});const inA=new Set(leaves(ac));const L=leaves(s).filter(q=>!inA.has(q));const i=L.findIndex((q,k)=>k&&q.t==='h');const a=L.slice(0,i<0?1:i),b=i<0?L.slice(1):L.slice(i);
  return `<section class="s fq"${id?` id="${id}"`:''}><div class="in fqg"><div class="fql"><div class="sh">${a.map(q=>one(q)).join('')}</div>${b.length?`<div class="ask">${b.map(q=>one(q,{plain:1})).join('')}</div>`:''}</div>${comp(ac)}</div></section>`};
 Object.assign(module.exports,{});
-const T={BASE,A,ico,pic,small,big,link,txt,glow,one,comp,leaves,leaf,find,strip,norm,isCta,ctaOf,btn,projectsIn,walls,gallery,player,vid,video,media,sect,part,rowsHtml,duo,crumbs,lamp,FIELD,hero,secs,tpl,faqSec,picker,panel,caps,list,cls,uniq,esc,iconFor,postCard,LV,P,fs,prune,get C(){return C}};
+const T={BASE,A,ico,pic,small,big,link,txt,glow,one,comp,leaves,leaf,find,strip,norm,isCta,ctaOf,btn,projectsIn,walls,gallery,player,vid,video,media,sect,part,rowsHtml,duo,crumbs,lamp,FIELD,hero,secs,tpl,faqSec,picker,panel,caps,list,cls,uniq,esc,iconFor,postCard,LV,P,fs,prune,lead,get C(){return C}};
 const pages=require('./pages.cjs')(T),shell=require('./shell.cjs')(T);
 // ---------------------------------------------------------------- build
 const all=load();fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT,{recursive:true});
@@ -168,7 +168,7 @@ for(const d of all){d.m=prune(d.main);d.raw=d.main;
   if(k<1)return 'contact';const nm=C.ids[k]||(/project|case/.test(t)?'projects':t.replace(/\s+/g,'-')||'s'+k);C.ids[k]=nm;return used[id]=nm};
  for(const m of JSON.stringify(d.m).matchAll(/<a href=\\"(#[^\\]*)\\"[^>]*>(.*?)<\/a>/g))link(m[1],m[2]);
  C.cross=[...CROSS[d.path]||[]];const alias=[];for(const x of C.cross){const k=J.findIndex(j=>j.includes(`"id":"${x}"`));if(k>0){if(C.ids[k]&&C.ids[k]!==x)alias.push([C.ids[k],x]);else C.ids[k]=x}}
- let body=pages(d);for(const [n,x] of alias)body=body.replace(new RegExp(`(<(?:section|div)[^>]*id="${n}"[^>]*>)`),`$1<span id="${x}"></span>`);
+ let body=pages(d);for(const [n,x] of alias)if(!body.includes(`id="${x}"`))body=body.replace(new RegExp(`(<(?:section|div)[^>]*id="${n}"[^>]*>)`),`$1<span id="${x}"></span>`);
  for(const x of C.cross)if(!body.includes(`id="${x}"`)&&!/^(contact|popup)$/.test(x))C.miss.push('jump target '+x);
  let html=shell(d,body,{PREVIEW,V});
  const f=d.path==='/'?'/index.html':d.path+'.html';fs.mkdirSync(path.dirname(OUT+f),{recursive:true});fs.writeFileSync(OUT+f,long(html));report.fixed.push(...C.fixed);report.miss.push(...C.miss.map(m=>d.path+' '+m))}
@@ -178,5 +178,5 @@ fs.writeFileSync(P+'/data/build-report.json',JSON.stringify({fixed:uniq(report.f
 console.log('pages',all.length,'fixes',uniq(report.fixed,x=>x.join('|')).length,'missing media',uniq(report.miss,x=>x).length);
 // ---------------------------------------------------------------- styles and scripts
 const es=require('esbuild');const min=(f,l)=>es.transformSync(fs.readFileSync(P+'/src/'+f,'utf8'),{loader:l,minify:true}).code;
-fs.writeFileSync(OUT+'/a/site.css',min('site.css','css'));fs.writeFileSync(OUT+'/a/core.js',min('js/core.js','js'));fs.writeFileSync(OUT+'/a/halo.js',min('js/halo.js','js'));fs.writeFileSync(OUT+'/a/home.js',es.transformSync(['halo','deep','home'].map(f=>fs.readFileSync(`${P}/src/js/${f}.js`,'utf8')).join('\n'),{minify:true}).code);fs.writeFileSync(OUT+'/a/three.js',fs.readFileSync(P+'/src/vendor/three.min.js','utf8')+'\n'+min('js/rooms.js','js'));
+fs.writeFileSync(OUT+'/a/site.css',min('site.css','css'));fs.writeFileSync(OUT+'/a/core.js',min('js/core.js','js'));fs.writeFileSync(OUT+'/a/halo.js',min('js/halo.js','js'));fs.writeFileSync(OUT+'/a/blog.js',min('js/blog.js','js'));fs.writeFileSync(OUT+'/a/home.js',es.transformSync(['halo','deep','home'].map(f=>fs.readFileSync(`${P}/src/js/${f}.js`,'utf8')).join('\n'),{minify:true}).code);fs.writeFileSync(OUT+'/a/three.js',fs.readFileSync(P+'/src/vendor/three.min.js','utf8')+'\n'+min('js/rooms.js','js'));
 if(PREVIEW)fs.writeFileSync(OUT+'/robots.txt','# Preview: every page carries noindex, nofollow. Remove at launch.\nUser-agent: *\nAllow: /\n');

@@ -54,6 +54,6 @@ ${contactPage?'':contact(d)}
 ${footer()}
 <div class="stick" id="stick"><a class="btn solid" href="#popup" data-popup><span>Book a Call</span></a></div>
 <dialog class="pop" id="popup" aria-labelledby="pop-t"><button type="button" class="x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><h4 id="pop-t">Send us a <b>message</b></h4>${form(T.getForm(),'p-')}</dialog>
-<script src="${A('core.js')}?${V}" defer></script>${d.path==='/'?`<script src="${A('home.js')}?${V}" defer></script>`:''}${/data-field/.test(body)?`<script src="${A('halo.js')}?${V}" defer></script>`:''}${three?`<script>window.LF.three="${A('three.js')}?${V}"</script>`:''}
+<script src="${A('core.js')}?${V}" defer></script>${d.path==='/'?`<script src="${A('home.js')}?${V}" defer></script>`:''}${d.path==='/blog'?`<script src="${A('blog.js')}?${V}" defer></script>`:''}${/data-field/.test(body)?`<script src="${A('halo.js')}?${V}" defer></script>`:''}${three?`<script>window.LF.three="${A('three.js')}?${V}"</script>`:''}
 </body>
 </html>`}};
