@@ -26,7 +26,7 @@ void main(){float ra=R.x/R.y;vec2 s=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/R;ve
  c*=max(0.,1.-pu*1.7);
  for(int i=0;i<3;i++){float f=float(i),sc=7.+f*5.;vec2 q=((s-.5)*vec2(ra,1.)/(1.+pu*(.6+f*.5))+vec2(ra,1.)*.5)*sc;q.y+=t*(.32+f*.13);q.x+=sin(q.y*.7+f*2.)*.35;vec2 id=floor(q);vec2 e=fract(q)-.5;float u=h(id+f*31.);vec2 j=(vec2(h(id+5.),h(id+2.))-.5)*.7;float l=length(e-j);float m=step(.86,u)*smoothstep(.05,1.,s.y)*(.4+.6*sin(t*2.*u+u*50.));c+=(W*smoothstep(.045,.0,l)+O*exp(-l*l*160.)*.5)*max(m,0.);}
 
- c*=ig;c+=(h(s*R+t)-.5)*.012;c=max(c,0.);gl_FragColor=vec4(min(c,1.),min(max(c.r,max(c.g,c.b)),1.)*.5);}`;
+ c*=ig;c+=(h(s*R+t)-.5)*.012;c=clamp(c,0.,1.);gl_FragColor=vec4(c,max(c.r,max(c.g,c.b)));}// alpha never below the color: Safari can wrap brighter pixels round to green`;
   const sh=(y,s)=>{const q=G.createShader(y);G.shaderSource(q,s);G.compileShader(q);if(!G.getShaderParameter(q,G.COMPILE_STATUS))console.error(G.getShaderInfoLog(q));return q},p=G.createProgram();
   G.attachShader(p,sh(G.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));G.attachShader(p,sh(G.FRAGMENT_SHADER,FS));G.linkProgram(p);G.useProgram(p);
   G.bindBuffer(G.ARRAY_BUFFER,G.createBuffer());G.bufferData(G.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),G.STATIC_DRAW);const l=G.getAttribLocation(p,'a');G.enableVertexAttribArray(l);G.vertexAttribPointer(l,2,G.FLOAT,false,0,0);
