@@ -47,6 +47,8 @@ const list=(n,deep)=>{const its=n.k;const linky=its.length>=6&&its.every(i=>/^<a
 const table=n=>{const two=n.rows.every(r=>r.length===2);if(two)return `<dl class="spec">${n.rows.map(r=>`<div><dt>${txt(r[0].h)}</dt><dd>${txt(r[1].h)}</dd></div>`).join('')}</dl>`;return `<div class="tb" tabindex="0" role="region" aria-label="Table"><table>${n.rows.map((r,i)=>`<tr>${r.map(c=>`<${c.th||!i?'th':'td'}>${txt(c.h)}</${c.th||!i?'th':'td'}>`).join('')}</tr>`).join('')}</table></div>`};
 const postCard=n=>{const h=find(n,q=>q.t==='h')[0],hr=find(n,q=>(q.t==='a'||q.t==='link')&&q.href)[0],im=find(n,q=>q.t==='img')[0];const ps=find(n,q=>q.t==='p'||q.t==='ul');if(!h||!hr)return '';const u=link(hr.href)[0];
  return `<article class="post"><a class="pi" href="${u}" tabindex="-1" aria-hidden="true">${im?pic(im.src,im.alt,{sizes:'(max-width:820px) 92vw, 380px',cls:'bw'}):''}</a><div>${ps.filter(p=>/categor/.test(p.c||'')).map(p=>`<p class="tag">${txt(p.h)}</p>`).join('')}${LV(h.l,`<a href="${u}">${txt(h.h)}</a>`)}${ps.filter(p=>!/categor/.test(p.c||'')).map(p=>p.t==='ul'?list(p):`<p class="${/date/.test(p.c||'')?'date':''}">${txt(p.h)}</p>`).join('')}</div></article>`};
+// headings with a very long word get a slightly smaller size, so the word is never cut in two
+const long=h=>h.replace(/<h([12])((?: id="[^"]*")?)>([\s\S]*?)<\/h\1>/g,(m,l,i,t)=>/[A-Za-z]{11,}/.test(t.replace(/<\/?b>/g,'').replace(/<[^>]*>/g,' '))?`<h${l}${i} class="lw">${t}</h${l}>`:m);
 // ---------------------------------------------------------------- one captured node to one component
 const one=(n,o={})=>{switch(n.t){
  case 'h':return `<h${n.l}>${glow(n.h,o.plain)}</h${n.l}>`;
@@ -131,7 +133,7 @@ for(const d of all){d.m=prune(d.main);d.raw=d.main;
  let body=pages(d);for(const [n,x] of alias)body=body.replace(new RegExp(`(<(?:section|div)[^>]*id="${n}"[^>]*>)`),`$1<span id="${x}"></span>`);
  for(const x of C.cross)if(!body.includes(`id="${x}"`)&&!/^(contact|popup)$/.test(x))C.miss.push('jump target '+x);
  let html=shell(d,body,{PREVIEW,V});
- const f=d.path==='/'?'/index.html':d.path+'.html';fs.mkdirSync(path.dirname(OUT+f),{recursive:true});fs.writeFileSync(OUT+f,html);report.fixed.push(...C.fixed);report.miss.push(...C.miss.map(m=>d.path+' '+m))}
+ const f=d.path==='/'?'/index.html':d.path+'.html';fs.mkdirSync(path.dirname(OUT+f),{recursive:true});fs.writeFileSync(OUT+f,long(html));report.fixed.push(...C.fixed);report.miss.push(...C.miss.map(m=>d.path+' '+m))}
 C=T._c={path:'/404',d:{title:'404',meta:[],ld:[],path:'/404'},fixed:[],miss:[],ids:{},anchor:()=>'contact'};fs.writeFileSync(OUT+'/404.html',shell({title:'Page not found | Lumen and Forge',meta:[],ld:[],path:'/404',lang:'en'},pages.nf(),{PREVIEW,V}));
 fs.cpSync(P+'/static',OUT,{recursive:true});fs.writeFileSync(OUT+'/.nojekyll','');
 fs.writeFileSync(P+'/data/build-report.json',JSON.stringify({fixed:uniq(report.fixed,x=>x.join('|')),missing:uniq(report.miss,x=>x)},null,1));
