@@ -138,5 +138,5 @@ fs.writeFileSync(P+'/data/build-report.json',JSON.stringify({fixed:uniq(report.f
 console.log('pages',all.length,'fixes',uniq(report.fixed,x=>x.join('|')).length,'missing media',uniq(report.miss,x=>x).length);
 // ---------------------------------------------------------------- styles and scripts
 const es=require('esbuild');const min=(f,l)=>es.transformSync(fs.readFileSync(P+'/src/'+f,'utf8'),{loader:l,minify:true}).code;
-fs.writeFileSync(OUT+'/a/site.css',min('site.css','css'));fs.writeFileSync(OUT+'/a/core.js',min('js/core.js','js'));fs.writeFileSync(OUT+'/a/home.js',es.transformSync(fs.readFileSync(P+'/src/js/forge.js','utf8')+fs.readFileSync(P+'/src/js/home.js','utf8'),{minify:true}).code);fs.writeFileSync(OUT+'/a/three.js',fs.readFileSync(P+'/src/vendor/three.min.js','utf8')+'\n'+min('js/rooms.js','js'));
+fs.writeFileSync(OUT+'/a/site.css',min('site.css','css'));fs.writeFileSync(OUT+'/a/core.js',min('js/core.js','js'));fs.writeFileSync(OUT+'/a/home.js',es.transformSync(fs.readFileSync(P+'/src/js/halo.js','utf8')+fs.readFileSync(P+'/src/js/home.js','utf8'),{minify:true}).code);fs.writeFileSync(OUT+'/a/three.js',fs.readFileSync(P+'/src/vendor/three.min.js','utf8')+'\n'+min('js/rooms.js','js'));
 if(PREVIEW)fs.writeFileSync(OUT+'/robots.txt','# Preview: every page carries noindex, nofollow. Remove at launch.\nUser-agent: *\nAllow: /\n');

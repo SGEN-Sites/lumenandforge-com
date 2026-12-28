@@ -14,4 +14,4 @@ The images and videos are kept in `docs/m` and `docs/v`; copy `docs/{m,v,a,favic
 ## At launch
 1. Build with `LIVE=1 node tools/build.cjs ""`. This removes the preview `noindex, nofollow`, restores each page's live robots value and drops the preview path.
 2. Connect the forms.
-3. Confirm the Adobe Fonts plan for lumenandforge.com, or remove the typekit line: Archivo takes over.
+3. Fonts: the site uses Archivo (free, packed in `static/a/f`). No Adobe Fonts plan is needed.

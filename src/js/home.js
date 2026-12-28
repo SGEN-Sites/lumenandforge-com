@@ -3,12 +3,11 @@
 // ---------- splash
 const sp=$('#splash');let lit=calm?1:0;const done=()=>{if(!sp||sp.hidden)return;sp.hidden=true;R.classList.remove('sp');lit=lit||.35};if(sp&&!sp.hidden){setTimeout(done,2250);setTimeout(()=>lit=lit||.05,1500);$('.skip2',sp).onclick=done;sp.onclick=done;addEventListener('keydown',done,{once:true});addEventListener('wheel',done,{once:true,passive:true});addEventListener('touchmove',done,{once:true,passive:true})}else lit=lit||.05;
 // ---------- hero
-const H=$('#hero'),cv=$('#forge'),bt=$('.bts'),tx=$('.hx1');const mob=small();let F;
-const beam=(x,y)=>{for(const e of [bt]){const r=e.getBoundingClientRect();e.style.setProperty('--bx',(x-r.left).toFixed(0)+'px');e.style.setProperty('--by',(y-r.top).toFixed(0)+'px')}};
-if(!calm){F=new Forge(cv,{src:LF.base+'/a/b/anvil-cover'+(mob?'-m':'')+'.webp',lens:[.4146,.343],zoom:mob?1:1.3,anchor:mob?[.34,.3]:[0,.3],dpr:mob?1.25:1.5});if(!F.dead){F.onready=()=>{cv.classList.add('on')};let ptr=0,mx=.3,my=.62;H.addEventListener('pointermove',e=>{ptr=1;const r=cv.getBoundingClientRect();mx=e.clientX/r.width;my=(e.clientY-r.top)/r.height;F.point(mx,my)});
- let g0;addEventListener('deviceorientation',e=>{if(e.gamma==null)return;g0=g0??e.beta;ptr=1;mx=cl(.4+e.gamma/60);my=cl(.5+(e.beta-g0)/50);F.point(mx,my)});
- loop(H,t=>{if(lit){F.ignite+=(1-F.ignite)*.028}const p=prog(H);F.push=Math.pow(p,1.35);if(!ptr){mx=.25+Math.sin(t*.45)*.14;my=.6+Math.sin(t*.7)*.2;F.point(mx,my)}F.frame(t);tx.style.opacity=cl(1-p*2.6);tx.style.transform=`scale(${1+p*.7})`;tx.style.visibility=p>.4?'hidden':'';beam(F.mx*innerWidth,F.my*innerHeight)})}}
-else{beam(innerWidth*.3,innerHeight*.6);bt.style.background='none';bt.style.color='#F2F1ED'}
+const H=$('#hero'),cv=$('#halo'),tx=$('.hx1'),fg=$('.fg',H),mob=small(),F=new Halo(cv,$('#rays'),tx,{dpr:mob?1.25:1.5});
+if(!calm){let ptr=0,mx=.4,my=.4;H.addEventListener('pointermove',e=>{ptr=1;const r=cv.getBoundingClientRect();F.point(e.clientX/r.width,(e.clientY-r.top)/r.height)});
+ let g0;addEventListener('deviceorientation',e=>{if(e.gamma==null)return;g0=g0??e.beta;ptr=1;F.point(cl(.4+e.gamma/60),cl(.5+(e.beta-g0)/50))});
+ loop(H,t=>{if(lit)F.ignite+=(1-F.ignite)*.028;const p=prog(H);F.push=p;if(!ptr){mx=.4+Math.sin(t*.3)*.2;my=.4+Math.sin(t*.5)*.25;F.point(mx,my)}F.frame(t);fg.style.opacity=cl((p-.45)/.5)**1.6;tx.style.opacity=cl(1-p*2.6);tx.style.transform=`scale(${1+p*.35})`;tx.style.visibility=p>.4?'hidden':''})}
+else{F.ignite=1;const d=()=>F.frame(4,1);d();addEventListener('resize',d);D.fonts&&D.fonts.ready.then(d)}
 // ---------- the dome
 const Dm=$('[data-dome]'),lb=$('[data-list]',Dm);let gl=0;try{gl=!!D.createElement('canvas').getContext('webgl')}catch(e){}
 if(gl){Dm.classList.add('can');const set=o=>{Dm.classList.toggle('is3d',o);lb.setAttribute('aria-pressed',!o);$('span',lb).textContent=o?'All projects':'Dome'};

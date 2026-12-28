@@ -37,8 +37,6 @@ ${d.canonical?`<link rel="canonical" href="${esc(d.canonical)}">`:''}
 <meta name="theme-color" content="#090A0D">
 <link rel="preload" href="${A('f/archivo-latin.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${A('site.css')}?${V}">
-<link rel="preconnect" href="https://use.typekit.net" crossorigin>
-<link rel="stylesheet" href="https://use.typekit.net/sxi3plr.css" media="print" onload="this.media='all'">
 ${d.ld.map(j=>`<script type="application/ld+json">${j.trim()}</script>`).join('\n')}
 <script>document.documentElement.className='js';window.LF={base:"${BASE}",v:"${V}"}</script>
 </head>
