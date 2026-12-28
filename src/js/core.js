@@ -64,7 +64,7 @@ if(!calm)$$('[data-mq]').forEach(m=>{const u=$('ul',m),set=[...u.children],sec=m
  m.addEventListener('pointerenter',e=>{over=e.pointerType!=='touch'});m.addEventListener('pointerleave',()=>over=0);
  m.addEventListener('pointerdown',e=>{if(e.button)return;drag=1;px=e.clientX;v=0});addEventListener('pointermove',e=>{if(!drag)return;const d=e.clientX-px;px=e.clientX;x-=d;v=cl(-d*60,-1400,1400)});const end=()=>drag=0;addEventListener('pointerup',end);addEventListener('pointercancel',end);m.addEventListener('dragstart',e=>e.preventDefault());
  m.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();x+=e.deltaX}},{passive:false});
- LF.loop(m,t=>{const dt=Math.min(.05,t-last);last=t;if(!w)return;const go=b.getAttribute('aria-pressed')==='true'?0:(small()?46:78)*(+m.dataset.mq||1)*(over?.35:1);sp+=(go-sp)*.06;if(!drag){x+=(sp+v)*dt;v*=.94}x=((x%w)+w)%w;u.style.transform=`translate3d(${-x.toFixed(2)}px,0,0)`})});
+ LF.loop(m,t=>{const dt=Math.min(.05,t-last);last=t;if(!w)return;const held=b.getAttribute('aria-pressed')==='true',f=dt*60,go=held?0:(small()?46:78)*(+m.dataset.mq||1)*(over?.35:1);sp+=(go-sp)*(1-(held?.88:.94)**f);if(!drag){x+=(sp+v)*dt;v*=(held?.75:.94)**f}x=((x%w)+w)%w;u.style.transform=`translate3d(${-x.toFixed(2)}px,0,0)`})});
 // ---------- share
 $$('[data-share]').forEach(b=>b.onclick=async()=>{const u=$('link[rel=canonical]');const url=u?u.href:location.href;try{if(navigator.share)await navigator.share({title:D.title,url});else{await navigator.clipboard.writeText(url);$('span',b).textContent='Link copied'}}catch(e){}});
 // ---------- sound: off until asked for. A low forge hum, a strike on key moments

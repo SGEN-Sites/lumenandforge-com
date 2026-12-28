@@ -16,7 +16,7 @@ const link=(h,txt='')=>{h=(h||'').trim();const t=norm(txt);
 const inline=h=>h.replace(/<a href="([^"]*)"([^>]*)>(.*?)<\/a>/g,(m,u,r,t)=>{const [x,d]=link(u.replace(/&amp;/g,'&'),t);return `<a href="${esc(x)}"${r}${d?' '+d:''}>${t}</a>`});
 const fix=h=>{for(const [p,a,b] of FIX)if((!p||p===C.path)&&h.includes(a)){h=h.split(a).join(b);C.fixed.push([C.path,a,b])}return h};
 const txt=h=>inline(fix(h));
-const glow=(h,plain)=>{let t=fix(h);t=CASE[strip(t)]?CASE[strip(t)].replace(/&/g,'&amp;'):t;if(plain||/<(?!br)/.test(t))return inline(t);const s=strip(t);const k=HILITE[s.toLowerCase()];
+const glow=(h,plain)=>{let t=fix(h).replace(/^\s*<strong>([^<]*)<\/strong>\s*$/,'$1');t=CASE[strip(t)]?CASE[strip(t)].replace(/&/g,'&amp;'):t;if(plain||/<(?!br)/.test(t))return inline(t);const s=strip(t);const k=HILITE[s.toLowerCase()];
  if(k&&t.toLowerCase().includes(k.toLowerCase())){const i=t.toLowerCase().indexOf(k.toLowerCase());return t.slice(0,i)+`<b>${t.slice(i,i+k.length)}</b>`+t.slice(i+k.length)}
  const w=t.split(' ');if(w.length<2)return t;let j=w.length-1;while(j>0&&(/^(it|in|on|us|you|we|up|go|to|of|and|&amp;|do|this|that|more|now|one|out|faq)$/i.test(w[j].replace(/[^\w&;]/g,''))||w[j].length<3))j--;if(/^(faq)$/i.test(w[w.length-1]))j=w.length-2;if(j<1&&w.length>1)j=w.length-1;if(w[j].includes('<br>')){const q=w[j].split('<br>');w[j]=q[0]+`<br><b>${q[1]}</b>`}else w[j]=`<b>${w[j]}</b>`;return w.join(' ')};
 const big=(u)=>{const m=media[u];return m.svg?`${BASE}/m/${m.n}.svg`:`${BASE}/m/${m.n}-${m.s[m.s.length-1]}.webp`};
