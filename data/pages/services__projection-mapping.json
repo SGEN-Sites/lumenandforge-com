@@ -173,7 +173,7 @@
           "k": [
            {
             "t": "g",
-            "id": "swiper-wrapper-97c1ac10572aa510fd",
+            "id": "swiper-wrapper-2a9d5598e9406ea4",
             "c": "swiper-wrapper",
             "k": [
              {
@@ -751,7 +751,7 @@
           "k": [
            {
             "t": "g",
-            "id": "swiper-wrapper-4e555ffa12d941d7",
+            "id": "swiper-wrapper-efcb348f8c54bba9",
             "c": "swiper-wrapper",
             "k": [
              {
@@ -947,7 +947,7 @@
           "k": [
            {
             "t": "g",
-            "id": "swiper-wrapper-d70d21a295ced271",
+            "id": "swiper-wrapper-191895f837f5dc610",
             "c": "swiper-wrapper",
             "k": [
              {
@@ -1709,6 +1709,7 @@
         "k": [
          {
           "t": "video",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/09/wvc-alt-music-540.mp4",
           "all": [],
           "poster": "/sites/sgen_lumenandforge_com/uploads/2026/04/pm_3.webp",
           "title": "Large Scale Projection Mapping",
@@ -1754,6 +1755,7 @@
         "k": [
          {
           "t": "video",
+          "src": "/sites/sgen_lumenandforge_com/uploads/2026/09/t-mobile-v2-f1-540-24fps.mp4",
           "all": [],
           "poster": "/sites/sgen_lumenandforge_com/uploads/2026/04/pm_3.webp",
           "title": "Auto-Calibration",
@@ -1839,7 +1841,7 @@
    },
    {
     "t": "sec",
-    "id": "comp_6b31bbd1003fd",
+    "id": "comp_6b31e55d93782",
     "c": "section",
     "k": [
      {
@@ -5417,7 +5419,7 @@
    },
    {
     "t": "sec",
-    "id": "comp_6b31bbd100411",
+    "id": "comp_6b31e55d93794",
     "c": "section",
     "k": [
      {

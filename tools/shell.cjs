@@ -23,7 +23,7 @@ const logoSvg=T.fs.readFileSync(T.P+'/static/a/l/LF_horizontal_white_orange-beam
 const splash=()=>{let n=0;return `<div class="splash" id="splash" hidden><div class="slogo"><div class="sbeam"></div>${logoSvg.replace('<svg ','<svg role="img" aria-label="Lumen &amp; Forge" ').replace(/<path /g,m=>{n++;return n<=3?'<path class="anv" ':n===4?'<path class="tip" ':m})}</div><button type="button" class="skip2">Skip</button></div><script>(function(){try{var s=document.getElementById('splash');if(!sessionStorage.lf&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash){s.hidden=false;document.documentElement.classList.add('sp')}sessionStorage.lf=1}catch(e){}})()</script>`};
 return (d,body,{PREVIEW,V})=>{const drop=/^robots$/;const contactPage=d.path==='/contact-us';
 const metas=d.meta.filter(m=>m[0]&&!drop.test(m[0])&&!/^theme-color$/.test(m[0])).map(([k,v])=>`<meta ${/^(og|article|fb|video):/.test(k)?'property':'name'}="${esc(k)}" content="${esc(v)}">`).join('\n');
-const live=(d.meta.find(m=>m[0]==='robots')||[])[1];const three=/data-(dome|picker|field)/.test(body);
+const live=(d.meta.find(m=>m[0]==='robots')||[])[1];const three=/data-(dome|picker)/.test(body);
 return `<!DOCTYPE html>
 <html lang="${d.lang||'en'}" class="nojs">
 <head>
@@ -54,7 +54,6 @@ ${contactPage?'':contact(d)}
 ${footer()}
 <div class="stick" id="stick"><a class="btn solid" href="#popup" data-popup><span>Book a Call</span></a></div>
 <dialog class="pop" id="popup" aria-labelledby="pop-t"><button type="button" class="x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><h4 id="pop-t">Send us a <b>message</b></h4>${form(T.getForm(),'p-')}</dialog>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ember" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%"><feColorMatrix in="SourceGraphic" type="matrix" values=".3 .55 .15 0 0 .3 .55 .15 0 0 .3 .55 .15 0 0 0 0 0 1 0" result="g"/><feComponentTransfer in="g" result="c"><feFuncR type="table" tableValues="0 .2 .5 .8 1"/><feFuncG type="table" tableValues="0 .2 .5 .8 1"/><feFuncB type="table" tableValues="0 .2 .5 .8 1"/></feComponentTransfer><feColorMatrix in="SourceGraphic" type="matrix" values=".5 .6 .1 0 .1 .18 .27 .05 0 .02 .04 .1 .02 0 0 2.1 -.35 -1.75 0 -.28" result="o"/><feMerge><feMergeNode in="c"/><feMergeNode in="o"/></feMerge></filter></svg>
-<script src="${A('core.js')}?${V}" defer></script>${d.path==='/'?`<script src="${A('home.js')}?${V}" defer></script>`:''}${three?`<script>window.LF.three="${A('three.js')}?${V}"</script>`:''}
+<script src="${A('core.js')}?${V}" defer></script>${d.path==='/'?`<script src="${A('home.js')}?${V}" defer></script>`:''}${/data-field/.test(body)?`<script src="${A('halo.js')}?${V}" defer></script>`:''}${three?`<script>window.LF.three="${A('three.js')}?${V}"</script>`:''}
 </body>
 </html>`}};

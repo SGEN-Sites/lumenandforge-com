@@ -23,7 +23,7 @@ const walk=()=>{
   const mk=o=>{if(!vis(e))o.x=1;return o};
   if(/^H[1-6]$/.test(T)){const h=clean(inl(e));const im=[...e.querySelectorAll('img')].map(img);return h?mk({t:'h',l:+T[1],h,id:e.id||undefined}):im[0]?mk(im[0]):null}
   if(T==='IMG')return mk(img(e));
-  if(T==='VIDEO'){const s=[...e.querySelectorAll('source')].map(s=>rel(s.getAttribute('src')||s.dataset.src||''));return mk({t:'video',src:rel(e.getAttribute('src')||e.dataset.src||'')||s[0],all:s,poster:rel(e.getAttribute('poster')||'')||undefined,bg:e.autoplay||undefined,title:e.title||e.getAttribute('aria-label')||undefined})}
+  if(T==='VIDEO'){const s=[...e.querySelectorAll('source')].map(s=>rel(s.getAttribute('src')||s.dataset.src||''));return mk({t:'video',src:rel(e.getAttribute('src')||e.dataset.src||e.dataset.src0||'')||s[0],all:s,poster:rel(e.getAttribute('poster')||'')||undefined,bg:e.autoplay||undefined,title:e.title||e.getAttribute('aria-label')||undefined})}
   if(T==='IFRAME'){const s=e.getAttribute('src')||e.dataset.src||'';if(/googletagmanager|recaptcha/.test(s))return null;return mk({t:'iframe',src:s,title:e.title||undefined})}
   if(T==='FORM')return mk({t:'form',id:e.dataset.form_id,name:e.dataset.form_name,fields:[...e.querySelectorAll('input:not([type=hidden]),textarea,select')].filter(f=>!/^(hp|hpc)$/.test(f.name)).map(f=>({n:f.name,y:f.type,r:f.required||undefined,l:clean((f.labels&&f.labels[0]?inl(f.labels[0]):'')||f.placeholder||''),o:f.tagName==='SELECT'?[...f.options].map(o=>o.textContent):undefined})),btn:[...e.querySelectorAll('button')].map(b=>clean(b.textContent)).filter(Boolean)});
   if(T==='TABLE')return mk({t:'table',rows:[...e.rows].map(r=>[...r.cells].map(c=>({h:clean(inl(c)),th:c.tagName==='TH'||undefined})))});
@@ -31,7 +31,7 @@ const walk=()=>{
   if(T==='P'||T==='BLOCKQUOTE'&&onlyInl(e)||T==='LABEL'){if(!e.querySelector('img,video,iframe')){const h=clean(inl(e));return h?mk({t:T==='BLOCKQUOTE'?'q':'p',h}):null}}
   if(T==='BUTTON'){const h=clean(inl(e));if(onlyInl(e))return h?mk({t:'btn',h}):null}
   if(T==='A'&&onlyInl(e)){const h=clean(inl(e));const a=e.getAttribute('aria-label');return h||a?mk({t:'a',href:rel(e.getAttribute('href')||''),h:h||undefined,aria:a||undefined,c:/btn/.test(e.className)?1:undefined,tg:e.target||undefined}):null}
-  if(T!=='A'&&onlyInl(e)&&e.childNodes.length){const h=clean(inl(e));if(h)return mk({t:'p',h,c:(e.className&&e.className.baseVal===undefined?e.className:'')||undefined})}
+  if(T!=='A'&&onlyInl(e)&&e.childNodes.length){const h=clean(inl(e));if(h)return mk({t:'p',h,c:(e.className&&e.className.baseVal===undefined?e.className:'')||undefined,bg:/(^| )show /.test(e.className+' ')?bgof(e):undefined})}
   const k=[];let run='';const fl=()=>{const h=clean(run);if(h)k.push({t:'p',h});run=''};
   for(const c of e.childNodes){if(c.nodeType===3){run+=esc(c.textContent.replace(/\s+/g,' '));continue}if(c.nodeType!==1)continue;
    if(/^(STRONG|B|EM|I|BR|U)$/.test(c.tagName)&&!c.querySelector('img')){run+=c.tagName==='BR'?'<br>':inl({childNodes:[c]});continue}
@@ -54,6 +54,8 @@ const walk=()=>{
  if(only.length)list=only.map(p=>O+p);else{list=[];for(const s of ['pages','blog']){const t=await (await fetch(`${O}/sitemaps/sitemap-${s}.xml`)).text();for(const m of t.matchAll(/<loc>([^<]+)/g))list.push(m[1])}fs.writeFileSync(P+'/data/sitemap.json',JSON.stringify(list,null,1));if(!process.env.ALL)list=list.filter(u=>!fs.existsSync(`${OUT}/${slug(u)}.json`))}
  const b=await chromium.launch({channel:'chrome'});const fail=[];let done=0;const t0=Date.now();
  const work=async()=>{const c=await b.newContext({viewport:{width:1440,height:900}});await c.route('**/*',r=>{const q=r.request(),u=q.url();return /image|media|font/.test(q.resourceType())||/googletag|analytics|recaptcha|vimeocdn|player\.vimeo|youtube|doubleclick|facebook/.test(u)?r.abort():r.continue()});const p=await c.newPage();
+  // the site takes src off clips that are not on screen, so note it as the page is read
+  await p.addInitScript(()=>new MutationObserver(()=>document.querySelectorAll('video[src]:not([data-src0])').forEach(v=>v.dataset.src0=v.getAttribute('src'))).observe(document,{childList:true,subtree:true}));
   while(list.length){const u=list.shift();try{const r=await p.goto(u,{waitUntil:'load',timeout:40000});if(r.status()!==200)throw Error('http '+r.status());await p.waitForTimeout(350);const d=await p.evaluate(walk);d.url=u;d.path=new URL(u).pathname;d.status=r.status();d.final=p.url();fs.writeFileSync(`${OUT}/${slug(u)}.json`,JSON.stringify(d,null,1));done++}catch(e){fail.push([u,String(e.message).slice(0,120)])}}
   await c.close()};
  await Promise.all([...Array(+n)].map(work));await b.close();console.log('saved',done,'failed',fail.length,Math.round((Date.now()-t0)/1000)+'s');fail.forEach(f=>console.log(f.join(' ')))

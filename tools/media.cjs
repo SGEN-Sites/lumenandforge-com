@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path'),sharp=require('sharp'),crypto=require('crypto');
 const P=path.join(__dirname,'..'),D=P+'/data/pages/',SRC=P+'/media-src',OUT=P+'/static/m';fs.mkdirSync(SRC,{recursive:true});fs.mkdirSync(OUT,{recursive:true});
 sharp.concurrency(2);const O='https://lumenandforge.com';const set=new Set();
-const walk=n=>{if(!n)return;if(n.t==='img'&&n.src)set.add(n.src);if(typeof n.bg==='string')set.add(n.bg);if(n.t==='ul'||n.t==='ol')return;(n.k||[]).forEach(walk)};
+const walk=n=>{if(!n)return;if(n.t==='img'&&n.src)set.add(n.src);if(n.t==='video'&&n.poster)set.add(n.poster);if(typeof n.bg==='string')set.add(n.bg);if(n.t==='ul'||n.t==='ol')return;(n.k||[]).forEach(walk)};
 for(const f of fs.readdirSync(D)){const d=JSON.parse(fs.readFileSync(D+f));walk(d.main);walk(d.pre)}
 const MAP=P+'/data/media.json';const map=fs.existsSync(MAP)?JSON.parse(fs.readFileSync(MAP)):{};const names=new Set(Object.values(map).map(m=>m.n));
 const list=[...set].filter(u=>!map[u]&&!u.startsWith('data:'));const fail=[];const t0=Date.now();

@@ -10,11 +10,6 @@
    "d": 1,
    "m": 1
   },
-  "/sites/sgen_lumenandforge_com/uploads/2026/04/6167438-hd_1920_1080_24fps.mp4": {
-   "n": "6167438-hd_1920_1080_24fps",
-   "d": 1,
-   "m": 1
-  },
   "/sites/sgen_lumenandforge_com/uploads/2026/09/don-julio-stratosphere-1080.mp4": {
    "n": "don-julio-stratosphere-1080",
    "d": 1,
@@ -34,29 +29,27 @@
    "n": "animation-storytelling-1080",
    "d": 1,
    "m": 1
+  },
+  "/sites/sgen_lumenandforge_com/uploads/2026/09/wvc-alt-music-540.mp4": {
+   "n": "wvc-alt-music-540",
+   "d": 1,
+   "m": 1
+  },
+  "/sites/sgen_lumenandforge_com/uploads/2026/09/t-mobile-v2-f1-540-24fps.mp4": {
+   "n": "t-mobile-v2-f1-540-24fps",
+   "d": 1,
+   "m": 1
   }
  },
  "emb": {
-  "v582736419": {
-   "t": "National Geographic Immersive Exhibit - Beneath the Blue - 3D Projection Mapping by Lumen and Forge",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v532047225": {
-   "t": "Lumen & Forge Services - Rendering and Design",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v859089191": {
-   "t": "L&F | The Dome: Miami 2020 | World's Largest Projection Dome | Highlights",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
   "v519746005": {
    "t": "World's Largest Projection Dome | Dome Atlanta 2021 | Superbowl Streaming Event | Lumen and Forge",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v582736419": {
+   "t": "National Geographic Immersive Exhibit - Beneath the Blue - 3D Projection Mapping by Lumen and Forge",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -67,20 +60,38 @@
    "w": 1280,
    "h": 720
   },
+  "v859089191": {
+   "t": "L&F | The Dome: Miami 2020 | World's Largest Projection Dome | Highlights",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v532047225": {
+   "t": "Lumen & Forge Services - Rendering and Design",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "yEGEdvVfC91M": {
+   "t": "Rendering & Design with Cinema 4D | Custom 3D Animation | Lumen and Forge",
+   "p": 1,
+   "w": 16,
+   "h": 9
+  },
   "v722753451": {
    "t": "From Rendering to Reality",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v859090750": {
-   "t": "L&F | Jeep | X Games 4D Immersive Dome | Highlights",
+  "v899337642": {
+   "t": "Lumen & Forge Times Square Dome | Pop Up Mob | Dominican Republic Ministry of Tourism",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v899337642": {
-   "t": "Lumen & Forge Times Square Dome | Pop Up Mob | Dominican Republic Ministry of Tourism",
+  "v859090750": {
+   "t": "L&F | Jeep | X Games 4D Immersive Dome | Highlights",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -115,20 +126,20 @@
    "w": 1280,
    "h": 720
   },
+  "v786087775": {
+   "t": "Lumen and Forge 2022 Highlights",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
   "v856940335": {
    "t": "L&F | The Tropicana | World's Largest Video Game Screen | Record Breaking Projection",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "yEGEdvVfC91M": {
-   "t": "Rendering & Design with Cinema 4D | Custom 3D Animation | Lumen and Forge",
-   "p": 1,
-   "w": 16,
-   "h": 9
-  },
-  "v786087775": {
-   "t": "Lumen and Forge 2022 Highlights",
+  "v856941435": {
+   "t": "L&F | St Marks Square at The Venetian | Holiday Projection Show",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -139,11 +150,17 @@
    "w": 1280,
    "h": 720
   },
-  "v856941435": {
-   "t": "L&F | St Marks Square at The Venetian | Holiday Projection Show",
+  "yusafTK-_R0Q": {
+   "t": "Birdly @ AREA15",
    "p": 1,
-   "w": 1280,
-   "h": 720
+   "w": 16,
+   "h": 9
+  },
+  "yN9DIkqvmIe4": {
+   "t": "LIANGJIANG MASTERPLAN, CHONGQING, CHINA",
+   "p": 1,
+   "w": 16,
+   "h": 9
   },
   "v599892510": {
    "t": "Content Production Process",
@@ -163,26 +180,38 @@
    "w": 1280,
    "h": 720
   },
-  "v832382880": {
-   "t": "NIKE | All-Star Week - Salt Lake City 2023",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
   "v397550735": {
    "t": "World's Largest Dome and Projection Mapping | Miami Dome Recap |  Lumen and Forge",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "yN9DIkqvmIe4": {
-   "t": "LIANGJIANG MASTERPLAN, CHONGQING, CHINA",
+  "v832382880": {
+   "t": "NIKE | All-Star Week - Salt Lake City 2023",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v766224095": {
+   "t": "rendering-design-inflatable-dome-animation_1920x1080_ddv-2_scale_1x_dtv-3",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "yHkNncqTQeEw": {
+   "t": "IKEA Workspaces by Motion Mapping",
    "p": 1,
    "w": 16,
    "h": 9
   },
-  "v766224095": {
-   "t": "rendering-design-inflatable-dome-animation_1920x1080_ddv-2_scale_1x_dtv-3",
+  "yC0b25bcEC5Y": {
+   "t": "Store Tour Review: Adidas LDN Oxford Street Flagship #TiffanysRetailPatrol",
+   "p": 1,
+   "w": 16,
+   "h": 9
+  },
+  "v763549582": {
+   "t": "xpot-montage-vegetables-content-notext_1_1_scale_1x_alq-13",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -199,14 +228,14 @@
    "w": 1280,
    "h": 720
   },
-  "v763549582": {
-   "t": "xpot-montage-vegetables-content-notext_1_1_scale_1x_alq-13",
+  "y0pA6IvOQKuQ": {
+   "t": "Which 360 Camera Should You Buy In 2024?",
    "p": 1,
-   "w": 1280,
-   "h": 720
+   "w": 16,
+   "h": 9
   },
-  "yusafTK-_R0Q": {
-   "t": "Birdly @ AREA15",
+  "yRHejHmUZR_U": {
+   "t": "360 Video Shooting Tips: 10 Things You NEED to Know",
    "p": 1,
    "w": 16,
    "h": 9
@@ -216,12 +245,6 @@
    "p": 1,
    "w": 1280,
    "h": 720
-  },
-  "y0pA6IvOQKuQ": {
-   "t": "Which 360 Camera Should You Buy In 2024?",
-   "p": 1,
-   "w": 16,
-   "h": 9
   },
   "v790216577": {
    "t": "Immersive 4K Projection Mapping for Toyota's National Dealer Meeting | Lumen & Forge at Mandalay Bay",
@@ -253,11 +276,11 @@
    "w": 1280,
    "h": 720
   },
-  "yHkNncqTQeEw": {
-   "t": "IKEA Workspaces by Motion Mapping",
+  "v777475719": {
+   "t": "timelapse-geodesic-dome_scale_1x_alq-13",
    "p": 1,
-   "w": 16,
-   "h": 9
+   "w": 1280,
+   "h": 720
   },
   "v828478618": {
    "t": "Nike | All-Star Week | Behind The Scenes",
@@ -265,44 +288,8 @@
    "w": 1280,
    "h": 720
   },
-  "v777475719": {
-   "t": "timelapse-geodesic-dome_scale_1x_alq-13",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "yC0b25bcEC5Y": {
-   "t": "Store Tour Review: Adidas LDN Oxford Street Flagship #TiffanysRetailPatrol",
-   "p": 1,
-   "w": 16,
-   "h": 9
-  },
   "v830375667": {
    "t": "sam-adams-website-longer-loop",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v1045871762": {
-   "t": "Capital One 6s Loop",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "yRHejHmUZR_U": {
-   "t": "360 Video Shooting Tips: 10 Things You NEED to Know",
-   "p": 1,
-   "w": 16,
-   "h": 9
-  },
-  "v1047645756": {
-   "t": "League of Legends 6s Loop",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v855462420": {
-   "t": "L&F | Jeep | X Games 4D Immersive Dome | BTS",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -313,20 +300,32 @@
    "w": 16,
    "h": 9
   },
-  "v1045146285": {
-   "t": "Jeep 6 seconds",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
   "y_SFAf1XJM0Y": {
    "t": "Star Wars Empire State Building Takeover",
    "p": 1,
    "w": 16,
    "h": 9
   },
-  "v855464433": {
-   "t": "L&F | Big Sur | Immersive Private Party",
+  "v1045871762": {
+   "t": "Capital One 6s Loop",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v1047645756": {
+   "t": "League of Legends 6s Loop",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v1045146285": {
+   "t": "Jeep 6 seconds",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v855462420": {
+   "t": "L&F | Jeep | X Games 4D Immersive Dome | BTS",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -337,14 +336,14 @@
    "w": 1280,
    "h": 720
   },
-  "v1047645344": {
-   "t": "Bitmain 6s Loop",
+  "v855464433": {
+   "t": "L&F | Big Sur | Immersive Private Party",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v527621841": {
-   "t": "Building Projection Mapping | Chanukah Celebration at the Chabad of Summerlin | Lumen & Forge",
+  "v1047645344": {
+   "t": "Bitmain 6s Loop",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -355,14 +354,14 @@
    "w": 1280,
    "h": 720
   },
-  "v877636751": {
-   "t": "Don Julio 1942 - Stratosphere Projection - 10.22.23",
+  "v527621841": {
+   "t": "Building Projection Mapping | Chanukah Celebration at the Chabad of Summerlin | Lumen & Forge",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v1046561189": {
-   "t": "Urban Seed Gala 6s Loop",
+  "v877636751": {
+   "t": "Don Julio 1942 - Stratosphere Projection - 10.22.23",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -373,8 +372,14 @@
    "w": 1280,
    "h": 720
   },
-  "v859090561": {
-   "t": "L&F | National Geographic | Underwater Immersive Exhibit | Highlights",
+  "v579602547": {
+   "t": "HP Dome Toronto | An Immersive Event for Awareness | Lumen and Forge",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v1046561189": {
+   "t": "Urban Seed Gala 6s Loop",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -391,8 +396,8 @@
    "w": 1280,
    "h": 720
   },
-  "v579602547": {
-   "t": "HP Dome Toronto | An Immersive Event for Awareness | Lumen and Forge",
+  "v859090561": {
+   "t": "L&F | National Geographic | Underwater Immersive Exhibit | Highlights",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -409,8 +414,8 @@
    "w": 1280,
    "h": 720
   },
-  "v1052071976": {
-   "t": "Mastercard F1 Stratosphere 6s Loop",
+  "v371053033": {
+   "t": "Interactive Children's Museum | WildChild Interactive Projection Space | Lumen and Forge",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -421,32 +426,8 @@
    "w": 1280,
    "h": 720
   },
-  "v371053033": {
-   "t": "Interactive Children's Museum | WildChild Interactive Projection Space | Lumen and Forge",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v1047645930": {
-   "t": "Picnic in the Alley 6s Loop",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v859098523": {
-   "t": "L&F | Nike | Air Jordan | All-Star Week 2023 | Salt Lake City | BTS",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v1047646189": {
-   "t": "Worldmark By Wyndham Projection Mural 6 Sec Loop",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v366322315": {
-   "t": "Projection Mapping | Picnic In The Alley Las Vegas | Lumen and Forge",
+  "v1052071976": {
+   "t": "Mastercard F1 Stratosphere 6s Loop",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -457,14 +438,32 @@
    "w": 1280,
    "h": 720
   },
-  "v1062261053": {
-   "t": "aquatech-short-10s-version",
+  "v859098523": {
+   "t": "L&F | Nike | Air Jordan | All-Star Week 2023 | Salt Lake City | BTS",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v1047646005": {
-   "t": "Samuel Adams Air & Apres 6s Loop",
+  "v1047645930": {
+   "t": "Picnic in the Alley 6s Loop",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v366322315": {
+   "t": "Projection Mapping | Picnic In The Alley Las Vegas | Lumen and Forge",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v1047646189": {
+   "t": "Worldmark By Wyndham Projection Mural 6 Sec Loop",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v1062261053": {
+   "t": "aquatech-short-10s-version",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -475,8 +474,8 @@
    "w": 1280,
    "h": 720
   },
-  "v925639749": {
-   "t": "Texas Tech Centennial Celebration",
+  "v1047646005": {
+   "t": "Samuel Adams Air & Apres 6s Loop",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -493,6 +492,12 @@
    "w": 1280,
    "h": 720
   },
+  "v925639749": {
+   "t": "Texas Tech Centennial Celebration",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
   "v1047649240": {
    "t": "Venetian St Marks Square 6s Loop",
    "p": 1,
@@ -505,8 +510,8 @@
    "w": 1280,
    "h": 720
   },
-  "v1040185826": {
-   "t": "Travis Scott | Cactus Jack at ComplexCon 2024",
+  "v1048698311": {
+   "t": "X Pot Las Vegas Venetian Restaurant 6s Loop",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -523,26 +528,20 @@
    "w": 1280,
    "h": 720
   },
-  "v1048698311": {
-   "t": "X Pot Las Vegas Venetian Restaurant 6s Loop",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
   "v1047645447": {
    "t": "Diageo Don Julio Stratosphere 6s Loop",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v729279765": {
-   "t": "Tropicana Website homepage",
+  "v1040185826": {
+   "t": "Travis Scott | Cactus Jack at ComplexCon 2024",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v1044522318": {
-   "t": "Miami Dome 6 Sec Loop",
+  "v729279765": {
+   "t": "Tropicana Website homepage",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -559,11 +558,23 @@
    "w": 1280,
    "h": 720
   },
+  "v1044522318": {
+   "t": "Miami Dome 6 Sec Loop",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
   "v855447831": {
    "t": "L&F | The Dome: Miami 2020 | World's Largest Projection Dome | BTS",
    "p": 1,
    "w": 1280,
    "h": 720
+  },
+  "y0-MSKsGle2I": {
+   "t": "We Are Collider | Riot Games | Arcane Global Experiential Launch",
+   "p": 1,
+   "w": 16,
+   "h": 9
   },
   "v1052467998": {
    "t": "Full Service 3D Animation Studio",
@@ -577,14 +588,14 @@
    "w": 1280,
    "h": 720
   },
-  "v1049144530": {
-   "t": "3D Video Renders",
+  "v1052468023": {
+   "t": "Dome Master Content",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v1052468023": {
-   "t": "Dome Master Content",
+  "v1049144530": {
+   "t": "3D Video Renders",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -601,11 +612,11 @@
    "w": 1280,
    "h": 720
   },
-  "y0-MSKsGle2I": {
-   "t": "We Are Collider | Riot Games | Arcane Global Experiential Launch",
+  "v763543936": {
+   "t": "xpot-birds-content-loop_scale_1x_alq-13",
    "p": 1,
-   "w": 16,
-   "h": 9
+   "w": 1280,
+   "h": 720
   },
   "v766289502": {
    "t": "xpot-set-table_2.00x_3840x2160_alq-12",
@@ -619,20 +630,8 @@
    "w": 1280,
    "h": 720
   },
-  "v763543936": {
-   "t": "xpot-birds-content-loop_scale_1x_alq-13",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
   "v813667012": {
    "t": "Meta at The Latin Grammys | Immersive VR Experience | Lumen and Forge",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v713028368": {
-   "t": "The Power of Custom Animated Content | Lumen and Forge Demo Reel",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -643,14 +642,14 @@
    "w": 1280,
    "h": 720
   },
-  "v1047747515": {
-   "t": "Melt Bear to Show_colored",
+  "v713028368": {
+   "t": "The Power of Custom Animated Content | Lumen and Forge Demo Reel",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "v1047750708": {
-   "t": "rendering-design-capabilities-branded-dome-loop",
+  "v1047747515": {
+   "t": "Melt Bear to Show_colored",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -661,11 +660,29 @@
    "w": 1280,
    "h": 720
   },
+  "v1047750708": {
+   "t": "rendering-design-capabilities-branded-dome-loop",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
+  "v770072428": {
+   "t": "teddy-loop",
+   "p": 1,
+   "w": 1280,
+   "h": 720
+  },
   "v937978489": {
    "t": "Projection Domes | Immersive Projection Dome | Lumen and Forge",
    "p": 1,
    "w": 1280,
    "h": 720
+  },
+  "yOMiedGYW4lA": {
+   "t": "The Dome: Miami Recap | Record Breaking Projection Mapping | Lumen and Forge",
+   "p": 1,
+   "w": 16,
+   "h": 9
   },
   "v841383290": {
    "t": "timelapse-inflatable-dome_scale_1x_alq-12",
@@ -675,12 +692,6 @@
   },
   "v855188050": {
    "t": "Dome Highlights | Immersive Projection Dome | Lumen and Forge",
-   "p": 1,
-   "w": 1280,
-   "h": 720
-  },
-  "v770072428": {
-   "t": "teddy-loop",
    "p": 1,
    "w": 1280,
    "h": 720
@@ -697,20 +708,14 @@
    "w": 1280,
    "h": 720
   },
-  "v849642846": {
-   "t": "simple-beach-animation-scene",
+  "v849640057": {
+   "t": "racing-car-neon-animation",
    "p": 1,
    "w": 1280,
    "h": 720
   },
-  "yOMiedGYW4lA": {
-   "t": "The Dome: Miami Recap | Record Breaking Projection Mapping | Lumen and Forge",
-   "p": 1,
-   "w": 16,
-   "h": 9
-  },
-  "v849640057": {
-   "t": "racing-car-neon-animation",
+  "v849642846": {
+   "t": "simple-beach-animation-scene",
    "p": 1,
    "w": 1280,
    "h": 720

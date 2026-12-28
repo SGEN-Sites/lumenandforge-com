@@ -63,9 +63,9 @@ const one=(n,o={})=>{switch(n.t){
  default:return comp(n,o)||n.k.map(k=>one(k,o)).join('')}};
 const shape=n=>leaves(n).slice(0,2).map(l=>l.t).join();
 const comp=(n,o={})=>{
- if(cls(n,/marquee-track/)){const t=uniq(find(n,q=>q.t==='p'&&!/^\|$/.test(q.h)),q=>norm(q.h));return `<ul class="terms">${t.map(q=>`<li>${txt(q.h)}</li>`).join('')}</ul>`}
+ if(cls(n,/marquee-track/)){const t=uniq(find(n,q=>q.t==='p'&&!/^\|$/.test(q.h)),q=>norm(q.h));return `<div class="mq" data-mq><ul class="terms">${t.map(q=>`<li>${txt(q.h)}</li>`).join('')}</ul></div>`}
  if(cls(n,/airbnb-carousel-track/))return caps(n);
- if(cls(n,/pk3-track|carousel-track/)){return walls(projectsIn(n))}
+ if(cls(n,/pk3-track|carousel-track/)){const p=projectsIn(n),k=p.map(x=>x.href).join();const R=C.rows=C.rows||{};R[k]=R[k]||n.c;return walls(R[k]===n.c?p:[])}// the original repeats the row as thumbnails
  if(cls(n,/gallery-items/)){return gallery(find(n,q=>q.t==='img'),'reel')}
  if(cls(n,/\bsg-accordion\b/)&&!cls(n,/item|header|collapse|body/)){return faq(n.k.map(i=>{const b=find(i,q=>q.t==='btn')[0];const h=find(i,q=>q.t==='h')[0];const body=i.k.filter(k=>k!==b&&k.t!=='btn');return {q:(b||h||{}).h||'',l:0,a:body.map(k=>one(k,{plain:1})).join('')}}).filter(i=>i.q))}
  if(cls(n,/bulkpage-faq\b/)&&n.t==='sec'){const h=n.k.filter(k=>k.t==='h').map(k=>one(k)).join('');return h+faq(n.k.filter(k=>cls(k,/faq-item/)).map(i=>({q:i.k[0].h,l:i.k[0].l,a:i.k.slice(1).map(k=>one(k)).join('')})))}
@@ -77,20 +77,23 @@ const comp=(n,o={})=>{
  if(bgk.length&&bgk.length===n.k.length)return `<div class="panels">${n.k.map(panel).join('')}</div>`;
  // three or more alike blocks become a grid of cards
  const g=n.k.filter(k=>!leaf(k));
- if(n.k.length>=3&&g.length===n.k.length&&new Set(g.map(shape)).size<=2&&g.every(k=>leaves(k).length<=14&&leaves(k).length>=2)&&g.every(k=>leaves(k).reduce((x,l)=>x+strip(l.h||JSON.stringify(l.k||'')).length,0)<520))return `<div class="cards n${n.k.length}">${g.map(k=>`<div class="card">${k.k.map(q=>one(q,{plain:1,k:'glass'})).join('')}</div>`).join('')}</div>`;
- if(n.k.length>=4&&n.k.every(k=>k.t==='p'&&/show/.test(k.c||'')))return `<ul class="terms cols">${n.k.map(k=>`<li>${txt(k.h)}</li>`).join('')}</ul>`;
+ if(n.k.length>=3&&g.length===n.k.length&&!g.some(k=>find(k,q=>typeof q.bg==='string'&&find(q,z=>z.t==='h').length).length)&&new Set(g.map(shape)).size<=2&&g.every(k=>leaves(k).length<=14&&leaves(k).length>=2)&&g.every(k=>leaves(k).reduce((x,l)=>x+strip(l.h||JSON.stringify(l.k||'')).length,0)<520))return `<div class="cards n${n.k.length}">${g.map(k=>`<div class="card">${k.k.map(q=>one(q,{plain:1,k:'glass'})).join('')}</div>`).join('')}</div>`;
+ if(n.k.length>=4&&n.k.every(k=>k.t==='p'&&/show/.test(k.c||''))&&n.k.every(k=>media[k.bg]))return `<div class="mq phs" data-mq=".62"><ul>${n.k.map(k=>`<li${/logo/.test(k.bg)?' class="lgo"':''}>${pic(k.bg,'',{sizes:'(max-width:820px) 270px, 400px'})}<span>${txt(k.h)}</span></li>`).join('')}</ul></div>`;
+ if(n.k.length>=4&&n.k.every(k=>k.t==='p'&&/show/.test(k.c||'')))return `<div class="mq" data-mq><ul class="terms cols">${n.k.map(k=>`<li>${txt(k.h)}</li>`).join('')}</ul></div>`;
  return ''};
 const panel=k=>{const h=find(k,q=>q.t==='h')[0];const rest=leaves(k).filter(q=>q!==h);const ct=rest.filter(isCta),tx=rest.filter(q=>!isCta(q));return `<article class="panel">${pic(k.bg,'',{sizes:'(max-width:820px) 100vw, 50vw',cls:'bw'})}<div class="pin2">${ico(iconFor(strip(h.h)))}<div>${`<h${h.l}>${glow(h.h,1)}</h${h.l}>`}${tx.map(q=>one(q)).join('')}<div class="row">${ct.map((q,i)=>{const [t,u]=ctaOf(q);return btn(t,u,i===ct.length-1?'solid':'glass')}).join('')}</div></div></div></article>`};
+// a silent loop: its real still first, plays only on screen, with a pause button
+const clip=m=>{const v=video.vids[m.src],s=media[m.poster]?small(m.poster,960):'';return v?`<video data-bgv="${BASE}/v/${v.n}.mp4"${v.m?` data-bgvm="${BASE}/v/${v.n}-m.mp4"`:''} muted loop playsinline preload="none"${s?` poster="${s}"`:''} aria-label="${esc(m.title||'')}"></video><button type="button" class="vp" aria-pressed="false" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/><path d="M9 6l9 6-9 6z"/></svg></button>`:s?pic(m.poster,m.title||'',{cls:'bw'}):''};
 // capability cards: picture, one title, the first sentence, the rest one tap away
-const caps=n=>`<div class="caps">${uniq(n.k.filter(k=>!leaf(k)),k=>norm((find(k,q=>q.t==='h')[0]||{}).h||Math.random())).map((k,i)=>{const L=leaves(k),h=L.find(q=>q.t==='h');if(!h)return '';const m=L.find(q=>q.t==='img'||q.t==='iframe');let r=L.filter(q=>q!==h&&q!==m&&!(q.t==='h'&&norm(q.h)===norm(h.h)));const v=m&&m.t==='iframe'?vid(m.src):0;const hl=r.length&&find(n,q=>0);
- return `<article class="capc"><div class="ci">${m&&m.t==='img'&&media[m.src]?pic(m.src,m.alt,{sizes:'(max-width:820px) 92vw, 420px',cls:'bw'}):v?player(m):''}</div><div class="cb">${ico(iconFor(strip(h.h)))}<h${h.l}>${txt(h.h)}</h${h.l}>${r.length?fold(r):''}</div></article>`}).join('')}</div>`;
+const caps=n=>`<div class="caps">${uniq(n.k.filter(k=>!leaf(k)),k=>norm((find(k,q=>q.t==='h')[0]||{}).h||Math.random())).map((k,i)=>{const L=leaves(k),h=L.find(q=>q.t==='h');if(!h)return '';const m=L.find(q=>q.t==='img'||q.t==='iframe'||(q.t==='video'&&q.poster));let r=L.filter(q=>q!==h&&q!==m&&!(q.t==='h'&&norm(q.h)===norm(h.h)));const v=m&&m.t==='iframe'?vid(m.src):0;const hl=r.length&&find(n,q=>0);
+ return `<article class="capc"><div class="ci">${m&&m.t==='img'&&media[m.src]?pic(m.src,m.alt,{sizes:'(max-width:820px) 92vw, 420px',cls:'bw'}):m&&m.t==='video'?clip(m):v?player(m):''}</div><div class="cb">${ico(iconFor(strip(h.h)))}<h${h.l}>${txt(h.h)}</h${h.l}>${r.length?fold(r):''}</div></article>`}).join('')}</div>`;
 const fold=r=>{const f=r[0];const s=f.t==='p'?fix(f.h):'';const m=s&&!/<a[^>]*>[^<]*$/.test(s.slice(0,(s.match(/^.{40,}?[.!?](?=\s)/)||[''])[0].length))?s.match(/^(.{40,}?[.!?])\s+([\s\S]+)$/):null;const bal=m&&(m[1].match(/<\w/g)||[]).length===(m[1].match(/<\//g)||[]).length;
  if(bal)return `<p>${inline(m[1])}</p><details class="fold"><summary><span class="mo">More</span><span class="le">Less</span></summary><p>${inline(m[2])}</p>${r.slice(1).map(q=>one(q)).join('')}</details>`;if(r.length>1)return one(r[0])+`<details class="fold"><summary><span class="mo">More</span><span class="le">Less</span></summary>${r.slice(1).map(q=>one(q)).join('')}</details>`;return one(r[0])};
 // the size pickers, now a live dome to scale. Sizes, words and renders are the live ones
 const picker=n=>{const mega=cls(n,/mega/);const bs=find(n,q=>q.t==='btn'),h=find(n,q=>q.t==='h')[0],im=find(n,q=>q.t==='img')[0],ct=find(n,q=>q.t==='a')[0];const imgs=C.sizes[mega?1:0];const li=(C.sizeLists.find(l=>parseInt(strip(l.k[0].h))===parseInt(bs[0].h))||{k:[]}).k;
  return `<div class="picker" data-picker="${mega?'air':'geo'}"><div class="stage"><canvas aria-hidden="true"></canvas><p class="read" aria-live="polite">${bs[0].h}</p><figure class="render">${bs.map((b,i)=>{const u=imgs[i]||im.src;return media[u]?pic(u,strip(b.h)+(mega?' inflatable projection dome':' projection dome'),{sizes:'320px',cls:i?'':'on'}):''}).join('')}</figure></div><div class="sizes">${`<h${h.l}>${txt(h.h)}</h${h.l}>`}<ul>${bs.map((b,i)=>{const ft=parseInt(b.h);return `<li><button type="button" data-ft="${ft}" aria-pressed="${i?'false':'true'}"><strong>${b.h}</strong><span>${li[i]?strip(li[i].h).replace(/^\d+ ft\s*/,''):''}</span></button></li>`}).join('')}</ul>${btn(ct.h,ct.href,'solid')}</div></div>`};
 // ---------------------------------------------------------------- sections
-const WIDE=/class="(walls|reel|sheet|panels|caps|cards|picker|links|posts|faq|terms|tb|map)/;
+const WIDE=/class="(mq|walls|reel|sheet|panels|caps|cards|picker|links|posts|faq|terms|tb|map)/;
 const part=(nodes)=>{// split a run of nodes into rows, one row per heading
  const rows=[];let r=null;const push=(n)=>{const k=n.t==='h';if(k&&(!r||r.b.length)){r={h:[],b:[]};rows.push(r)}if(!r){r={h:[],b:[]};rows.push(r)}if(k)r.h.push(n);else r.b.push(n)};
  const w=n=>{if(leaf(n)){push(n);return}const c=comp(n);if(c){push({t:'raw',html:c});return}n.k.forEach(w)};nodes.forEach(w);return rows};
@@ -101,22 +104,23 @@ const rowsHtml=(rows)=>rows.map(r=>{const seen=new Set();const hs=r.h.filter(h=>
  return (hs||copy?`<div class="split${!copy?' solo':''}${!hs?' nohead':''}"><div class="sh">${hs}</div>${copy?`<div class="cp">${copy}</div>`:''}</div>`:'')+wide.join('')}).join('');
 const sect=(inner,{id='',tone='',cl=''}={})=>`<section${id?` id="${id}"`:''} class="s ${tone} ${cl}"><div class="in">${inner}</div></section>`;
 const crumbs=n=>`<nav class="crumbs" aria-label="Breadcrumb"><ol>${n.k.map(i=>`<li>${txt(i.h.replace(/^\/\s*/,''))}</li>`).join('')}</ol></nav>`;
-const lamp=(u,alt,cl='')=>`<div class="lamp ${cl}" data-lamp>${pic(u,alt,{eager:1,cls:'cold'})}<div class="hot" aria-hidden="true">${pic(u,'',{eager:1})}</div><i class="cone" aria-hidden="true"></i></div>`;
+const FIELD='<div class="field" data-field data-embers aria-hidden="true"></div>';
+const lamp=(u,alt,cl='')=>`<div class="lamp ${cl}">${pic(u,alt,{eager:1})}</div>`;
 const hero=(sec,img,{extra='',alt='',cl='',icon='',media:md=''}={})=>{const cr=find(sec,q=>q.t==='ol')[0];const L=leaves(sec).filter(q=>q!==cr&&!(q.t==='img')&&!(q.t==='p'&&/marquee|^sep/.test(q.c||'')));const ct=L.filter(isCta),re=L.filter(q=>!isCta(q));const mq=find(sec,q=>cls(q,/marquee-track/))[0];
- return `<section class="hero2 ${cl}" id="top">${md||(img?lamp(img,alt):'<div class="field" data-field></div>')}<div class="ht">${cr?crumbs(cr):''}${icon?ico(icon):''}${re.map(q=>one(q)).join('')}${ct.length?`<div class="row">${ct.map((q,i)=>{const [t,u]=ctaOf(q);return btn(t,u,i===ct.length-1?'solid':'glass')}).join('')}</div>`:''}${extra}</div>${mq?`<div class="hm">${comp(mq)}</div>`:''}</section>`};
+ return `<section class="hero2 ${cl}" id="top">${md||(img?lamp(img,alt):FIELD)}<div class="ht">${cr?crumbs(cr):''}${icon?ico(icon):''}${re.map(q=>one(q)).join('')}${ct.length?`<div class="row">${ct.map((q,i)=>{const [t,u]=ctaOf(q);return btn(t,u,i===ct.length-1?'solid':'glass')}).join('')}</div>`:''}${extra}</div>${mq?`<div class="hm">${comp(mq)}</div>`:''}</section>`};
 const secs=d=>{let k=d.m.k||[];while(k.length===1&&!leaf(k[0])&&!/lg-8/.test(k[0].c||''))k=k[0].k;return k};
-const tones=['w','','w q',''];
-const tpl=(d,o={})=>{const S=secs(d);const heroImg=o.img;let i=0;const out=[];S.forEach((s,k)=>{if(k===0){out.push(hero(s,heroImg,o));return}
-  if(leaf(s)){if(isCta(s)){const [t,u]=ctaOf(s);out.push(`<div class="mid">${btn(t,u,'solid')}</div>`)}else out.push(sect(rowsHtml(part([s])),{id:C.ids[k],tone:tones[i++%4]}));return}
+const tones=['','w','w',''];// pairs, so a page changes between black and white as few times as possible
+const tpl=(d,o={})=>{const S=secs(d);const heroImg=o.img;let i=0,lastT='';const out=[];const tone=(k,inner)=>{if(/class="(walls|panels|reel)/.test(inner))return lastT='';const nx=S[k+1];if(!lastT&&nx&&!leaf(nx)&&(cls(nx,/track/)||/class="walls/.test(rowsHtml(part([nx])))))return lastT='';return lastT=tones[i++%4]};S.forEach((s,k)=>{if(k===0){out.push(hero(s,heroImg,o));return}
+  if(leaf(s)){if(isCta(s)){const [t,u]=ctaOf(s);out.push(`<div class="mid">${btn(t,u,'solid')}</div>`)}else out.push(sect(rowsHtml(part([s])),{id:C.ids[k],tone:tone(k,'')}));return}
   if(s.t==='sec'&&typeof s.bg==='string'&&!s.k.length)return;
   const isF=cls(s,/faq/);const track=cls(s,/track/);if(track){out.push(`<div class="s bleed" id="${C.ids[k]||''}">${comp(s)}</div>`);return}
   if(isF){const items=part(s.k);const acc=items.map(r=>r);out.push(faqSec(s,C.ids[k]));return}
   let inner=rowsHtml(part([s]));if(!inner.trim())return;if(/^<div class="picker/.test(inner)){out.push(`<section class="s bleed"${C.ids[k]?` id="${C.ids[k]}"`:''}><div class="in">${inner}</div></section>`);return}const bg=typeof s.bg==='string'&&media[s.bg]?s.bg:0;
-  out.push(sect(inner,{id:C.ids[k],tone:/class="(walls|panels|reel)/.test(inner)?'':tones[i++%4]}))});return out.join('\n')};
+  out.push(sect(inner,{id:C.ids[k],tone:tone(k,inner)}))});return out.join('\n')};
 const faqSec=(s,id)=>{const h=find(s,q=>q.t==='h');const ac=find(s,q=>cls(q,/\bsg-accordion\b/)&&!cls(q,/item|header|collapse|body/))[0];if(!ac)return sect(rowsHtml(part([s])),{id});const inA=new Set(leaves(ac));const L=leaves(s).filter(q=>!inA.has(q));const i=L.findIndex((q,k)=>k&&q.t==='h');const a=L.slice(0,i<0?1:i),b=i<0?L.slice(1):L.slice(i);
  return `<section class="s fq"${id?` id="${id}"`:''}><div class="in fqg"><div class="fql"><div class="sh">${a.map(q=>one(q)).join('')}</div>${b.length?`<div class="ask">${b.map(q=>one(q,{plain:1})).join('')}</div>`:''}</div>${comp(ac)}</div></section>`};
 Object.assign(module.exports,{});
-const T={BASE,A,ico,pic,small,big,link,txt,glow,one,comp,leaves,leaf,find,strip,norm,isCta,ctaOf,btn,projectsIn,walls,gallery,player,vid,video,media,sect,part,rowsHtml,crumbs,lamp,hero,secs,tpl,faqSec,picker,panel,caps,list,cls,uniq,esc,iconFor,postCard,LV,P,fs,prune,get C(){return C}};
+const T={BASE,A,ico,pic,small,big,link,txt,glow,one,comp,leaves,leaf,find,strip,norm,isCta,ctaOf,btn,projectsIn,walls,gallery,player,vid,video,media,sect,part,rowsHtml,crumbs,lamp,FIELD,hero,secs,tpl,faqSec,picker,panel,caps,list,cls,uniq,esc,iconFor,postCard,LV,P,fs,prune,get C(){return C}};
 const pages=require('./pages.cjs')(T),shell=require('./shell.cjs')(T);
 // ---------------------------------------------------------------- build
 const all=load();fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT,{recursive:true});
@@ -140,5 +144,5 @@ fs.writeFileSync(P+'/data/build-report.json',JSON.stringify({fixed:uniq(report.f
 console.log('pages',all.length,'fixes',uniq(report.fixed,x=>x.join('|')).length,'missing media',uniq(report.miss,x=>x).length);
 // ---------------------------------------------------------------- styles and scripts
 const es=require('esbuild');const min=(f,l)=>es.transformSync(fs.readFileSync(P+'/src/'+f,'utf8'),{loader:l,minify:true}).code;
-fs.writeFileSync(OUT+'/a/site.css',min('site.css','css'));fs.writeFileSync(OUT+'/a/core.js',min('js/core.js','js'));fs.writeFileSync(OUT+'/a/home.js',es.transformSync(fs.readFileSync(P+'/src/js/halo.js','utf8')+fs.readFileSync(P+'/src/js/home.js','utf8'),{minify:true}).code);fs.writeFileSync(OUT+'/a/three.js',fs.readFileSync(P+'/src/vendor/three.min.js','utf8')+'\n'+min('js/rooms.js','js'));
+fs.writeFileSync(OUT+'/a/site.css',min('site.css','css'));fs.writeFileSync(OUT+'/a/core.js',min('js/core.js','js'));fs.writeFileSync(OUT+'/a/halo.js',min('js/halo.js','js'));fs.writeFileSync(OUT+'/a/home.js',es.transformSync(fs.readFileSync(P+'/src/js/halo.js','utf8')+fs.readFileSync(P+'/src/js/home.js','utf8'),{minify:true}).code);fs.writeFileSync(OUT+'/a/three.js',fs.readFileSync(P+'/src/vendor/three.min.js','utf8')+'\n'+min('js/rooms.js','js'));
 if(PREVIEW)fs.writeFileSync(OUT+'/robots.txt','# Preview: every page carries noindex, nofollow. Remove at launch.\nUser-agent: *\nAllow: /\n');
