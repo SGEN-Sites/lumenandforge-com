@@ -40,7 +40,7 @@ const LV=(l,h,a='')=>l?`<h${l}${a}>${h}</h${l}>`:`<p${a}>${h}</p>`;
 const walls=list=>`<div class="walls" data-walls>${list.map(p=>{const u=link(p.href)[0];return `<article class="wall">${pic(p.img,p.alt||strip(p.h),{sizes:'(max-width:820px) 100vw, 70vw',cls:'bw'})}<div class="cap">${LV(p.l,`<a href="${u}">${txt(p.h)}</a>`,' class="wt"')}<span class="go" aria-hidden="true">View Project</span></div></article>`}).join('')}</div>`;
 const gallery=(imgs,kind='sheet')=>{imgs=uniq(imgs,i=>i.src).filter(i=>media[i.src]);return `<div class="${kind}" data-gallery>${imgs.map((i,k)=>`<a href="${big(i.src)}" class="shot">${pic(i.src,fix(i.alt),{sizes:kind==='reel'?'(max-width:820px) 80vw, 44vw':'(max-width:820px) 50vw, 33vw'})}</a>`).join('')}</div>`};
 const faq=(items,title='')=>`<div class="faq">${items.map((i,k)=>`<details${k?'':' open'}><summary>${LV(i.l,txt(i.q))}</summary><div class="ans">${i.a}</div></details>`).join('')}</div>`;
-const list=(n,deep)=>{const its=n.k;const linky=its.length>=6&&its.every(i=>/^<a [^>]*>[^<]*<\/a>$/.test(i.h||''));
+const list=(n,deep)=>{const its=n.k;const linky=its.length>=3&&its.every(i=>/^<a [^>]*>[^<]*<\/a>$/.test(i.h||''));
  if(linky)return `<ul class="links">${its.map(i=>`<li>${txt(i.h)}</li>`).join('')}</ul>`;
  const lead=its.length>2&&its.every(i=>/^(<strong>|<a [^>]*>.*?<\/a>[,.])/.test(i.h||''));
  return `<${n.t}${lead&&!deep?' class="lead"':''}>${its.map(i=>`<li>${txt(i.h||'')}${i.k?list({t:'ul',k:i.k},1):''}</li>`).join('')}</${n.t}>`};
@@ -97,17 +97,30 @@ const WIDE=/class="(mq|walls|reel|sheet|panels|caps|cards|picker|links|posts|faq
 const part=(nodes)=>{// split a run of nodes into rows, one row per heading
  const rows=[];let r=null;const push=(n)=>{const k=n.t==='h';if(k&&(!r||r.b.length)){r={h:[],b:[]};rows.push(r)}if(!r){r={h:[],b:[]};rows.push(r)}if(k)r.h.push(n);else r.b.push(n)};
  const w=n=>{if(leaf(n)){push(n);return}const c=comp(n);if(c){push({t:'raw',html:c});return}n.k.forEach(w)};nodes.forEach(w);return rows};
+// several points in one paragraph become points of their own; words like Next-Level stay in one piece in a title
+const parts=body=>body.flatMap(b=>/^<p( class="ld")?>/.test(b)&&/(<br>\s*){2}/.test(b)?b.replace(/^<p[^>]*>|<\/p>$/g,'').split(/(?:\s*<br>\s*){2,}/).filter(x=>strip(x)).map(x=>`<p${/^<strong>/.test(x)&&strip(x).length>90?' class="ld"':''}>${x}</p>`):[b]);
+const whole=hs=>hs.replace(/(^|[\s>])([A-Za-z]+-[A-Za-z]+)(?=[\s<])/g,(m,a,w)=>w.length<13?`${a}<span class="nb">${w}</span>`:m);
+// Text without a photo. Short text stays beside its title (ev: a long title gets half the width, sm: a little more text in the normal size);
+// longer text goes below a title across the page: two columns, points in a grid. spc: a list of facts stands beside the title and text
+const words=(hs,body,cta)=>{hs=whole(hs);const lis=b=>b.match(/<li\b[\s\S]*?<\/li>/g)||[],ul=b=>/^<ul( class="lead")?>/.test(b),n=(b,k)=>Math.ceil(strip(b).length/k),hd=b=>/^<p class="hd">/.test(b||'');
+ body=parts(body).map(b=>/^<ul>/.test(b)&&lis(b).length>1&&strip(b).length/lis(b).length>130?b.replace('<ul>','<ul class="lead">'):b);
+ const f=body.findIndex(b=>/^<dl class="spec">/.test(b));if(f>0&&f===body.length-1)return `<div class="duo txt spc"><div class="dt">${hs}</div><div class="cp">${body.slice(0,f).join('')}</div>${body[f]}${cta}</div>`;
+ const t=strip(hs).length,T=t>75?0:Math.ceil(t/(t>40?26:20))*55,S=(k,l)=>body.reduce((x,b,i)=>x+22+(ul(b)?lis(b).reduce((y,l)=>y+n(l,75)*29+(/^<ul class/.test(b)?37:9),0):i?n(b,75)*29:n(b,k)*l),-22)+(cta?90:0);
+ const big=S(60,35)<=T+60;if(!body.every(b=>ul(b)||hd(b)||/^<p( class="ld")?>/.test(b))||big||S(68,29)<=T+80)return `<div class="split${t>40?' ev':''}${big?'':' sm'}"><div class="sh">${hs}</div><div class="cp">${body.join('')}${cta}</div></div>`;
+ // short lines in large letters: the first one belongs to the title, the last one to the button
+ const sub=hd(body[0])?body.shift():'',end=hd(body[body.length-1])?body.pop():'';if(end)cta=`<div class="row say2">${end}${cta.replace(/^<div class="row">|<\/div>$/g,'')}</div>`;
+ const runs=[];body.forEach(b=>{const k=/^<p class="ld"/.test(b)?'ld':/^<ul class/.test(b)?'lead':'p',r=runs[runs.length-1];r&&r.k===k&&k!=='lead'?r.b.push(b):runs.push({k,b:[b]})});
+ const R=[];runs.forEach(r=>{const m=r.k==='lead'?lis(r.b[0]).length:r.b.length,k=r.k==='ld'&&m<3?'p':r.k,l=R[R.length-1];k==='p'&&l&&l.k==='p'?l.b.push(...r.b):R.push({k,b:r.b,m})});
+ return `<div class="duo txt"><div class="dt">${hs}${sub}</div>${R.map((r,i)=>{if(r.done)return '';const x=r.b.join('');if(r.k==='p')return `<div class="cp${strip(x).length>300?' two':''}">${x}</div>`;
+  // rows of three; two or four points at the end take half the page each, so no cell stays empty. br: on tablets very uneven points flow through both columns
+  const c=r.m%3===0||r.m>4?3:2,z=R[i+1],tl=z&&z.k==='p'&&z.b.length===1&&r.m%c===c-1&&strip(z.b[0]).length<420?z:0;const len=[...(r.k==='lead'?lis(r.b[0]):r.b),...(tl?tl.b:[])].map(b=>strip(b).length),br=len.some((l,i)=>i%2&&Math.abs(l-len[i-1])>280);if(tl)tl.done=1;return `<div class="pt${br?' br':''}${tl||r.m<5||r.m%3===0?'':r.m%3===2?' z2':' z4'}" style="--c:${c}">${r.k==='lead'?x.replace('class="lead"','class="lead" role="list"'):`<div class="lead">${x}</div>`}${tl?tl.b[0].replace('<p','<p class="tl"'):''}</div>`}).join('')}${cta}</div>`};
 // Text beside a photo or film. The arrangement follows the length of the text, so both sides end together and no large area stays empty (tools/compact.cjs checks it):
 //  li    points: the photo stands tall in the first of three columns, the points fill the other cells
 //  side  short text: title and text together, beside the photo
 //  over  longer text: title across the page, text and photo below it. run: very long text goes on under the photo. led: the photo opens, the first words under it.
 //        flow: the same, but the text runs on from under the photo into the second column where no paragraph ends in the right place
 //  only  text without a title
-const duo=(hs,body,cta,med='',{flip=0}={})=>{
- // several points in one paragraph become points of their own; words like Next-Level stay in one piece in a title
- body=body.flatMap(b=>/^<p( class="ld")?>/.test(b)&&/(<br>\s*){2}/.test(b)?b.replace(/^<p[^>]*>|<\/p>$/g,'').split(/(?:\s*<br>\s*){2,}/).filter(x=>strip(x)).map(x=>`<p${/^<strong>/.test(x)&&strip(x).length>90?' class="ld"':''}>${x}</p>`):[b]);hs=hs.replace(/(^|[\s>])([A-Za-z]+-[A-Za-z]+)(?=[\s<])/g,(m,a,w)=>w.length<13?`${a}<span class="nb">${w}</span>`:m);
- const all=cta?[...body,cta]:body,box=(cl,t,x)=>`<div class="duo ${cl}">${hs?`<div class="dt">${hs}${t||''}</div>`:''}${x}</div>`,me=`<div class="me">${med}</div>`,fl=flip?' flip':'';
- if(!med)return box('txt','',`<div class="cp two">${all.join('')}</div>`);
+const duo=(hs,body,cta,med='',{flip=0}={})=>{if(!med)return words(hs,body,cta);body=parts(body);hs=whole(hs);const all=cta?[...body,cta]:body,box=(cl,t,x)=>`<div class="duo ${cl}">${hs?`<div class="dt">${hs}${t||''}</div>`:''}${x}</div>`,me=`<div class="me">${med}</div>`,fl=flip?' flip':'';
  const pt=b=>/^<ul class="lead"|^<p class="ld"/.test(b),a=body.findIndex(pt);let z=a;while(z>=0&&z<body.length&&pt(body[z]))z++;const pts=a<0?[]:body.slice(a,z),n=pts.join('').split(/<li\b|<p class="ld"/).length-1;
  if(n>=4){const up=(3-n%3)%3||3,intro=body.slice(0,a).map(b=>strip(b).length>320&&n%3?b.replace('<p','<p class="lng"'):b).join(''),end=body.slice(z).join('')+cta,tall=up>2;return box('li'+(tall?' tall':''),tall?'':intro,`<div class="me" style="--n:${tall&&end?4:up};--m:${n%2?1:2}">${tall?intro:''}${med}</div>${/^<ul/.test(pts[0])?pts.join('').replace('class="lead"','class="lead pts" role="list"'):`<div class="lead pts">${pts.join('')}</div>`}${end?`<div class="cp end">${end}</div>`:''}`)}
  if(!hs)return box('only','',`${me}<div class="cp">${all.join('')}</div>`);
@@ -122,7 +135,7 @@ const rowsHtml=(rows,_,k=0)=>rows.map(r=>{const seen=new Set();const hs=r.h.filt
  const cta=ct.length?`<div class="row">${ct.map((q,i)=>{const [t,u]=ctaOf(q);return btn(t,u,i?'line':'solid')}).join('')}</div>`:'';
  const copy=nar.join('')+cta;
  if(media1)return duo(hs,nar,cta,wide[0],{flip:k++%2});
- return (hs||copy?`<div class="split${!copy?' solo':''}${!hs?' nohead':''}"><div class="sh">${hs}</div>${copy?`<div class="cp">${copy}</div>`:''}</div>`:'')+wide.join('')}).join('');
+ return (hs&&copy?words(hs,nar,cta):hs||copy?`<div class="split${!copy?' solo':''}${!hs?' nohead':''}"><div class="sh">${hs}</div>${copy?`<div class="cp">${copy}</div>`:''}</div>`:'')+wide.join('')}).join('');
 const sect=(inner,{id='',tone='',cl=''}={})=>`<section${id?` id="${id}"`:''} class="s ${tone} ${cl}"><div class="in">${inner}</div></section>`;
 const crumbs=n=>`<nav class="crumbs" aria-label="Breadcrumb"><ol>${n.k.map(i=>`<li>${txt(i.h.replace(/^\/\s*/,''))}</li>`).join('')}</ol></nav>`;
 const FIELD='<div class="field" data-field data-embers aria-hidden="true"></div>';
