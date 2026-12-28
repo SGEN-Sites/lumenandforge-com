@@ -29,9 +29,9 @@ const ln=$('[data-lanes]');if(ln&&!calm){const L=$$('.lane',ln).map((u,k)=>({li:
    const k=Math.exp(-(((m-lamp)/(W*.17+70))**2));e.style.transform=`translate3d(${(x+(g-iw)/2).toFixed(1)}px,0,${(-d*d*170+k*46).toFixed(1)}px) rotateY(${(d*34).toFixed(1)}deg)`;e.style.opacity=(.5+.5*k).toFixed(3)})}})}
 // ---------- the film fades up out of the dark
 const rl=$('[data-reel]'),sm=$('.seam',rl);if(!calm)loop(rl,()=>{if(small()){rl.style.cssText='';return}const y=Math.max(0,-rl.getBoundingClientRect().top/innerHeight),k=1-cl((y-.25)/.65);sm.style.transform=`translate3d(0,${(-y*innerHeight).toFixed(1)}px,0)`;sm.style.opacity=k*k*(3-2*k);rl.style.setProperty('--k',cl((y-.5)/.35))});
-// ---------- six lights, one room
-const rm=$('[data-room]'),li=$$('.svl li',rm),bk=$$('.bk img',rm),fl=$$('.fl img',rm),bx=$('.box',rm),sh=$('.shaft',rm);let cur=0,mx=0,my=0,cx=0,cy=0;const show=i=>{if(i===cur)return;cur=i;[li,bk,fl].forEach(l=>l.forEach((x,k)=>x.classList.toggle('on',k===i)));sh.style.opacity=0;setTimeout(()=>sh.style.opacity=1,160);strike(.35)};
+// ---------- six services, one screen: each photo fades up as you scroll
+const rm=$('[data-room]'),li=$$('.svl li',rm),bk=$$('.bk img',rm),bx=$('.svst .bk',rm),pb=$('.pbar',rm);let cur=0,mx=0,my=0,cx=0,cy=0;const show=i=>{if(i===cur)return;cur=i;[li,bk].forEach(l=>l.forEach((x,k)=>x.classList.toggle('on',k===i)));strike(.35)};
 const jump=i=>{if(small())return;const r=rm.getBoundingClientRect();scrollTo({top:scrollY+r.top+(r.height-innerHeight)*(i+.5)/li.length,behavior:calm?'auto':'smooth'})};li.forEach((l,i)=>{l.addEventListener('click',e=>{if(!e.target.closest('a')&&i!==cur)jump(i)});l.addEventListener('focusin',()=>{if(i!==cur){show(i);jump(i)}})});
 rm.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
-loop(rm,()=>{if(small())return;const p=prog(rm)*li.length;show(Math.min(li.length-1,Math.floor(p)));if(calm)return;cx+=(mx-cx)*.06;cy+=(my-cy)*.06;const f=p-Math.floor(p);bx.style.transform=`translateZ(0) scale(${1.02+f*.05})`;bx.style.perspectiveOrigin=`${50+cx*22}% ${46+cy*16}%`;sh.style.transform=`skewX(${cx*-14}deg)`});
+loop(rm,()=>{if(small())return;const q=prog(rm),p=q*li.length;pb.style.setProperty('--pr',q.toFixed(3));show(Math.min(li.length-1,Math.floor(p)));if(calm)return;cx+=(mx-cx)*.06;cy+=(my-cy)*.06;const f=p-Math.floor(p);bx.style.transform=`translate3d(${(cx*-18).toFixed(1)}px,${(cy*-12).toFixed(1)}px,0) scale(${(1.01+f*.035).toFixed(4)})`});
 })();
