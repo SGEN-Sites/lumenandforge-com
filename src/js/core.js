@@ -27,6 +27,8 @@ addEventListener('pointermove',e=>{const b=e.target.closest&&e.target.closest('.
 // on touch screens the picture in the middle of the screen is the lit one
 if(touch){const o=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('lit',e.isIntersecting)),{rootMargin:'-28% 0px -28% 0px'});$$('.table3 li,.capc,.panel,.post,.svs').forEach(x=>o.observe(x))}else $$('.svs').forEach(s=>{const o=new IntersectionObserver(e=>s.classList.toggle('lit',e[0].isIntersecting),{rootMargin:'-45% 0px -45% 0px'});o.observe(s)});
 if(!calm)$$('.svs').forEach(s=>{const b=$('.bk',s);if(b)LF.loop(s,()=>{if(small())return b.style.setProperty('--p','0px');const r=s.getBoundingClientRect();b.style.setProperty('--p',((r.top/innerHeight)*-7).toFixed(2)+'%')})});
+// the dome photo moves slower than the title that stands in front of it
+if(!calm)$$('.ground').forEach(s=>LF.loop(s,()=>{const r=s.getBoundingClientRect();s.style.setProperty('--p',(-5-5*cl((r.top+r.height/2)/innerHeight-.5,-1,1)).toFixed(2)+'%')}));
 const pr=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in2');pr.unobserve(e.target)}}),{threshold:.2});$$('.proj').forEach(x=>pr.observe(x));
 // ---------- the contact panel: a soft strike when the orange fills the view
 $$('[data-shut]').forEach(s=>{if(calm||s.dataset.shut==='now')return;const ir=$('.iris',s);let was=-1;LF.loop(s,()=>{const p=cl((innerHeight-ir.getBoundingClientRect().top)/(innerHeight*.72));if(was>=0&&was<.5&&p>=.5)strike();was=p})});

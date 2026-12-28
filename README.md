@@ -10,6 +10,7 @@ Same pages, URLs, words, SEO and media as lumenandforge.com, with a new design f
 
 Build: `cd tools && npm install && node build.cjs /lumenandforge-com`, then `node verify.cjs`. The output goes to `dist/`.
 The Services section on Home walks through real photos with measured depth: `tools/pages.cjs` (photo per service), `src/js/home.js` (the walk), `src/js/deep.js` (drawing), `static/a/services` (photos and depth pictures, made by `tools/depth.py`). `node tools/services.cjs` tests it, `WK=1` in Safari's engine. Without WebGL 2 or on slow graphics it shows the same photos without depth.
+"Our dome venues" and "Geodesic domes" on the Dome Projection page have their own arrangement, two wide titles with the photos between them: `venues` in `tools/pages.cjs`, tested by `node tools/venues.cjs`.
 The images and videos are kept in `docs/m` and `docs/v`; copy `docs/{m,v,a,favicon.png}` to `static/` before building from a fresh clone.
 
 ## At launch
