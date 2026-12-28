@@ -1,0 +1,31 @@
+// node tools/compact.cjs [url] : every section with text beside a photo or film, on every page. WK=1 for Safari's engine.
+// Checks: title on few lines, no big empty areas, not much taller than a screen, photo not cut or blown up too much, nothing overlaps or runs off, right order on phones.
+const fs=require('fs'),path=require('path');const {chromium,webkit}=require('playwright');const {load,strip}=require('./lib.cjs');
+const B=process.argv[2]||'http://127.0.0.1:4173/lumenandforge-com',WK=!!process.env.WK,D=path.join(__dirname,'../dist');let bad=0;const ok=(n,c,x='')=>{if(!c)bad++;console.log((c?'ok   ':'FAIL ')+n+(x!==''?' ('+x+')':''))};
+const pages=load().map(d=>d.path).filter(p=>{const f=D+(p==='/'?'/index':p)+'.html';return fs.existsSync(f)&&/class="duo|data-proj/.test(fs.readFileSync(f,'utf8'))});
+const look=()=>[...document.querySelectorAll('.duo,.sidebyside .in')].filter(e=>e.querySelector('.fig,.vid,.proj')).map(e=>{
+ const B=x=>{const r=x.getBoundingClientRect();return{l:r.left,r:r.right,t:r.top+scrollY,b:r.bottom+scrollY,w:r.width,h:r.height}},hit=(a,b)=>a.l<b.r-1&&b.l<a.r-1&&a.t<b.b-1&&b.t<a.b-1;
+ const m=e.querySelector('.fig,.vid,.proj'),M=B(m),im=m.querySelector('img'),h=e.querySelector('h1,h2,h3,h4,h5'),E=B(e);let tx=[...e.querySelectorAll('h1,h2,h3,h4,h5,p,li,.btn')].filter(x=>x.offsetParent&&!m.contains(x)),T=tx.map(B);
+ // text that runs round the photo: line by line, each line as wide as its place
+ const f=getComputedStyle(m.closest('.me')||m).float,two=getComputedStyle(e).columnCount==='2';if(f==='left'||f==='right'||two){const t2=[],T2=[];tx.forEach((x,i)=>{if(!x.matches('p,li')){t2.push(x);T2.push(T[i]);return}const q=document.createRange();q.selectNodeContents(x);const L={};for(const c of q.getClientRects()){const s=two&&c.left>E.l+E.w/2?1e6:0,y=s+Math.round((c.top+c.bottom)/2/9);(L[y]=L[y]||L[y-1]||[]).push(c)}for(const c of new Set(Object.values(L))){const t=Math.min(...c.map(r=>r.top))+scrollY,b=Math.max(...c.map(r=>r.bottom))+scrollY,by=t<M.b&&b>M.t;t2.push(x);T2.push({l:Math.min(...c.map(r=>r.left)),r:two?c[0].left>E.l+E.w/2?E.r:E.l+E.w*.47:by&&f==='right'?Math.max(M.l-24,...c.map(r=>r.right)):T[i].r,t,b,h:b-t,w:two?E.w*.47:T[i].w})}});tx=t2;T=T2}
+ // a block counts as wide as its column, a place between two columns does not count
+ const slim=r=>r.w<E.w*.6;for(const r of T)if(slim(r))for(const k of T)if(slim(k)&&Math.abs(k.l-r.l)<3)r.r=Math.max(r.r,k.r);const all=[...T,M];const o={li:e.matches('.li'),t:(h||tx[0]).textContent.trim().slice(0,30),n:tx.length};
+ o.top=Math.min(...all.map(x=>x.t));o.h=Math.round(Math.max(...all.map(x=>x.b))-o.top);o.lines=h?Math.round(B(h).h/parseFloat(getComputedStyle(h).lineHeight)):0;o.wide=h?B(h).w>E.w*.6:false;
+ // the tallest empty strip in any place where a column stands
+ o.hole=0;for(let i=0;i<24;i++){const x=E.l+E.w*(i+.5)/24;const c=all.filter(r=>r.l<=x&&r.r>=x).sort((a,b)=>a.t-b.t);if(!c.some(r=>r===M||slim(r)||r.w<E.w*.6))continue;let y=o.top;for(const r of [...c,{t:o.top+o.h,b:0}]){o.hole=Math.max(o.hole,Math.round(r.t-y));y=Math.max(y,r.b)}}
+ o.ratio=+(M.w/M.h).toFixed(2);const nw=+im.getAttribute('width'),nh=+im.getAttribute('height');o.keep=nw?+Math.min((M.w/M.h)/(nw/nh),(nw/nh)/(M.w/M.h)).toFixed(2):1;o.up=nw?+Math.max(M.w/nw,M.h/nh).toFixed(2):1;
+ o.over=T.some(r=>hit(r,M))||T.some((a,i)=>T.some((b,j)=>j>i&&tx[i]!==tx[j]&&!tx[i].contains(tx[j])&&hit(a,b)));o.off=all.some(r=>r.l<E.l-1||r.r>E.r+1)||document.documentElement.scrollWidth>innerWidth;
+ o.font=Math.min(...tx.map(x=>parseFloat(getComputedStyle(x).fontSize)));const p1=tx.findIndex(x=>x.matches('p,li'));o.stack=(!h||tx[0]===h&&B(h).b<=M.t+1)&&M.w>=E.w-1&&T.every(r=>r.b<=M.t+1||r.t>=M.b-1);
+ // no word broken over two lines
+ o.cut='';for(const x of tx){const q=document.createTreeWalker(x,4);while(q.nextNode()&&!o.cut)for(const w of q.currentNode.data.matchAll(/[^\s\-–—\/]+/g)){const a=document.createRange();a.setStart(q.currentNode,w.index);a.setEnd(q.currentNode,w.index+w[0].length);if(new Set([...a.getClientRects()].filter(k=>k.width>1).map(k=>Math.round(k.top/6))).size>1){o.cut=w[0];break}}}
+ return o});
+(async()=>{const b=await(WK?webkit.launch():chromium.launch({channel:'chrome'}));
+// every page once, then resized: [width, height]
+const sizes=[[1440,900],[1920,1080],[1280,720],[1024,768],[820,1180],[844,390],[390,844],[320,640]],R=sizes.map(()=>[]),q=[...pages];await Promise.all([...Array(6)].map(async()=>{const c=await b.newContext({viewport:{width:1440,height:900},reducedMotion:'reduce'}),g=await c.newPage();await g.route(/\.(mp4|glb|bin)(\?|$)/,r=>r.abort());while(q.length){const p=q.shift();await g.goto(B+p,{waitUntil:'domcontentloaded'});await g.evaluate(()=>document.fonts.ready);for(let i=0;i<sizes.length;i++){await g.setViewportSize({width:sizes[i][0],height:sizes[i][1]});(await g.evaluate(look)).forEach(o=>R[i].push({p,...o}))}}await c.close()}));
+sizes.forEach(([w,h],i)=>{const S=R[i],n=`${w}x${h}: `,say=(t,f,v)=>{const x=S.filter(f);ok(n+t,S.length>200&&!x.length,x.length?x.length+' of '+S.length+', e.g. '+x.sort((a,b)=>v(b)>v(a)?1:-1).slice(0,3).map(o=>v(o)+' "'+o.t+'" '+o.p).join('; '):S.length+' sections')};
+ if(w>1100){say('title on two lines at most, three beside a photo',o=>o.lines>(o.wide?2:3),o=>o.lines);say('no taller than 1000px or the screen',o=>o.h>Math.max(1000,h),o=>o.h)}
+ // text sets differently at every width: one row of points on smaller screens
+ if(w>640){const gap=w>1100?110:190;say(`no empty area taller than ${gap}px, 190 between the points of a list`,o=>o.hole>(o.li?190:gap),o=>o.hole)}else say('title, then the photo, then the text',o=>!o.stack,o=>+o.stack);
+ say('photo not cut to a strip, not blown up',o=>o.keep<(o.li?.3:.5)||o.up>1.2||o.keep<.95&&(o.ratio<(o.li?.45:.58)||o.ratio>2.4),o=>o.ratio+' keeps '+o.keep+' x'+o.up);say('nothing overlaps, runs off the side or is cut',o=>o.over||o.off||o.cut,o=>[o.over&&'overlap',o.off&&'off',o.cut].filter(Boolean).join());say('words at least 17px',o=>o.font<17,o=>o.font);
+ console.log('     '+n+'all these sections together: '+Math.round(S.reduce((x,o)=>x+o.h,0)/1000)+' thousand px, tallest '+Math.max(...S.map(o=>o.h))+'px')});
+console.log(WK?'webkit':'chrome',bad?bad+' FAILED':'all pass');await b.close();process.exit(bad?1:0)})()

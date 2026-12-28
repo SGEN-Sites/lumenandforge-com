@@ -97,10 +97,31 @@ const WIDE=/class="(mq|walls|reel|sheet|panels|caps|cards|picker|links|posts|faq
 const part=(nodes)=>{// split a run of nodes into rows, one row per heading
  const rows=[];let r=null;const push=(n)=>{const k=n.t==='h';if(k&&(!r||r.b.length)){r={h:[],b:[]};rows.push(r)}if(!r){r={h:[],b:[]};rows.push(r)}if(k)r.h.push(n);else r.b.push(n)};
  const w=n=>{if(leaf(n)){push(n);return}const c=comp(n);if(c){push({t:'raw',html:c});return}n.k.forEach(w)};nodes.forEach(w);return rows};
-const rowsHtml=(rows)=>rows.map(r=>{const seen=new Set();const hs=r.h.filter(h=>{const k=norm(h.h);if(seen.has(k))return false;seen.add(k);return true}).map(h=>one(h)).join('');const ct=r.b.filter(n=>n.t!=='raw'&&isCta(n));const body=r.b.filter(n=>!ct.includes(n)).map(n=>n.t==='raw'?n.html:one(n));const wide=body.filter(b=>WIDE.test(b)||/^<figure|^<div class="vid"/.test(b)),nar=body.filter(b=>!wide.includes(b));const media1=wide.length===1&&/^<figure|^<div class="vid"/.test(wide[0])&&nar.length;
+// Text beside a photo or film. The arrangement follows the length of the text, so both sides end together and no large area stays empty (tools/compact.cjs checks it):
+//  li    points: the photo stands tall in the first of three columns, the points fill the other cells
+//  side  short text: title and text together, beside the photo
+//  over  longer text: title across the page, text and photo below it. run: very long text goes on under the photo. led: the photo opens, the first words under it.
+//        flow: the same, but the text runs on from under the photo into the second column where no paragraph ends in the right place
+//  only  text without a title
+const duo=(hs,body,cta,med='',{flip=0}={})=>{
+ // several points in one paragraph become points of their own; words like Next-Level stay in one piece in a title
+ body=body.flatMap(b=>/^<p( class="ld")?>/.test(b)&&/(<br>\s*){2}/.test(b)?b.replace(/^<p[^>]*>|<\/p>$/g,'').split(/(?:\s*<br>\s*){2,}/).filter(x=>strip(x)).map(x=>`<p${/^<strong>/.test(x)&&strip(x).length>90?' class="ld"':''}>${x}</p>`):[b]);hs=hs.replace(/(^|[\s>])([A-Za-z]+-[A-Za-z]+)(?=[\s<])/g,(m,a,w)=>w.length<13?`${a}<span class="nb">${w}</span>`:m);
+ const all=cta?[...body,cta]:body,box=(cl,t,x)=>`<div class="duo ${cl}">${hs?`<div class="dt">${hs}${t||''}</div>`:''}${x}</div>`,me=`<div class="me">${med}</div>`,fl=flip?' flip':'';
+ if(!med)return box('txt','',`<div class="cp two">${all.join('')}</div>`);
+ const pt=b=>/^<ul class="lead"|^<p class="ld"/.test(b),a=body.findIndex(pt);let z=a;while(z>=0&&z<body.length&&pt(body[z]))z++;const pts=a<0?[]:body.slice(a,z),n=pts.join('').split(/<li\b|<p class="ld"/).length-1;
+ if(n>=4){const up=(3-n%3)%3||3,intro=body.slice(0,a).map(b=>strip(b).length>320&&n%3?b.replace('<p','<p class="lng"'):b).join(''),end=body.slice(z).join('')+cta,tall=up>2;return box('li'+(tall?' tall':''),tall?'':intro,`<div class="me" style="--n:${tall&&end?4:up};--m:${n%2?1:2}">${tall?intro:''}${med}</div>${/^<ul/.test(pts[0])?pts.join('').replace('class="lead"','class="lead pts" role="list"'):`<div class="lead pts">${pts.join('')}</div>`}${end?`<div class="cp end">${end}</div>`:''}`)}
+ if(!hs)return box('only','',`${me}<div class="cp">${all.join('')}</div>`);
+ // heights in a window 1440 wide: columns of 627 px, 71 letters and 27 px a line. A photo may grow by 40 % to end level with the text, a film keeps its shape
+ const [,w,h]=med.match(/width="(\d+)" height="(\d+)"/)||[0,16,9],P=627*h/w,G=/class="vid"/.test(med)?P:P*1.4,cut=y=>y>P?(1-P/y)*700:0,t=strip(hs).length,sum=L=>L.reduce((x,b)=>x+22+(/^<div class="row"/.test(b)?68:Math.ceil(strip(b).length/71)*27),-22);
+ const L=Math.ceil(t/23)*60+22+sum(all),opt=[{H:Math.max(L,P),e:L<P?(P-L)/2:Math.max(0,L-G)+cut(Math.min(L,G)),x:()=>box('side'+fl,'',`${me}<div class="cp">${all.join('')}</div>`)}];
+ all.forEach((_,i)=>{const k=i+1,l=sum(all.slice(0,k)),o=k===all.length,r=o?P:P+24+sum(all.slice(k)),T=Math.ceil(t/48)*60+32;if(!o){const a=P+24+l,b=sum(all.slice(k));opt.push({H:T+Math.max(a,b),e:Math.abs(a-b),x:()=>box('led','',`${me}<div class="cp">${all.slice(0,k).join('')}</div><div class="cp c2">${all.slice(k).join('')}</div>`)})}
+  opt.push({H:T+Math.max(l,r),e:o?Math.max(0,l-G,P-l)+cut(Math.min(l,G)):Math.abs(l-r),x:()=>o?box('over'+fl,'',`${me}<div class="cp">${all.join('')}</div>`):box('run','',`${me}<div class="cp">${all.slice(0,k).join('')}</div><div class="cp c2">${all.slice(k).join('')}</div>`)})});
+ const half=(P+24+sum(all))/2;if(half-P>105)opt.push({H:Math.ceil(t/48)*60+47+half,e:95,x:()=>box('flow','',`${me}<div class="cp">${all.join('')}</div>`)});
+ return opt.sort((a,b)=>a.H+a.e*.6-b.H-b.e*.6)[0].x()};
+const rowsHtml=(rows,_,k=0)=>rows.map(r=>{const seen=new Set();const hs=r.h.filter(h=>{const k=norm(h.h);if(seen.has(k))return false;seen.add(k);return true}).map(h=>one(h)).join('');const ct=r.b.filter(n=>n.t!=='raw'&&isCta(n));const body=r.b.filter(n=>!ct.includes(n)).map(n=>n.t==='raw'?n.html:one(n));const wide=body.filter(b=>WIDE.test(b)||/^<figure|^<div class="vid"/.test(b)),nar=body.filter(b=>!wide.includes(b));const media1=wide.length===1&&/^<figure|^<div class="vid"/.test(wide[0])&&nar.length;
  const cta=ct.length?`<div class="row">${ct.map((q,i)=>{const [t,u]=ctaOf(q);return btn(t,u,i?'line':'solid')}).join('')}</div>`:'';
  const copy=nar.join('')+cta;
- if(media1)return `<div class="duo"><div class="cp">${hs}${copy}</div>${wide[0]}</div>`;
+ if(media1)return duo(hs,nar,cta,wide[0],{flip:k++%2});
  return (hs||copy?`<div class="split${!copy?' solo':''}${!hs?' nohead':''}"><div class="sh">${hs}</div>${copy?`<div class="cp">${copy}</div>`:''}</div>`:'')+wide.join('')}).join('');
 const sect=(inner,{id='',tone='',cl=''}={})=>`<section${id?` id="${id}"`:''} class="s ${tone} ${cl}"><div class="in">${inner}</div></section>`;
 const crumbs=n=>`<nav class="crumbs" aria-label="Breadcrumb"><ol>${n.k.map(i=>`<li>${txt(i.h.replace(/^\/\s*/,''))}</li>`).join('')}</ol></nav>`;
@@ -120,7 +141,7 @@ const tpl=(d,o={})=>{const S=secs(d);const heroImg=o.img;let i=0,lastT='';const 
 const faqSec=(s,id)=>{const h=find(s,q=>q.t==='h');const ac=find(s,q=>cls(q,/\bsg-accordion\b/)&&!cls(q,/item|header|collapse|body/))[0];if(!ac)return sect(rowsHtml(part([s])),{id});const inA=new Set(leaves(ac));const L=leaves(s).filter(q=>!inA.has(q));const i=L.findIndex((q,k)=>k&&q.t==='h');const a=L.slice(0,i<0?1:i),b=i<0?L.slice(1):L.slice(i);
  return `<section class="s fq"${id?` id="${id}"`:''}><div class="in fqg"><div class="fql"><div class="sh">${a.map(q=>one(q)).join('')}</div>${b.length?`<div class="ask">${b.map(q=>one(q,{plain:1})).join('')}</div>`:''}</div>${comp(ac)}</div></section>`};
 Object.assign(module.exports,{});
-const T={BASE,A,ico,pic,small,big,link,txt,glow,one,comp,leaves,leaf,find,strip,norm,isCta,ctaOf,btn,projectsIn,walls,gallery,player,vid,video,media,sect,part,rowsHtml,crumbs,lamp,FIELD,hero,secs,tpl,faqSec,picker,panel,caps,list,cls,uniq,esc,iconFor,postCard,LV,P,fs,prune,get C(){return C}};
+const T={BASE,A,ico,pic,small,big,link,txt,glow,one,comp,leaves,leaf,find,strip,norm,isCta,ctaOf,btn,projectsIn,walls,gallery,player,vid,video,media,sect,part,rowsHtml,duo,crumbs,lamp,FIELD,hero,secs,tpl,faqSec,picker,panel,caps,list,cls,uniq,esc,iconFor,postCard,LV,P,fs,prune,get C(){return C}};
 const pages=require('./pages.cjs')(T),shell=require('./shell.cjs')(T);
 // ---------------------------------------------------------------- build
 const all=load();fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT,{recursive:true});
