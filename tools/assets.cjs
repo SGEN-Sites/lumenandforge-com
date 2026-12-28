@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path'),sharp=require('sharp');const P=path.join(__dirname,'..'),K=process.argv[2],S=P+'/static',A=S+'/a';
 const cp=(a,b)=>{fs.mkdirSync(path.dirname(A+'/'+b),{recursive:true});fs.cpSync(K+'/'+a,A+'/'+b,{recursive:true})};
 cp('assets/logos/svg/on-dark/LF_horizontal_white_orange-beam.svg','l/LF_horizontal_white_orange-beam.svg');cp('assets/logos/svg/on-dark/LF_url_white_orange-beam.svg','l/LF_url_white_orange-beam.svg');cp('assets/logos/svg/on-orange/LF_horizontal_black_white-beam.svg','l/LF_horizontal_black_white-beam.svg');
-for(const c of ['on-dark','on-light'])cp('assets/icons/solid-hexagon/'+c,'i/solid-hexagon/'+c);
+cp('assets/icons/solid/on-dark','i/solid/on-dark');
 cp('fonts/archivo/archivo-latin.woff2','f/archivo-latin.woff2');cp('fonts/archivo/archivo-latin-ext.woff2','f/archivo-latin-ext.woff2');cp('fonts/archivo/OFL.txt','f/OFL.txt');
 const w=async(a,b,sz,q=76)=>{fs.mkdirSync(A+'/b',{recursive:true});await sharp(K+'/assets/'+a).resize({width:sz,withoutEnlargement:true}).webp({quality:q}).toFile(A+'/b/'+b+'.webp')};
 const MAP=P+'/data/media.json',map=JSON.parse(fs.readFileSync(MAP));

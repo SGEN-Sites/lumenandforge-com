@@ -5,7 +5,7 @@ const BASE=process.argv[2]??'/lumenandforge-com',PREVIEW=process.env.LIVE!=='1',
 const media=JSON.parse(fs.readFileSync(P+'/data/media.json')),video=JSON.parse(fs.readFileSync(P+'/data/video.json'));
 const {FIX,CASE,HILITE,ICONS}=require('./edits.cjs');
 const esc=s=>String(s??'').replace(/&(?!\w+;|#)/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
-const A=p=>BASE+'/a/'+p,ico=(n,s='solid-hexagon/on-dark')=>`<img class="ico" src="${A(`i/${s}/${n}.svg`)}" alt="" width="96" height="96" loading="lazy" decoding="async">`;
+const A=p=>BASE+'/a/'+p,ico=(n,s='solid/on-dark')=>`<img class="ico" src="${A(`i/${s}/${n}.svg`)}" alt="" width="96" height="96" loading="lazy" decoding="async">`;
 const norm=s=>strip(s).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const iconFor=t=>{for(const [r,i] of ICONS)if(r.test(t))return i;return 'projector'};
 let C;// the page being built
@@ -23,7 +23,7 @@ const big=(u)=>{const m=media[u];return m.svg?`${BASE}/m/${m.n}.svg`:`${BASE}/m/
 const small=(u,w=480)=>{const m=media[u];return m.svg?big(u):`${BASE}/m/${m.n}-${m.s.find(x=>x>=w)||m.s[m.s.length-1]}.webp`};
 const pic=(u,alt,{sizes='100vw',cls='',eager,extra=''}={})=>{const m=media[u];if(!m){C.miss.push(u);return ''}return `<img${cls?` class="${cls}"`:''} src="${small(u,960)}"${m.s&&m.s.length>1?` srcset="${m.s.map(s=>`${BASE}/m/${m.n}-${s}.webp ${s}w`).join(', ')}" sizes="${sizes}"`:''} width="${m.w}" height="${m.h}" alt="${esc(alt)}"${eager?' fetchpriority="high"':' loading="lazy"'} decoding="async"${extra?' '+extra:''}>`};
 const vid=src=>{const s=(src||'').trim();const v=s.match(/vimeo\.com\/(?:video\/)?(\d+)/);if(v)return {id:'v'+v[1],url:`https://player.vimeo.com/video/${v[1]}`,q:s};const y=s.match(/youtube[^/]*\/embed\/([\w-]+)/);if(y)return {id:'y'+y[1],url:`https://www.youtube-nocookie.com/embed/${y[1]}`,q:s};return null};
-const player=(n)=>{const v=vid(n.src);if(!v)return map(n);const e=video.emb[v.id]||{};const t=n.title&&!/vimeo|youtube|player/i.test(n.title)?n.title:e.t||'';return `<div class="vid" data-embed="${v.url}" style="aspect-ratio:${e.w||16}/${e.h||9}">${e.p?`<img src="${BASE}/v/${v.id}.webp" alt="${esc(t)}" loading="lazy" decoding="async" width="${e.w||16}" height="${e.h||9}">`:''}<button type="button" class="play" aria-label="Play${t?' '+esc(t):''}"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3 91 26.500v47L50 97 9 73.500v-47z"/><path class="t" d="M42 34v32l26-16z"/></svg></button></div>`};
+const player=(n)=>{const v=vid(n.src);if(!v)return map(n);const e=video.emb[v.id]||{};const t=n.title&&!/vimeo|youtube|player/i.test(n.title)?n.title:e.t||'';return `<div class="vid" data-embed="${v.url}" style="aspect-ratio:${e.w||16}/${e.h||9}">${e.p?`<img src="${BASE}/v/${v.id}.webp" alt="${esc(t)}" loading="lazy" decoding="async" width="${e.w||16}" height="${e.h||9}">`:''}<button type="button" class="play" aria-label="Play${t?' '+esc(t):''}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44"/><path class="t" d="M42 34v32l26-16z"/></svg></button></div>`};
 const map=n=>`<div class="map"><iframe src="${esc(n.src)}" title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>`;
 const btn=(h,href,kind='')=>{const [u,d]=link(href,h);const ext=/^https?:/.test(u);return `<a class="btn ${kind}" href="${esc(u)}"${d?' '+d:''}${ext?' target="_blank" rel="noopener"':''}><span>${h}</span></a>`};
 // ---------------------------------------------------------------- reading the captured tree
